@@ -43,7 +43,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 ## Estado del proyecto
 
 - [x] Configuración inicial.
-- [ ] Ingesta y exploración de datos.
+- [x] Ingesta y exploración de datos.
 - [ ] Clustering espacial.
 - [ ] Clustering escalable.
 - [ ] ACM y AFM.
@@ -55,3 +55,54 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [ ] Arquitectura de referencia.
 - [ ] Gobierno de datos.
 - [ ] Validación y entrega final.
+
+
+## Dataset y resultados exploratorios
+
+Fuente: Divvy, Chicago, Estados Unidos.
+
+Periodo: abril a junio de 2025.
+
+| Indicador | Resultado |
+|---|---:|
+| Total de viajes | 1.552.701 |
+| Abril | 371.341 |
+| Mayo | 502.456 |
+| Junio | 678.904 |
+| Variables originales | 13 |
+| Identificadores duplicados | 0 |
+| Viajes de miembros | 968.755 |
+| Viajes de clientes ocasionales | 583.946 |
+| Viajes en bicicletas eléctricas | 973.858 |
+| Viajes en bicicletas clásicas | 578.843 |
+| Duración promedio | 16,76 minutos |
+| Duración mediana | 9,76 minutos |
+| Celdas geográficas | 1.498 |
+
+### Reproducción del análisis exploratorio
+
+Ejecutar desde la raíz del repositorio:
+
+```bash
+docker compose build
+docker compose run --rm analytics python src/ingestion/download_data.py
+docker compose run --rm analytics python src/preprocessing/explore_data.py
+docker compose run --rm analytics python src/preprocessing/build_eda_notebook.py
+docker compose run --rm analytics jupyter nbconvert --to notebook --execute notebooks/01_eda.ipynb --output 01_eda.executed.ipynb --output-dir artifacts/eda --ExecutePreprocessor.timeout=600
+docker compose run --rm analytics jupyter nbconvert --to html artifacts/eda/01_eda.executed.ipynb
+docker compose run --rm analytics python -m pytest tests/test_eda_artifacts.py -v
+```
+
+### Evidencias
+
+- [Notebook ejecutado](docs/evidence/eda/01_eda.executed.ipynb)
+- [Resultados del EDA](docs/evidence/eda/eda_report.json)
+- [Gráficos exploratorios](docs/evidence/eda/figures/)
+
+### Decisiones iniciales de calidad
+
+- Preservar los archivos originales.
+- Mantener los viajes sin estaciones cuando aporten información.
+- Investigar las duraciones extremas antes de aplicar filtros.
+- No confundir viajes con usuarios individuales.
+- No interpretar asociaciones como relaciones causales.
