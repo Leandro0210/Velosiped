@@ -1,0 +1,17 @@
+
+# Velosiped
+data/**
+!data/**/
+!data/**/.gitkeep
+
+.env
+.env.*
+!.env.example
+
+.spark-warehouse/
+spark-warehouse/
+metastore_db/
+derby.log
+artifacts/
+.idea/
+.DS_Store
