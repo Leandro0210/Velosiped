@@ -1,0 +1,14 @@
+{
+    "provider": "Divvy",
+    "city": "Chicago",
+    "country": "United States",
+    "source": "https://divvybikes.com/system-data",
+    "base_url": "https://divvy-tripdata.s3.amazonaws.com",
+    "months": [
+        "202504",
+        "202505",
+        "202506"
+    ],
+    "raw_directory": "data/raw",
+    "random_seed": 42
+}
