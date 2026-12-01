@@ -1,0 +1,7 @@
+optics_cluster,cells,trips,median_reachability_km,median_core_distance_km,median_trips_per_cell,mean_trips_per_cell,trips_pct,segment_name,proposed_action
+-1,1122,356055,0.827896985826758,0.99725727164237,29.0,317.33957219251334,22.93133062965761,Movilidad dispersa,Investigar cobertura y demanda dispersa
+0,33,1012,0.827896985826758,0.9972572716419722,20.0,30.666666666666668,0.0651767468430818,Núcleo de baja actividad A,Evaluar cobertura y costos
+1,51,1216,0.693153663691682,0.8278969858257046,16.0,23.84313725490196,0.0783151424517663,Núcleo de baja actividad B,Investigar oportunidades locales
+2,33,62830,0.693153663692249,0.827896985826758,821.0,1903.939393939394,4.046497039674735,Núcleo secundario de demanda,Evaluar refuerzo de capacidad
+3,226,1128557,0.693153663691053,0.6931536636916816,3121.0,4993.615044247787,72.68347222034377,Núcleo de demanda intensiva,Priorizar disponibilidad y redistribución
+4,33,3031,0.693153663691053,0.8278969858257028,42.0,91.84848484848484,0.1952082210290326,Núcleo de demanda moderada-baja,Monitorear utilización

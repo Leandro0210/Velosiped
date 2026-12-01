@@ -1,0 +1,35 @@
+ Container velosiped-analytics-run-fc26aa1dda01 Creating 
+ Container velosiped-analytics-run-fc26aa1dda01 Created 
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.3, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace
+plugins: platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 24 items
+
+tests/test_eda_artifacts.py::test_dataset_integrity PASSED               [  4%]
+tests/test_eda_artifacts.py::test_aggregations PASSED                    [  8%]
+tests/test_eda_artifacts.py::test_ride_identifiers PASSED                [ 12%]
+tests/test_eda_artifacts.py::test_missing_values PASSED                  [ 16%]
+tests/test_eda_artifacts.py::test_duration_distribution PASSED           [ 20%]
+tests/test_eda_artifacts.py::test_spatial_reconciliation PASSED          [ 25%]
+tests/test_eda_artifacts.py::test_notebook_execution PASSED              [ 29%]
+tests/test_eda_artifacts.py::test_generated_figures PASSED               [ 33%]
+tests/test_eda_artifacts.py::test_html_report PASSED                     [ 37%]
+tests/test_spatial_artifacts.py::test_spatial_integrity PASSED           [ 41%]
+tests/test_spatial_artifacts.py::test_trip_reconciliation PASSED         [ 45%]
+tests/test_spatial_artifacts.py::test_experiment_counts PASSED           [ 50%]
+tests/test_spatial_artifacts.py::test_kmeans_selection PASSED            [ 54%]
+tests/test_spatial_artifacts.py::test_dbscan_candidate PASSED            [ 58%]
+tests/test_spatial_artifacts.py::test_dbscan_reproducibility PASSED      [ 62%]
+tests/test_spatial_artifacts.py::test_noise_metrics PASSED               [ 66%]
+tests/test_spatial_artifacts.py::test_optics_reachability PASSED         [ 70%]
+tests/test_spatial_artifacts.py::test_density_profiles PASSED            [ 75%]
+tests/test_spatial_artifacts.py::test_overlap PASSED                     [ 79%]
+tests/test_spatial_artifacts.py::test_business_profiles PASSED           [ 83%]
+tests/test_spatial_artifacts.py::test_geometry PASSED                    [ 87%]
+tests/test_spatial_artifacts.py::test_common_subset_metrics PASSED       [ 91%]
+tests/test_spatial_artifacts.py::test_notebook_execution PASSED          [ 95%]
+tests/test_spatial_artifacts.py::test_spatial_figures_and_html PASSED    [100%]
+
+============================== 24 passed in 9.99s ==============================

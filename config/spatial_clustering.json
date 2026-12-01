@@ -1,0 +1,23 @@
+{
+    "random_seed": 42,
+    "earth_radius_km": 6371.0088,
+    "reference_latitude": 41.88,
+    "reference_longitude": -87.63,
+    "grid_size_degrees": 0.005,
+    "kmeans": {
+        "k_values": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "n_init": 20
+    },
+    "dbscan": {
+        "reference_min_samples": 8,
+        "min_samples_values": [5, 8, 12],
+        "epsilon_factors": [0.75, 1.0, 1.25]
+    },
+    "optics": {
+        "reference_min_samples": 8,
+        "reference_xi": 0.05,
+        "min_samples_values": [5, 8, 12],
+        "xi_values": [0.03, 0.05, 0.10],
+        "min_cluster_size": 0.02
+    }
+}
