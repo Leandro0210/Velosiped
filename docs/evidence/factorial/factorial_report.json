@@ -1,0 +1,433 @@
+{
+    "represented_trips": 1552701,
+    "aggregated_profiles": 23252,
+    "active_variables": [
+        "cliente",
+        "bicicleta",
+        "duracion",
+        "distancia",
+        "horario",
+        "tipo_dia",
+        "mes",
+        "zona",
+        "estaciones"
+    ],
+    "supplementary_variables": [
+        "segmento_comportamiento"
+    ],
+    "method": "Frequency-weighted factorial analysis",
+    "mca": {
+        "variables": 9,
+        "categories": 33,
+        "total_inertia": 2.666666666666666,
+        "expected_total_inertia": 2.6666666666666665,
+        "average_eigenvalue": 0.1111111111111111,
+        "axes_above_average": 11,
+        "dimensions_reported": 5,
+        "eigenvalues": [
+            {
+                "dimension": 1,
+                "eigenvalue": 0.19571320401657982,
+                "inertia_pct": 7.339245150621745,
+                "cumulative_pct": 7.339245150621745,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 2,
+                "eigenvalue": 0.18267597957124576,
+                "inertia_pct": 6.850349233921718,
+                "cumulative_pct": 14.189594384543463,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 3,
+                "eigenvalue": 0.17424790899072976,
+                "inertia_pct": 6.534296587152368,
+                "cumulative_pct": 20.72389097169583,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 4,
+                "eigenvalue": 0.14943498077863535,
+                "inertia_pct": 5.603811779198827,
+                "cumulative_pct": 26.327702750894655,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 5,
+                "eigenvalue": 0.1302847513876377,
+                "inertia_pct": 4.885678177036415,
+                "cumulative_pct": 31.213380927931073,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 6,
+                "eigenvalue": 0.12201221462405686,
+                "inertia_pct": 4.575458048402133,
+                "cumulative_pct": 35.7888389763332,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 7,
+                "eigenvalue": 0.11891234617212727,
+                "inertia_pct": 4.459212981454773,
+                "cumulative_pct": 40.248051957787986,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 8,
+                "eigenvalue": 0.11397740725214958,
+                "inertia_pct": 4.2741527719556105,
+                "cumulative_pct": 44.52220472974359,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 9,
+                "eigenvalue": 0.11266561321548871,
+                "inertia_pct": 4.224960495580827,
+                "cumulative_pct": 48.747165225324416,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 10,
+                "eigenvalue": 0.11201303158528846,
+                "inertia_pct": 4.2004886844483185,
+                "cumulative_pct": 52.94765390977274,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 11,
+                "eigenvalue": 0.11149622548422418,
+                "inertia_pct": 4.181108455658408,
+                "cumulative_pct": 57.12876236543114,
+                "above_average_inertia": true
+            },
+            {
+                "dimension": 12,
+                "eigenvalue": 0.11081739240217188,
+                "inertia_pct": 4.155652215081447,
+                "cumulative_pct": 61.28441458051259,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 13,
+                "eigenvalue": 0.11045181626436153,
+                "inertia_pct": 4.141943109913558,
+                "cumulative_pct": 65.42635769042616,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 14,
+                "eigenvalue": 0.10954241027624914,
+                "inertia_pct": 4.107840385359344,
+                "cumulative_pct": 69.5341980757855,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 15,
+                "eigenvalue": 0.10668480380670324,
+                "inertia_pct": 4.0006801427513725,
+                "cumulative_pct": 73.53487821853686,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 16,
+                "eigenvalue": 0.10404559249759278,
+                "inertia_pct": 3.9017097186597303,
+                "cumulative_pct": 77.4365879371966,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 17,
+                "eigenvalue": 0.09993263734534878,
+                "inertia_pct": 3.7474739004505797,
+                "cumulative_pct": 81.18406183764718,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 18,
+                "eigenvalue": 0.09763831260000198,
+                "inertia_pct": 3.661436722500075,
+                "cumulative_pct": 84.84549856014725,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 19,
+                "eigenvalue": 0.09415883168028175,
+                "inertia_pct": 3.5309561880105664,
+                "cumulative_pct": 88.37645474815781,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 20,
+                "eigenvalue": 0.08762538877691056,
+                "inertia_pct": 3.2859520791341468,
+                "cumulative_pct": 91.66240682729196,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 21,
+                "eigenvalue": 0.08602322197729675,
+                "inertia_pct": 3.2258708241486294,
+                "cumulative_pct": 94.8882776514406,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 22,
+                "eigenvalue": 0.05241839945770917,
+                "inertia_pct": 1.9656899796640943,
+                "cumulative_pct": 96.85396763110468,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 23,
+                "eigenvalue": 0.050020997134591634,
+                "inertia_pct": 1.8757873925471866,
+                "cumulative_pct": 98.72975502365188,
+                "above_average_inertia": false
+            },
+            {
+                "dimension": 24,
+                "eigenvalue": 0.033873199369283596,
+                "inertia_pct": 1.2702449763481352,
+                "cumulative_pct": 100.00000000000003,
+                "above_average_inertia": false
+            }
+        ]
+    },
+    "mfa": {
+        "groups": [
+            "Comportamiento",
+            "Temporalidad",
+            "Contexto espacial"
+        ],
+        "dimensions_reported": 5,
+        "eigenvalues": [
+            {
+                "dimension": 1,
+                "eigenvalue": 1.248230801829084,
+                "inertia_pct": 6.7931036125131214,
+                "cumulative_pct": 6.7931036125131214
+            },
+            {
+                "dimension": 2,
+                "eigenvalue": 1.1616624827702005,
+                "inertia_pct": 6.321982758848582,
+                "cumulative_pct": 13.115086371361704
+            },
+            {
+                "dimension": 3,
+                "eigenvalue": 1.091767824039897,
+                "inertia_pct": 5.941603058219139,
+                "cumulative_pct": 19.056689429580842
+            },
+            {
+                "dimension": 4,
+                "eigenvalue": 0.9413367957766922,
+                "inertia_pct": 5.122929492375854,
+                "cumulative_pct": 24.179618921956695
+            },
+            {
+                "dimension": 5,
+                "eigenvalue": 0.9282256503620294,
+                "inertia_pct": 5.051576206469098,
+                "cumulative_pct": 29.231195128425796
+            },
+            {
+                "dimension": 6,
+                "eigenvalue": 0.9154071716767103,
+                "inertia_pct": 4.981815667202989,
+                "cumulative_pct": 34.21301079562878
+            },
+            {
+                "dimension": 7,
+                "eigenvalue": 0.8987274886406728,
+                "inertia_pct": 4.891041737476494,
+                "cumulative_pct": 39.104052533105275
+            },
+            {
+                "dimension": 8,
+                "eigenvalue": 0.8960661860572479,
+                "inertia_pct": 4.876558435056009,
+                "cumulative_pct": 43.98061096816128
+            },
+            {
+                "dimension": 9,
+                "eigenvalue": 0.8949549374427103,
+                "inertia_pct": 4.870510813921556,
+                "cumulative_pct": 48.85112178208284
+            },
+            {
+                "dimension": 10,
+                "eigenvalue": 0.8431510002417925,
+                "inertia_pct": 4.5885841762946935,
+                "cumulative_pct": 53.43970595837754
+            },
+            {
+                "dimension": 11,
+                "eigenvalue": 0.8385290353530774,
+                "inertia_pct": 4.563430585839763,
+                "cumulative_pct": 58.003136544217305
+            },
+            {
+                "dimension": 12,
+                "eigenvalue": 0.8294707110984741,
+                "inertia_pct": 4.514133504621215,
+                "cumulative_pct": 62.517270048838526
+            },
+            {
+                "dimension": 13,
+                "eigenvalue": 0.8120995102291407,
+                "inertia_pct": 4.419596206546017,
+                "cumulative_pct": 66.93686625538454
+            },
+            {
+                "dimension": 14,
+                "eigenvalue": 0.8052329750092935,
+                "inertia_pct": 4.382227247905482,
+                "cumulative_pct": 71.31909350329002
+            },
+            {
+                "dimension": 15,
+                "eigenvalue": 0.7584550642361091,
+                "inertia_pct": 4.127653178595946,
+                "cumulative_pct": 75.44674668188597
+            },
+            {
+                "dimension": 16,
+                "eigenvalue": 0.7377100677157274,
+                "inertia_pct": 4.014755058634735,
+                "cumulative_pct": 79.4615017405207
+            },
+            {
+                "dimension": 17,
+                "eigenvalue": 0.7092872994963244,
+                "inertia_pct": 3.860073080601568,
+                "cumulative_pct": 83.32157482112227
+            },
+            {
+                "dimension": 18,
+                "eigenvalue": 0.6473383323659515,
+                "inertia_pct": 3.5229353078530186,
+                "cumulative_pct": 86.84451012897529
+            },
+            {
+                "dimension": 19,
+                "eigenvalue": 0.6013253018342444,
+                "inertia_pct": 3.2725238587287127,
+                "cumulative_pct": 90.117033987704
+            },
+            {
+                "dimension": 20,
+                "eigenvalue": 0.5452595548106551,
+                "inertia_pct": 2.967403661337252,
+                "cumulative_pct": 93.08443764904126
+            },
+            {
+                "dimension": 21,
+                "eigenvalue": 0.4757184262331131,
+                "inertia_pct": 2.588947937390917,
+                "cumulative_pct": 95.67338558643218
+            },
+            {
+                "dimension": 22,
+                "eigenvalue": 0.3339696615424238,
+                "inertia_pct": 1.817524860762303,
+                "cumulative_pct": 97.49091044719447
+            },
+            {
+                "dimension": 23,
+                "eigenvalue": 0.2753977321093786,
+                "inertia_pct": 1.4987655537171272,
+                "cumulative_pct": 98.9896760009116
+            },
+            {
+                "dimension": 24,
+                "eigenvalue": 0.18564673931460066,
+                "inertia_pct": 1.010323999088412,
+                "cumulative_pct": 100.0
+            }
+        ],
+        "weights": [
+            {
+                "group": "Comportamiento",
+                "variables": 4,
+                "categories": 13,
+                "first_eigenvalue": 0.41207008682338253,
+                "metric_weight": 2.4267716390406426,
+                "matrix_multiplier": 1.5578098853970093,
+                "normalized_first_eigenvalue": 0.9999999999999998,
+                "original_inertia": 2.2500000000000004,
+                "normalized_inertia": 5.460236187841446
+            },
+            {
+                "group": "Temporalidad",
+                "variables": 3,
+                "categories": 10,
+                "first_eigenvalue": 0.40640276008704435,
+                "metric_weight": 2.4606132098753895,
+                "matrix_multiplier": 1.5686341861235173,
+                "normalized_first_eigenvalue": 0.9999999999999993,
+                "original_inertia": 2.3333333333333335,
+                "normalized_inertia": 5.741430823042574
+            },
+            {
+                "group": "Contexto espacial",
+                "variables": 2,
+                "categories": 10,
+                "first_eigenvalue": 0.5576231183526438,
+                "metric_weight": 1.793325934825383,
+                "matrix_multiplier": 1.339151199389144,
+                "normalized_first_eigenvalue": 1.0,
+                "original_inertia": 4.000000000000001,
+                "normalized_inertia": 7.173303739301533
+            }
+        ],
+        "group_contributions": [
+            {
+                "group": "Comportamiento",
+                "contrib_1_pct": 32.25677409918334,
+                "contrib_2_pct": 48.3316246985484,
+                "contrib_3_pct": 41.73774133207181,
+                "contrib_4_pct": 14.630650631987367,
+                "contrib_5_pct": 31.57963806710909
+            },
+            {
+                "group": "Temporalidad",
+                "contrib_1_pct": 3.4047433591436715,
+                "contrib_2_pct": 36.84438263545792,
+                "contrib_3_pct": 29.78227491963567,
+                "contrib_4_pct": 8.188956988742989,
+                "contrib_5_pct": 15.464726147179517
+            },
+            {
+                "group": "Contexto espacial",
+                "contrib_1_pct": 64.33848254167287,
+                "contrib_2_pct": 14.823992665993499,
+                "contrib_3_pct": 28.479983748292348,
+                "contrib_4_pct": 77.18039237926966,
+                "contrib_5_pct": 52.95563578571143
+            }
+        ],
+        "rv": {
+            "Comportamiento": {
+                "Comportamiento": 1.0,
+                "Temporalidad": 0.010844792709643482,
+                "Contexto espacial": 0.04004097763661982
+            },
+            "Temporalidad": {
+                "Comportamiento": 0.010844792709643485,
+                "Temporalidad": 1.0,
+                "Contexto espacial": 0.002438874076076017
+            },
+            "Contexto espacial": {
+                "Comportamiento": 0.04004097763661982,
+                "Temporalidad": 0.002438874076076018,
+                "Contexto espacial": 1.0
+            }
+        }
+    },
+    "category_pair_associations": 475,
+    "numpy_version": "1.26.4",
+    "pandas_version": "2.2.3"
+}

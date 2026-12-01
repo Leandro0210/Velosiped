@@ -1,0 +1,90 @@
+{
+    "source_trips": 1552701,
+    "represented_trips": 1552701,
+    "aggregated_profiles": 23252,
+    "compression_factor": 66.77709444348874,
+    "active_variables": [
+        "cliente",
+        "bicicleta",
+        "duracion",
+        "distancia",
+        "horario",
+        "tipo_dia",
+        "mes",
+        "zona",
+        "estaciones"
+    ],
+    "supplementary_variables": [
+        "segmento_comportamiento"
+    ],
+    "groups": {
+        "Comportamiento": [
+            "cliente",
+            "bicicleta",
+            "duracion",
+            "distancia"
+        ],
+        "Temporalidad": [
+            "horario",
+            "tipo_dia",
+            "mes"
+        ],
+        "Contexto espacial": [
+            "zona",
+            "estaciones"
+        ]
+    },
+    "verification": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "missing_behavior": 0,
+        "missing_spatial": 0
+    },
+    "behavior_totals": {
+        "B0": 761710,
+        "B1": 373229,
+        "B2": 417762
+    },
+    "spatial_totals": {
+        "C0": 1012,
+        "C1": 1216,
+        "C2": 62830,
+        "C3": 1128557,
+        "C4": 3031,
+        "Movilidad dispersa": 356055
+    },
+    "rare_categories": [
+        {
+            "variable": "distancia",
+            "category": "Desconocida",
+            "trips": 1828,
+            "share": 0.0011773032927781975,
+            "rare": true,
+            "supplementary": false
+        },
+        {
+            "variable": "zona",
+            "category": "C0",
+            "trips": 1012,
+            "share": 0.0006517674684308183,
+            "rare": true,
+            "supplementary": false
+        },
+        {
+            "variable": "zona",
+            "category": "C1",
+            "trips": 1216,
+            "share": 0.000783151424517663,
+            "rare": true,
+            "supplementary": false
+        },
+        {
+            "variable": "zona",
+            "category": "C4",
+            "trips": 3031,
+            "share": 0.0019520822102903263,
+            "rare": true,
+            "supplementary": false
+        }
+    ]
+}
