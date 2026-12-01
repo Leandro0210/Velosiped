@@ -1,0 +1,458 @@
+zona,segmento_comportamiento,horario,tipo_dia,mes,trips
+C0,B0,Madrugada,Fin de semana,202504,1
+C0,B0,Madrugada,Fin de semana,202505,1
+C0,B0,Madrugada,Fin de semana,202506,13
+C0,B0,Madrugada,Laboral,202504,14
+C0,B0,Madrugada,Laboral,202505,27
+C0,B0,Madrugada,Laboral,202506,27
+C0,B0,Manana,Fin de semana,202504,9
+C0,B0,Manana,Fin de semana,202505,9
+C0,B0,Manana,Fin de semana,202506,8
+C0,B0,Manana,Laboral,202504,39
+C0,B0,Manana,Laboral,202505,56
+C0,B0,Manana,Laboral,202506,52
+C0,B0,Mediodia,Fin de semana,202504,19
+C0,B0,Mediodia,Fin de semana,202505,31
+C0,B0,Mediodia,Fin de semana,202506,31
+C0,B0,Mediodia,Laboral,202504,77
+C0,B0,Mediodia,Laboral,202505,102
+C0,B0,Mediodia,Laboral,202506,78
+C0,B0,Noche,Fin de semana,202504,8
+C0,B0,Noche,Fin de semana,202505,9
+C0,B0,Noche,Fin de semana,202506,10
+C0,B0,Noche,Laboral,202504,19
+C0,B0,Noche,Laboral,202505,36
+C0,B0,Noche,Laboral,202506,42
+C0,B0,Tarde,Fin de semana,202504,12
+C0,B0,Tarde,Fin de semana,202505,8
+C0,B0,Tarde,Fin de semana,202506,8
+C0,B0,Tarde,Laboral,202504,35
+C0,B0,Tarde,Laboral,202505,39
+C0,B0,Tarde,Laboral,202506,44
+C0,B2,Madrugada,Fin de semana,202504,2
+C0,B2,Madrugada,Fin de semana,202505,3
+C0,B2,Madrugada,Laboral,202505,4
+C0,B2,Madrugada,Laboral,202506,2
+C0,B2,Manana,Fin de semana,202504,1
+C0,B2,Manana,Fin de semana,202505,3
+C0,B2,Manana,Laboral,202505,4
+C0,B2,Mediodia,Fin de semana,202504,5
+C0,B2,Mediodia,Fin de semana,202506,7
+C0,B2,Mediodia,Laboral,202504,7
+C0,B2,Mediodia,Laboral,202505,10
+C0,B2,Mediodia,Laboral,202506,10
+C0,B2,Noche,Fin de semana,202505,5
+C0,B2,Noche,Fin de semana,202506,9
+C0,B2,Noche,Laboral,202504,2
+C0,B2,Noche,Laboral,202505,13
+C0,B2,Noche,Laboral,202506,19
+C0,B2,Tarde,Fin de semana,202504,3
+C0,B2,Tarde,Fin de semana,202505,2
+C0,B2,Tarde,Fin de semana,202506,5
+C0,B2,Tarde,Laboral,202504,5
+C0,B2,Tarde,Laboral,202505,15
+C0,B2,Tarde,Laboral,202506,12
+C1,B0,Madrugada,Fin de semana,202504,9
+C1,B0,Madrugada,Fin de semana,202505,6
+C1,B0,Madrugada,Fin de semana,202506,15
+C1,B0,Madrugada,Laboral,202504,29
+C1,B0,Madrugada,Laboral,202505,29
+C1,B0,Madrugada,Laboral,202506,33
+C1,B0,Manana,Fin de semana,202504,10
+C1,B0,Manana,Fin de semana,202505,20
+C1,B0,Manana,Fin de semana,202506,21
+C1,B0,Manana,Laboral,202504,46
+C1,B0,Manana,Laboral,202505,53
+C1,B0,Manana,Laboral,202506,54
+C1,B0,Mediodia,Fin de semana,202504,10
+C1,B0,Mediodia,Fin de semana,202505,23
+C1,B0,Mediodia,Fin de semana,202506,18
+C1,B0,Mediodia,Laboral,202504,33
+C1,B0,Mediodia,Laboral,202505,74
+C1,B0,Mediodia,Laboral,202506,73
+C1,B0,Noche,Fin de semana,202504,9
+C1,B0,Noche,Fin de semana,202505,14
+C1,B0,Noche,Fin de semana,202506,11
+C1,B0,Noche,Laboral,202504,15
+C1,B0,Noche,Laboral,202505,32
+C1,B0,Noche,Laboral,202506,39
+C1,B0,Tarde,Fin de semana,202504,10
+C1,B0,Tarde,Fin de semana,202505,18
+C1,B0,Tarde,Fin de semana,202506,20
+C1,B0,Tarde,Laboral,202504,40
+C1,B0,Tarde,Laboral,202505,37
+C1,B0,Tarde,Laboral,202506,50
+C1,B1,Madrugada,Fin de semana,202505,3
+C1,B1,Madrugada,Fin de semana,202506,3
+C1,B1,Madrugada,Laboral,202504,11
+C1,B1,Madrugada,Laboral,202505,10
+C1,B1,Madrugada,Laboral,202506,10
+C1,B1,Manana,Fin de semana,202505,3
+C1,B1,Manana,Fin de semana,202506,1
+C1,B1,Manana,Laboral,202505,1
+C1,B1,Manana,Laboral,202506,6
+C1,B1,Mediodia,Fin de semana,202504,3
+C1,B1,Mediodia,Fin de semana,202505,3
+C1,B1,Mediodia,Fin de semana,202506,2
+C1,B1,Mediodia,Laboral,202504,1
+C1,B1,Mediodia,Laboral,202505,3
+C1,B1,Mediodia,Laboral,202506,3
+C1,B1,Noche,Fin de semana,202504,2
+C1,B1,Noche,Fin de semana,202505,2
+C1,B1,Noche,Fin de semana,202506,8
+C1,B1,Noche,Laboral,202504,5
+C1,B1,Noche,Laboral,202505,5
+C1,B1,Noche,Laboral,202506,8
+C1,B1,Tarde,Fin de semana,202505,2
+C1,B1,Tarde,Fin de semana,202506,1
+C1,B1,Tarde,Laboral,202504,4
+C1,B1,Tarde,Laboral,202505,6
+C1,B1,Tarde,Laboral,202506,5
+C1,B2,Madrugada,Fin de semana,202504,1
+C1,B2,Madrugada,Fin de semana,202505,2
+C1,B2,Madrugada,Fin de semana,202506,3
+C1,B2,Madrugada,Laboral,202504,1
+C1,B2,Madrugada,Laboral,202505,2
+C1,B2,Madrugada,Laboral,202506,5
+C1,B2,Manana,Fin de semana,202504,1
+C1,B2,Manana,Fin de semana,202505,3
+C1,B2,Manana,Fin de semana,202506,4
+C1,B2,Manana,Laboral,202504,5
+C1,B2,Manana,Laboral,202505,4
+C1,B2,Manana,Laboral,202506,7
+C1,B2,Mediodia,Fin de semana,202504,7
+C1,B2,Mediodia,Fin de semana,202505,9
+C1,B2,Mediodia,Fin de semana,202506,8
+C1,B2,Mediodia,Laboral,202504,16
+C1,B2,Mediodia,Laboral,202505,28
+C1,B2,Mediodia,Laboral,202506,19
+C1,B2,Noche,Fin de semana,202504,2
+C1,B2,Noche,Fin de semana,202505,11
+C1,B2,Noche,Fin de semana,202506,7
+C1,B2,Noche,Laboral,202504,3
+C1,B2,Noche,Laboral,202505,13
+C1,B2,Noche,Laboral,202506,28
+C1,B2,Tarde,Fin de semana,202504,3
+C1,B2,Tarde,Fin de semana,202505,10
+C1,B2,Tarde,Fin de semana,202506,9
+C1,B2,Tarde,Laboral,202504,12
+C1,B2,Tarde,Laboral,202505,23
+C1,B2,Tarde,Laboral,202506,8
+C2,B0,Madrugada,Fin de semana,202504,141
+C2,B0,Madrugada,Fin de semana,202505,250
+C2,B0,Madrugada,Fin de semana,202506,145
+C2,B0,Madrugada,Laboral,202504,221
+C2,B0,Madrugada,Laboral,202505,350
+C2,B0,Madrugada,Laboral,202506,182
+C2,B0,Manana,Fin de semana,202504,410
+C2,B0,Manana,Fin de semana,202505,519
+C2,B0,Manana,Fin de semana,202506,414
+C2,B0,Manana,Laboral,202504,2534
+C2,B0,Manana,Laboral,202505,2458
+C2,B0,Manana,Laboral,202506,1779
+C2,B0,Mediodia,Fin de semana,202504,2139
+C2,B0,Mediodia,Fin de semana,202505,2471
+C2,B0,Mediodia,Fin de semana,202506,1817
+C2,B0,Mediodia,Laboral,202504,6637
+C2,B0,Mediodia,Laboral,202505,7204
+C2,B0,Mediodia,Laboral,202506,4121
+C2,B0,Noche,Fin de semana,202504,811
+C2,B0,Noche,Fin de semana,202505,916
+C2,B0,Noche,Fin de semana,202506,622
+C2,B0,Noche,Laboral,202504,2832
+C2,B0,Noche,Laboral,202505,2959
+C2,B0,Noche,Laboral,202506,1766
+C2,B0,Tarde,Fin de semana,202504,1156
+C2,B0,Tarde,Fin de semana,202505,1122
+C2,B0,Tarde,Fin de semana,202506,873
+C2,B0,Tarde,Laboral,202504,3778
+C2,B0,Tarde,Laboral,202505,4336
+C2,B0,Tarde,Laboral,202506,2893
+C2,B2,Madrugada,Fin de semana,202504,5
+C2,B2,Madrugada,Fin de semana,202505,14
+C2,B2,Madrugada,Fin de semana,202506,16
+C2,B2,Madrugada,Laboral,202504,14
+C2,B2,Madrugada,Laboral,202505,13
+C2,B2,Madrugada,Laboral,202506,24
+C2,B2,Manana,Fin de semana,202504,19
+C2,B2,Manana,Fin de semana,202505,50
+C2,B2,Manana,Fin de semana,202506,65
+C2,B2,Manana,Laboral,202504,105
+C2,B2,Manana,Laboral,202505,104
+C2,B2,Manana,Laboral,202506,150
+C2,B2,Mediodia,Fin de semana,202504,306
+C2,B2,Mediodia,Fin de semana,202505,407
+C2,B2,Mediodia,Fin de semana,202506,511
+C2,B2,Mediodia,Laboral,202504,245
+C2,B2,Mediodia,Laboral,202505,382
+C2,B2,Mediodia,Laboral,202506,463
+C2,B2,Noche,Fin de semana,202504,38
+C2,B2,Noche,Fin de semana,202505,49
+C2,B2,Noche,Fin de semana,202506,99
+C2,B2,Noche,Laboral,202504,86
+C2,B2,Noche,Laboral,202505,108
+C2,B2,Noche,Laboral,202506,177
+C2,B2,Tarde,Fin de semana,202504,149
+C2,B2,Tarde,Fin de semana,202505,202
+C2,B2,Tarde,Fin de semana,202506,172
+C2,B2,Tarde,Laboral,202504,255
+C2,B2,Tarde,Laboral,202505,328
+C2,B2,Tarde,Laboral,202506,418
+C3,B0,Madrugada,Fin de semana,202504,1720
+C3,B0,Madrugada,Fin de semana,202505,3011
+C3,B0,Madrugada,Fin de semana,202506,4975
+C3,B0,Madrugada,Laboral,202504,3513
+C3,B0,Madrugada,Laboral,202505,4686
+C3,B0,Madrugada,Laboral,202506,5849
+C3,B0,Manana,Fin de semana,202504,3912
+C3,B0,Manana,Fin de semana,202505,6500
+C3,B0,Manana,Fin de semana,202506,8550
+C3,B0,Manana,Laboral,202504,33190
+C3,B0,Manana,Laboral,202505,36336
+C3,B0,Manana,Laboral,202506,44571
+C3,B0,Mediodia,Fin de semana,202504,14521
+C3,B0,Mediodia,Fin de semana,202505,20252
+C3,B0,Mediodia,Fin de semana,202506,29589
+C3,B0,Mediodia,Laboral,202504,36825
+C3,B0,Mediodia,Laboral,202505,46336
+C3,B0,Mediodia,Laboral,202506,53690
+C3,B0,Noche,Fin de semana,202504,3849
+C3,B0,Noche,Fin de semana,202505,6061
+C3,B0,Noche,Fin de semana,202506,9240
+C3,B0,Noche,Laboral,202504,15019
+C3,B0,Noche,Laboral,202505,19642
+C3,B0,Noche,Laboral,202506,28136
+C3,B0,Tarde,Fin de semana,202504,5621
+C3,B0,Tarde,Fin de semana,202505,7540
+C3,B0,Tarde,Fin de semana,202506,10383
+C3,B0,Tarde,Laboral,202504,31081
+C3,B0,Tarde,Laboral,202505,37175
+C3,B0,Tarde,Laboral,202506,45264
+C3,B1,Madrugada,Fin de semana,202504,910
+C3,B1,Madrugada,Fin de semana,202505,1600
+C3,B1,Madrugada,Fin de semana,202506,2914
+C3,B1,Madrugada,Laboral,202504,1020
+C3,B1,Madrugada,Laboral,202505,1570
+C3,B1,Madrugada,Laboral,202506,2374
+C3,B1,Manana,Fin de semana,202504,1088
+C3,B1,Manana,Fin de semana,202505,1937
+C3,B1,Manana,Fin de semana,202506,2961
+C3,B1,Manana,Laboral,202504,5653
+C3,B1,Manana,Laboral,202505,6656
+C3,B1,Manana,Laboral,202506,8743
+C3,B1,Mediodia,Fin de semana,202504,5258
+C3,B1,Mediodia,Fin de semana,202505,8163
+C3,B1,Mediodia,Fin de semana,202506,12738
+C3,B1,Mediodia,Laboral,202504,5582
+C3,B1,Mediodia,Laboral,202505,8724
+C3,B1,Mediodia,Laboral,202506,10220
+C3,B1,Noche,Fin de semana,202504,2684
+C3,B1,Noche,Fin de semana,202505,3988
+C3,B1,Noche,Fin de semana,202506,6465
+C3,B1,Noche,Laboral,202504,7563
+C3,B1,Noche,Laboral,202505,11330
+C3,B1,Noche,Laboral,202506,15829
+C3,B1,Tarde,Fin de semana,202504,3449
+C3,B1,Tarde,Fin de semana,202505,4735
+C3,B1,Tarde,Fin de semana,202506,6603
+C3,B1,Tarde,Laboral,202504,8697
+C3,B1,Tarde,Laboral,202505,13041
+C3,B1,Tarde,Laboral,202506,16362
+C3,B2,Madrugada,Fin de semana,202504,564
+C3,B2,Madrugada,Fin de semana,202505,1271
+C3,B2,Madrugada,Fin de semana,202506,2591
+C3,B2,Madrugada,Laboral,202504,576
+C3,B2,Madrugada,Laboral,202505,1093
+C3,B2,Madrugada,Laboral,202506,1603
+C3,B2,Manana,Fin de semana,202504,1121
+C3,B2,Manana,Fin de semana,202505,2600
+C3,B2,Manana,Fin de semana,202506,4120
+C3,B2,Manana,Laboral,202504,4590
+C3,B2,Manana,Laboral,202505,5721
+C3,B2,Manana,Laboral,202506,8145
+C3,B2,Mediodia,Fin de semana,202504,11104
+C3,B2,Mediodia,Fin de semana,202505,18411
+C3,B2,Mediodia,Fin de semana,202506,31460
+C3,B2,Mediodia,Laboral,202504,13357
+C3,B2,Mediodia,Laboral,202505,21585
+C3,B2,Mediodia,Laboral,202506,27353
+C3,B2,Noche,Fin de semana,202504,2795
+C3,B2,Noche,Fin de semana,202505,5709
+C3,B2,Noche,Fin de semana,202506,11451
+C3,B2,Noche,Laboral,202504,8465
+C3,B2,Noche,Laboral,202505,12778
+C3,B2,Noche,Laboral,202506,26690
+C3,B2,Tarde,Fin de semana,202504,6054
+C3,B2,Tarde,Fin de semana,202505,10121
+C3,B2,Tarde,Fin de semana,202506,16677
+C3,B2,Tarde,Laboral,202504,23958
+C3,B2,Tarde,Laboral,202505,33979
+C3,B2,Tarde,Laboral,202506,46721
+C4,B0,Madrugada,Fin de semana,202504,1
+C4,B0,Madrugada,Fin de semana,202505,7
+C4,B0,Madrugada,Fin de semana,202506,10
+C4,B0,Madrugada,Laboral,202504,5
+C4,B0,Madrugada,Laboral,202505,8
+C4,B0,Madrugada,Laboral,202506,4
+C4,B0,Manana,Fin de semana,202504,12
+C4,B0,Manana,Fin de semana,202505,9
+C4,B0,Manana,Fin de semana,202506,97
+C4,B0,Manana,Laboral,202504,46
+C4,B0,Manana,Laboral,202505,63
+C4,B0,Manana,Laboral,202506,64
+C4,B0,Mediodia,Fin de semana,202504,22
+C4,B0,Mediodia,Fin de semana,202505,21
+C4,B0,Mediodia,Fin de semana,202506,54
+C4,B0,Mediodia,Laboral,202504,78
+C4,B0,Mediodia,Laboral,202505,86
+C4,B0,Mediodia,Laboral,202506,75
+C4,B0,Noche,Fin de semana,202504,17
+C4,B0,Noche,Fin de semana,202505,16
+C4,B0,Noche,Fin de semana,202506,14
+C4,B0,Noche,Laboral,202504,34
+C4,B0,Noche,Laboral,202505,38
+C4,B0,Noche,Laboral,202506,33
+C4,B0,Tarde,Fin de semana,202504,9
+C4,B0,Tarde,Fin de semana,202505,15
+C4,B0,Tarde,Fin de semana,202506,15
+C4,B0,Tarde,Laboral,202504,54
+C4,B0,Tarde,Laboral,202505,65
+C4,B0,Tarde,Laboral,202506,62
+C4,B1,Madrugada,Fin de semana,202504,3
+C4,B1,Madrugada,Fin de semana,202505,5
+C4,B1,Madrugada,Fin de semana,202506,17
+C4,B1,Madrugada,Laboral,202504,7
+C4,B1,Madrugada,Laboral,202505,17
+C4,B1,Madrugada,Laboral,202506,11
+C4,B1,Manana,Fin de semana,202504,15
+C4,B1,Manana,Fin de semana,202505,17
+C4,B1,Manana,Fin de semana,202506,171
+C4,B1,Manana,Laboral,202504,59
+C4,B1,Manana,Laboral,202505,56
+C4,B1,Manana,Laboral,202506,74
+C4,B1,Mediodia,Fin de semana,202504,49
+C4,B1,Mediodia,Fin de semana,202505,64
+C4,B1,Mediodia,Fin de semana,202506,160
+C4,B1,Mediodia,Laboral,202504,87
+C4,B1,Mediodia,Laboral,202505,139
+C4,B1,Mediodia,Laboral,202506,134
+C4,B1,Noche,Fin de semana,202504,26
+C4,B1,Noche,Fin de semana,202505,22
+C4,B1,Noche,Fin de semana,202506,32
+C4,B1,Noche,Laboral,202504,54
+C4,B1,Noche,Laboral,202505,61
+C4,B1,Noche,Laboral,202506,88
+C4,B1,Tarde,Fin de semana,202504,20
+C4,B1,Tarde,Fin de semana,202505,41
+C4,B1,Tarde,Fin de semana,202506,35
+C4,B1,Tarde,Laboral,202504,100
+C4,B1,Tarde,Laboral,202505,152
+C4,B1,Tarde,Laboral,202506,141
+C4,B2,Manana,Fin de semana,202504,1
+C4,B2,Manana,Fin de semana,202506,1
+C4,B2,Mediodia,Fin de semana,202504,10
+C4,B2,Mediodia,Fin de semana,202505,7
+C4,B2,Mediodia,Fin de semana,202506,13
+C4,B2,Mediodia,Laboral,202504,8
+C4,B2,Mediodia,Laboral,202505,18
+C4,B2,Mediodia,Laboral,202506,16
+C4,B2,Noche,Fin de semana,202505,2
+C4,B2,Noche,Fin de semana,202506,5
+C4,B2,Noche,Laboral,202504,1
+C4,B2,Noche,Laboral,202505,4
+C4,B2,Tarde,Fin de semana,202504,3
+C4,B2,Tarde,Fin de semana,202505,8
+C4,B2,Tarde,Fin de semana,202506,3
+C4,B2,Tarde,Laboral,202504,12
+C4,B2,Tarde,Laboral,202505,18
+C4,B2,Tarde,Laboral,202506,10
+Movilidad dispersa,B0,Madrugada,Fin de semana,202504,526
+Movilidad dispersa,B0,Madrugada,Fin de semana,202505,850
+Movilidad dispersa,B0,Madrugada,Fin de semana,202506,1305
+Movilidad dispersa,B0,Madrugada,Laboral,202504,1062
+Movilidad dispersa,B0,Madrugada,Laboral,202505,1333
+Movilidad dispersa,B0,Madrugada,Laboral,202506,1758
+Movilidad dispersa,B0,Manana,Fin de semana,202504,953
+Movilidad dispersa,B0,Manana,Fin de semana,202505,1388
+Movilidad dispersa,B0,Manana,Fin de semana,202506,1739
+Movilidad dispersa,B0,Manana,Laboral,202504,5995
+Movilidad dispersa,B0,Manana,Laboral,202505,6300
+Movilidad dispersa,B0,Manana,Laboral,202506,7616
+Movilidad dispersa,B0,Mediodia,Fin de semana,202504,3322
+Movilidad dispersa,B0,Mediodia,Fin de semana,202505,4690
+Movilidad dispersa,B0,Mediodia,Fin de semana,202506,7003
+Movilidad dispersa,B0,Mediodia,Laboral,202504,8296
+Movilidad dispersa,B0,Mediodia,Laboral,202505,9666
+Movilidad dispersa,B0,Mediodia,Laboral,202506,11281
+Movilidad dispersa,B0,Noche,Fin de semana,202504,1064
+Movilidad dispersa,B0,Noche,Fin de semana,202505,1546
+Movilidad dispersa,B0,Noche,Fin de semana,202506,2493
+Movilidad dispersa,B0,Noche,Laboral,202504,4100
+Movilidad dispersa,B0,Noche,Laboral,202505,4898
+Movilidad dispersa,B0,Noche,Laboral,202506,7694
+Movilidad dispersa,B0,Tarde,Fin de semana,202504,1383
+Movilidad dispersa,B0,Tarde,Fin de semana,202505,1877
+Movilidad dispersa,B0,Tarde,Fin de semana,202506,2615
+Movilidad dispersa,B0,Tarde,Laboral,202504,6110
+Movilidad dispersa,B0,Tarde,Laboral,202505,6843
+Movilidad dispersa,B0,Tarde,Laboral,202506,8362
+Movilidad dispersa,B1,Madrugada,Fin de semana,202504,864
+Movilidad dispersa,B1,Madrugada,Fin de semana,202505,1356
+Movilidad dispersa,B1,Madrugada,Fin de semana,202506,2249
+Movilidad dispersa,B1,Madrugada,Laboral,202504,1116
+Movilidad dispersa,B1,Madrugada,Laboral,202505,1478
+Movilidad dispersa,B1,Madrugada,Laboral,202506,2118
+Movilidad dispersa,B1,Manana,Fin de semana,202504,954
+Movilidad dispersa,B1,Manana,Fin de semana,202505,1641
+Movilidad dispersa,B1,Manana,Fin de semana,202506,2546
+Movilidad dispersa,B1,Manana,Laboral,202504,6410
+Movilidad dispersa,B1,Manana,Laboral,202505,7322
+Movilidad dispersa,B1,Manana,Laboral,202506,9229
+Movilidad dispersa,B1,Mediodia,Fin de semana,202504,5136
+Movilidad dispersa,B1,Mediodia,Fin de semana,202505,8120
+Movilidad dispersa,B1,Mediodia,Fin de semana,202506,11685
+Movilidad dispersa,B1,Mediodia,Laboral,202504,7649
+Movilidad dispersa,B1,Mediodia,Laboral,202505,10615
+Movilidad dispersa,B1,Mediodia,Laboral,202506,11946
+Movilidad dispersa,B1,Noche,Fin de semana,202504,2187
+Movilidad dispersa,B1,Noche,Fin de semana,202505,3457
+Movilidad dispersa,B1,Noche,Fin de semana,202506,5572
+Movilidad dispersa,B1,Noche,Laboral,202504,6124
+Movilidad dispersa,B1,Noche,Laboral,202505,8417
+Movilidad dispersa,B1,Noche,Laboral,202506,13240
+Movilidad dispersa,B1,Tarde,Fin de semana,202504,2929
+Movilidad dispersa,B1,Tarde,Fin de semana,202505,4345
+Movilidad dispersa,B1,Tarde,Fin de semana,202506,6238
+Movilidad dispersa,B1,Tarde,Laboral,202504,9369
+Movilidad dispersa,B1,Tarde,Laboral,202505,12754
+Movilidad dispersa,B1,Tarde,Laboral,202506,15338
+Movilidad dispersa,B2,Madrugada,Fin de semana,202504,55
+Movilidad dispersa,B2,Madrugada,Fin de semana,202505,107
+Movilidad dispersa,B2,Madrugada,Fin de semana,202506,232
+Movilidad dispersa,B2,Madrugada,Laboral,202504,86
+Movilidad dispersa,B2,Madrugada,Laboral,202505,116
+Movilidad dispersa,B2,Madrugada,Laboral,202506,227
+Movilidad dispersa,B2,Manana,Fin de semana,202504,148
+Movilidad dispersa,B2,Manana,Fin de semana,202505,347
+Movilidad dispersa,B2,Manana,Fin de semana,202506,430
+Movilidad dispersa,B2,Manana,Laboral,202504,540
+Movilidad dispersa,B2,Manana,Laboral,202505,681
+Movilidad dispersa,B2,Manana,Laboral,202506,947
+Movilidad dispersa,B2,Mediodia,Fin de semana,202504,1449
+Movilidad dispersa,B2,Mediodia,Fin de semana,202505,2657
+Movilidad dispersa,B2,Mediodia,Fin de semana,202506,5303
+Movilidad dispersa,B2,Mediodia,Laboral,202504,1942
+Movilidad dispersa,B2,Mediodia,Laboral,202505,3326
+Movilidad dispersa,B2,Mediodia,Laboral,202506,4150
+Movilidad dispersa,B2,Noche,Fin de semana,202504,375
+Movilidad dispersa,B2,Noche,Fin de semana,202505,733
+Movilidad dispersa,B2,Noche,Fin de semana,202506,1658
+Movilidad dispersa,B2,Noche,Laboral,202504,960
+Movilidad dispersa,B2,Noche,Laboral,202505,1830
+Movilidad dispersa,B2,Noche,Laboral,202506,4684
+Movilidad dispersa,B2,Tarde,Fin de semana,202504,926
+Movilidad dispersa,B2,Tarde,Fin de semana,202505,1619
+Movilidad dispersa,B2,Tarde,Fin de semana,202506,2861
+Movilidad dispersa,B2,Tarde,Laboral,202504,2412
+Movilidad dispersa,B2,Tarde,Laboral,202505,3566
+Movilidad dispersa,B2,Tarde,Laboral,202506,5216

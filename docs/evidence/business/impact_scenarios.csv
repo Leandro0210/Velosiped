@@ -1,0 +1,16 @@
+id,scenario,target_trips,assumed_improvement_rate,estimated_affected_equivalents,unit,result_type,realized_benefit_verified
+R01,Conservador,327461,0.01,3275,Viajes equivalentes con una mejora hipotetica de servicio,hypothetical,False
+R01,Base,327461,0.03,9824,Viajes equivalentes con una mejora hipotetica de servicio,hypothetical,False
+R01,Optimista,327461,0.05,16373,Viajes equivalentes con una mejora hipotetica de servicio,hypothetical,False
+R02,Conservador,267307,0.01,2673,Viajes equivalentes con una mejora hipotetica de servicio electrico,hypothetical,False
+R02,Base,267307,0.03,8019,Viajes equivalentes con una mejora hipotetica de servicio electrico,hypothetical,False
+R02,Optimista,267307,0.05,13365,Viajes equivalentes con una mejora hipotetica de servicio electrico,hypothetical,False
+R03,Conservador,96153,0.01,962,Viajes historicos equivalentes con respuesta favorable hipotetica,hypothetical,False
+R03,Base,96153,0.03,2885,Viajes historicos equivalentes con respuesta favorable hipotetica,hypothetical,False
+R03,Optimista,96153,0.05,4808,Viajes historicos equivalentes con respuesta favorable hipotetica,hypothetical,False
+R04,Conservador,356055,0.01,3561,Viajes equivalentes potencialmente beneficiados por mejoras de cobertura,hypothetical,False
+R04,Base,356055,0.03,10682,Viajes equivalentes potencialmente beneficiados por mejoras de cobertura,hypothetical,False
+R04,Optimista,356055,0.05,17803,Viajes equivalentes potencialmente beneficiados por mejoras de cobertura,hypothetical,False
+R05,Conservador,1828,0.1,183,Registros incompletos equivalentes potencialmente evitados,hypothetical,False
+R05,Base,1828,0.25,457,Registros incompletos equivalentes potencialmente evitados,hypothetical,False
+R05,Optimista,1828,0.5,914,Registros incompletos equivalentes potencialmente evitados,hypothetical,False

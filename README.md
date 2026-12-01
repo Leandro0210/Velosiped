@@ -47,7 +47,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] Clustering espacial.
 - [x] Clustering escalable.
 - [x] ACM y AFM.
-- [ ] Interpretación de negocio.
+- [x] Interpretación de negocio.
 - [ ] Lakehouse Medallion.
 - [ ] Modelo dimensional.
 - [ ] Consultas OLAP.
@@ -255,3 +255,54 @@ la variable VELOSIPED_REBUILD_FACTORIAL=1.
 - [Matriz RV](docs/evidence/factorial/mfa_rv_matrix.csv)
 - [Gráficos](docs/evidence/factorial/figures/)
 - [Pruebas](docs/evidence/factorial/test_results.txt)
+
+
+## Inteligencia de negocio y decisiones gerenciales
+
+Se integraron las segmentaciones espaciales y de
+comportamiento con los resultados del ACM y AFM.
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes representados | 1.552.701 |
+| Combinaciones de segmentos observadas | 16 de 18 |
+| Recomendaciones cuantificadas | 5 |
+| Escenarios hipotéticos de impacto | 15 |
+| Esquemas de priorización | 4 |
+| Viajes únicos incluidos en las recomendaciones | 839.072 |
+| Cobertura histórica de poblaciones objetivo | 54,04% |
+| KPIs gerenciales | 9 |
+| Gráficos generados | 8 |
+| Pruebas acumuladas aprobadas | 61 |
+
+La redistribución preventiva y la evaluación de
+disponibilidad en C3 constituyen la primera prioridad
+operativa en los cuatro esquemas evaluados.
+
+Las estimaciones de impacto son hipotéticas.
+
+### Reproducción
+
+El módulo utiliza las evidencias factoriales
+versionadas y no requiere volver a entrenar modelos.
+
+```bash
+docker compose run --rm analytics python src/analytics/business_intelligence.py
+docker compose run --rm analytics python src/analytics/build_business_notebook.py
+docker compose run --rm analytics jupyter nbconvert --to notebook --execute notebooks/05_business_intelligence.ipynb --output 05_business_intelligence.executed.ipynb --output-dir artifacts/business --ExecutePreprocessor.timeout=-1
+docker compose run --rm analytics jupyter nbconvert --to html artifacts/business/05_business_intelligence.executed.ipynb
+docker compose run --rm analytics python -m pytest tests/test_business_artifacts.py -v
+```
+
+### Evidencias
+
+- [Interpretación de negocio](docs/evidence/business/README.md)
+- [Notebook ejecutado](docs/evidence/business/05_business_intelligence.executed.ipynb)
+- [Matriz integrada](docs/evidence/business/zone_behavior_matrix.csv)
+- [Prioridades](docs/evidence/business/recommendation_priorities.csv)
+- [Escenarios de impacto](docs/evidence/business/impact_scenarios.csv)
+- [Sensibilidad](docs/evidence/business/priority_sensitivity.csv)
+- [Plan de acción](docs/evidence/business/business_action_plan.csv)
+- [KPIs](docs/evidence/business/business_kpis.csv)
+- [Gráficos](docs/evidence/business/figures/)
+- [Pruebas automatizadas](docs/evidence/business/test_results.txt)

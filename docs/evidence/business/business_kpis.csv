@@ -1,0 +1,10 @@
+kpi_id,name,numerator,denominator,metric_type,value,unit,formula,filters,source,period_start,period_end,business_use
+KPI01,Viajes registrados,1552701,1552701,count,1552701.0,viajes,numerator,{},docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Volumen de demanda observada
+KPI02,Participacion electrica,973858,1552701,pct,62.72025328765809,%,100 * numerator / denominator,"{""bicicleta"": [""Electrica""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Planificacion de flota
+KPI03,Participacion de miembros,968755,1552701,pct,62.39160018574085,%,100 * numerator / denominator,"{""cliente"": [""Miembro""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Composicion comercial
+KPI04,Demanda en zona C3,1128557,1552701,pct,72.68347222034377,%,100 * numerator / denominator,"{""zona"": [""C3""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Concentracion espacial
+KPI05,Movilidad dispersa,356055,1552701,pct,22.93133062965761,%,100 * numerator / denominator,"{""zona"": [""Movilidad dispersa""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Evaluacion territorial
+KPI06,Demanda vespertina,439115,1552701,pct,28.280718567193553,%,100 * numerator / denominator,"{""horario"": [""Tarde""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Planificacion horaria
+KPI07,Distancia desconocida,1828,1552701,pct,0.11773032927781975,%,100 * numerator / denominator,"{""distancia"": [""Desconocida""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Calidad de datos
+KPI08,Registro completo de estaciones,1045853,1552701,pct,67.35701207122298,%,100 * numerator / denominator,"{""estaciones"": [""Ambas registradas""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Completitud del registro
+KPI09,Viajes de 30 minutos o mas,148363,1552701,pct,9.555155822015958,%,100 * numerator / denominator,"{""duracion"": [""30 min o mas""]}",docs/evidence/factorial/factorial_profiles.csv,2025-04-01,2025-06-30,Analisis comercial
