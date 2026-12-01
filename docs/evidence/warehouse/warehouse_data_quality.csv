@@ -1,0 +1,34 @@
+rule_id,source_month,trips,affected_rows,action,name,severity,affected_pct,quality_rules_version
+DQ01,202504,371341,0,block_publication,Integridad del identificador,critical,0.0,dq_v1
+DQ02,202504,371341,0,preserve_and_flag,Validez temporal,high,0.0,dq_v1
+DQ03,202504,371341,0,preserve_and_flag,Duracion positiva,high,0.0,dq_v1
+DQ04,202504,371341,300,preserve_and_flag,Duracion atipica,medium,0.08078827815942759,dq_v1
+DQ05,202504,371341,71196,preserve_and_flag,Estacion de origen faltante,medium,19.172674172795357,dq_v1
+DQ06,202504,371341,73635,preserve_and_flag,Estacion de destino faltante,medium,19.829482874231502,dq_v1
+DQ07,202504,371341,0,preserve_and_flag,Coordenadas de origen invalidas,high,0.0,dq_v1
+DQ08,202504,371341,289,preserve_and_flag,Coordenadas de destino invalidas,medium,0.07782604129358191,dq_v1
+DQ09,202504,371341,0,block_publication,Integridad de segmentacion,critical,0.0,dq_v1
+DQ10,202504,371341,0,block_publication,Validez de categorias,critical,0.0,dq_v1
+DQ_ANY,202504,371341,112490,monitor,Al menos una incidencia,summary,30.292911367180032,dq_v1
+DQ01,202505,502456,0,block_publication,Integridad del identificador,critical,0.0,dq_v1
+DQ02,202505,502456,0,preserve_and_flag,Validez temporal,high,0.0,dq_v1
+DQ03,202505,502456,0,preserve_and_flag,Duracion positiva,high,0.0,dq_v1
+DQ04,202505,502456,563,preserve_and_flag,Duracion atipica,medium,0.11204961230436097,dq_v1
+DQ05,202505,502456,103360,preserve_and_flag,Estacion de origen faltante,medium,20.570955466747336,dq_v1
+DQ06,202505,502456,107436,preserve_and_flag,Estacion de destino faltante,medium,21.382170777142676,dq_v1
+DQ07,202505,502456,0,preserve_and_flag,Coordenadas de origen invalidas,high,0.0,dq_v1
+DQ08,202505,502456,551,preserve_and_flag,Coordenadas de destino invalidas,medium,0.1096613434808222,dq_v1
+DQ09,202505,502456,0,block_publication,Integridad de segmentacion,critical,0.0,dq_v1
+DQ10,202505,502456,0,block_publication,Validez de categorias,critical,0.0,dq_v1
+DQ_ANY,202505,502456,161835,monitor,Al menos una incidencia,summary,32.20879042144984,dq_v1
+DQ01,202506,678904,0,block_publication,Integridad del identificador,critical,0.0,dq_v1
+DQ02,202506,678904,0,preserve_and_flag,Validez temporal,high,0.0,dq_v1
+DQ03,202506,678904,0,preserve_and_flag,Duracion positiva,high,0.0,dq_v1
+DQ04,202506,678904,983,preserve_and_flag,Duracion atipica,medium,0.14479219447815891,dq_v1
+DQ05,202506,678904,150904,preserve_and_flag,Estacion de origen faltante,medium,22.227590351507725,dq_v1
+DQ06,202506,678904,156772,preserve_and_flag,Estacion de destino faltante,medium,23.09192463146483,dq_v1
+DQ07,202506,678904,0,preserve_and_flag,Coordenadas de origen invalidas,high,0.0,dq_v1
+DQ08,202506,678904,988,preserve_and_flag,Coordenadas de destino invalidas,medium,0.14552867563013328,dq_v1
+DQ09,202506,678904,0,block_publication,Integridad de segmentacion,critical,0.0,dq_v1
+DQ10,202506,678904,0,block_publication,Validez de categorias,critical,0.0,dq_v1
+DQ_ANY,202506,678904,232559,monitor,Al menos una incidencia,summary,34.255064044400974,dq_v1

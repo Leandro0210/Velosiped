@@ -49,7 +49,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] ACM y AFM.
 - [x] Interpretación de negocio.
 - [x] Lakehouse Medallion.
-- [ ] Modelo dimensional.
+- [x] Modelo dimensional.
 - [ ] Consultas OLAP.
 - [ ] Dashboard gerencial.
 - [ ] Arquitectura de referencia.
@@ -341,3 +341,40 @@ Medallion utilizando Apache Spark y Delta Lake.
 - [Time Travel](docs/evidence/lakehouse/time_travel_report.json)
 - [Registros transaccionales](docs/evidence/lakehouse/transactions/)
 - [Pruebas automatizadas](docs/evidence/lakehouse/test_results.txt)
+
+
+## Modelo dimensional y SCD tipo 2
+
+Se implemento un esquema estrella mediante Apache Spark
+y Delta Lake, con cuatro dimensiones y una tabla de hechos.
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes conservados | 1.552.701 |
+| Tablas dimensionales Delta | 5 |
+| Claves foraneas validadas | 6 |
+| Violaciones de integridad referencial | 0 |
+| Estaciones conocidas | 2.910 |
+| Filas de dimension tiempo | 2.208 |
+| Segmentos logicos | 9 |
+| Versiones de segmentos almacenadas | 10 |
+| Viajes historicos B1 conservados | 373.229 |
+| Filas de reporte historico comparadas | 48 |
+| Discrepancias historicas | 0 |
+| Filas Gold reconciliadas | 68.742 |
+| KPIs reconciliados | 36 |
+| Pruebas acumuladas aprobadas | 97 |
+
+### Evidencias
+
+- [Documentacion y reproduccion](docs/evidence/warehouse/README.md)
+- [Notebook ejecutado](docs/evidence/warehouse/07_dimensional_model.executed.ipynb)
+- [Esquema estrella](docs/evidence/warehouse/figures/01_star_schema.png)
+- [Reporte de dimensiones](docs/evidence/warehouse/dimensions_report.json)
+- [Reporte de hechos](docs/evidence/warehouse/facts_report.json)
+- [SCD tipo 2](docs/evidence/warehouse/scd_report.json)
+- [Reporte historico anterior](docs/evidence/warehouse/scd_history_before.csv)
+- [Reporte historico posterior](docs/evidence/warehouse/scd_history_after.csv)
+- [Reconciliacion Gold](docs/evidence/warehouse/gold_reconciliation_report.json)
+- [Transacciones Delta](docs/evidence/warehouse/transactions/)
+- [Pruebas automatizadas](docs/evidence/warehouse/test_results.txt)

@@ -1,0 +1,58 @@
+[
+    {
+        "table": "dim_estacion",
+        "version": 0,
+        "source": "data/lakehouse/gold/star_schema/dim_estacion/_delta_log/00000000000000000000.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_estacion/00000000000000000000.json",
+        "sha256": "fa4b9dc20d096be8deb0c3bab206b907d239076b90ae4869dffc846e31f908ca"
+    },
+    {
+        "table": "dim_tiempo",
+        "version": 0,
+        "source": "data/lakehouse/gold/star_schema/dim_tiempo/_delta_log/00000000000000000000.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_tiempo/00000000000000000000.json",
+        "sha256": "a53de1b329d72554971a7fa8bbcf03cd2e8cb7432a0481b6f1b80c5dceada7de"
+    },
+    {
+        "table": "dim_tiempo",
+        "version": 1,
+        "source": "data/lakehouse/gold/star_schema/dim_tiempo/_delta_log/00000000000000000001.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_tiempo/00000000000000000001.json",
+        "sha256": "6045db8c9c679cda7b82397e95a708f72442866f04600d72d06737220c34c602"
+    },
+    {
+        "table": "dim_usuario",
+        "version": 0,
+        "source": "data/lakehouse/gold/star_schema/dim_usuario/_delta_log/00000000000000000000.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_usuario/00000000000000000000.json",
+        "sha256": "947289317ed47ef60f74d5d756ebfb92a563c53923892a4a88492009dc3b5637"
+    },
+    {
+        "table": "dim_segmento",
+        "version": 0,
+        "source": "data/lakehouse/gold/star_schema/dim_segmento/_delta_log/00000000000000000000.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_segmento/00000000000000000000.json",
+        "sha256": "2d3f321a177d51136165abc0bbef120012ac752bf2d46d6e238ce78b2b68be85"
+    },
+    {
+        "table": "dim_segmento",
+        "version": 1,
+        "source": "data/lakehouse/gold/star_schema/dim_segmento/_delta_log/00000000000000000001.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_segmento/00000000000000000001.json",
+        "sha256": "5e621dc72940471178848d36e9c25464d7d00d82bdea10eb1358d4d8e9c4a09a"
+    },
+    {
+        "table": "dim_segmento",
+        "version": 2,
+        "source": "data/lakehouse/gold/star_schema/dim_segmento/_delta_log/00000000000000000002.json",
+        "evidence": "docs/evidence/warehouse/transactions/dim_segmento/00000000000000000002.json",
+        "sha256": "7c255fbf542c134bc1ad7db94836d88c5a29d91cfbd6c3dbec1a76b3ad1eb913"
+    },
+    {
+        "table": "fact_viajes",
+        "version": 0,
+        "source": "data/lakehouse/gold/star_schema/fact_viajes/_delta_log/00000000000000000000.json",
+        "evidence": "docs/evidence/warehouse/transactions/fact_viajes/00000000000000000000.json",
+        "sha256": "1606b60d087838ec51b3415b1af9f584c3e82040084dc8aaebf2976aebb397ea"
+    }
+]

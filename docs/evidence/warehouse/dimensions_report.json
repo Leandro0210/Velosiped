@@ -1,0 +1,111 @@
+{
+    "status": "passed",
+    "source_silver_version": 1,
+    "source_trips": 1552701,
+    "dimensions": {
+        "dim_estacion": {
+            "table": "dim_estacion",
+            "path": "data/lakehouse/gold/star_schema/dim_estacion",
+            "action": "validated_existing",
+            "rows": 2911,
+            "surrogate_key": "estacion_sk",
+            "natural_key": [
+                "station_id"
+            ],
+            "unique_surrogate_keys": true,
+            "unique_natural_keys": true,
+            "stored_values_reconciled": true,
+            "format": "delta",
+            "delta_version": 0,
+            "active_files": 1,
+            "active_bytes": 49033
+        },
+        "dim_tiempo": {
+            "table": "dim_tiempo",
+            "path": "data/lakehouse/gold/star_schema/dim_tiempo",
+            "action": "validated_existing",
+            "rows": 2208,
+            "surrogate_key": "tiempo_sk",
+            "natural_key": [
+                "fecha",
+                "hora"
+            ],
+            "unique_surrogate_keys": true,
+            "unique_natural_keys": true,
+            "stored_values_reconciled": true,
+            "format": "delta",
+            "delta_version": 1,
+            "active_files": 2,
+            "active_bytes": 18531
+        },
+        "dim_usuario": {
+            "table": "dim_usuario",
+            "path": "data/lakehouse/gold/star_schema/dim_usuario",
+            "action": "validated_existing",
+            "rows": 2,
+            "surrogate_key": "usuario_sk",
+            "natural_key": [
+                "member_casual"
+            ],
+            "unique_surrogate_keys": true,
+            "unique_natural_keys": true,
+            "stored_values_reconciled": true,
+            "format": "delta",
+            "delta_version": 0,
+            "active_files": 1,
+            "active_bytes": 1041
+        },
+        "dim_segmento": {
+            "table": "dim_segmento",
+            "path": "data/lakehouse/gold/star_schema/dim_segmento",
+            "action": "validated_existing",
+            "rows": 9,
+            "surrogate_key": "segmento_sk",
+            "natural_key": [
+                "tipo_segmento",
+                "codigo_segmento",
+                "version_definicion"
+            ],
+            "unique_surrogate_keys": true,
+            "unique_natural_keys": true,
+            "stored_values_reconciled": true,
+            "format": "delta",
+            "delta_version": 1,
+            "active_files": 1,
+            "active_bytes": 3099
+        }
+    },
+    "station_statistics": {
+        "known_stations": 2910,
+        "unknown_dimension_rows": 1,
+        "represented_station_events": 3105402,
+        "unknown_station_events": 663303
+    },
+    "source_coverage": {
+        "unmatched_station_ids": 0,
+        "unmatched_time_keys": 0,
+        "unmatched_user_types": 0,
+        "unmatched_spatial_segments": 0,
+        "unmatched_behavior_segments": 0
+    },
+    "calendar_days": 92,
+    "calendar_hours": 2208,
+    "calendar_start": "2025-03-31",
+    "calendar_end": "2025-06-30",
+    "nominal_period_start": "2025-04-01",
+    "nominal_period_end": "2025-06-30",
+    "temporal_validation": {
+        "minimum_date": "2025-03-31",
+        "maximum_date": "2025-06-30",
+        "trips_before_nominal_period": 11,
+        "trips_after_nominal_period": 0
+    },
+    "user_types": 2,
+    "spatial_segments": 6,
+    "behavior_segments": 3,
+    "duplicate_station_names": 1304,
+    "unknown_station_key": 0,
+    "scd_initial_version": 1,
+    "scd_validity_policy": "Retrospective analytical validity from the earliest observed trip date",
+    "elapsed_seconds": 113.74443799599999
+}

@@ -1,0 +1,20 @@
+{
+    "source_silver_version": 1,
+    "reference_gold_version": 0,
+    "expected_trips": 1552701,
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "unknown_station_key": 0,
+    "behavior_model_version": "bkm_v1",
+    "spatial_model_version": "optics_v1",
+    "initial_definition_version": 1,
+    "tables": {
+        "dim_estacion": "data/lakehouse/gold/star_schema/dim_estacion",
+        "dim_tiempo": "data/lakehouse/gold/star_schema/dim_tiempo",
+        "dim_usuario": "data/lakehouse/gold/star_schema/dim_usuario",
+        "dim_segmento": "data/lakehouse/gold/star_schema/dim_segmento",
+        "fact_viajes": "data/lakehouse/gold/star_schema/fact_viajes"
+    },
+    "calendar_start": "2025-03-31",
+    "calendar_end": "2025-06-30"
+}

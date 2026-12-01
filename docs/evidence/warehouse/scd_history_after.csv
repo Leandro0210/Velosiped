@@ -1,0 +1,49 @@
+source_month,zona,segmento,nombre_segmento,version_definicion,segmento_sk,trips,duration_sum_min,distance_sum_km,valid_distance_trips
+202504,C0,B0,Movilidad urbana de corta distancia,1,7,233,2753.180611,336.404019,233
+202504,C0,B2,Movilidad extendida con mayor actividad vespertina,1,9,25,5342.035616,130.412876,22
+202504,C1,B0,Movilidad urbana de corta distancia,1,7,211,1840.324445,205.429789,211
+202504,C1,B1,Movilidad intermedia con mayor uso electrico,1,8,26,650.509636,133.189474,26
+202504,C1,B2,Movilidad extendida con mayor actividad vespertina,1,9,51,4798.486833,263.946996,49
+202504,C2,B0,Movilidad urbana de corta distancia,1,7,20659,163056.386018,20075.033417,20658
+202504,C2,B2,Movilidad extendida con mayor actividad vespertina,1,9,1222,82960.017974,10410.563649,1208
+202504,C3,B0,Movilidad urbana de corta distancia,1,7,149251,1017520.896111,159645.694461,149251
+202504,C3,B1,Movilidad intermedia con mayor uso electrico,1,8,41904,607017.161645,122254.787163,41887
+202504,C3,B2,Movilidad extendida con mayor actividad vespertina,1,9,72584,2089867.174131,271058.512122,72430
+202504,C4,B0,Movilidad urbana de corta distancia,1,7,278,1310.067790,165.604253,278
+202504,C4,B1,Movilidad intermedia con mayor uso electrico,1,8,420,20111.647938,1482.559239,412
+202504,C4,B2,Movilidad extendida con mayor actividad vespertina,1,9,35,1350.835451,299.450384,35
+202504,Movilidad dispersa,B0,Movilidad urbana de corta distancia,1,7,32811,219132.252356,31784.420980,32808
+202504,Movilidad dispersa,B1,Movilidad intermedia con mayor uso electrico,1,8,42738,775937.003922,129710.449943,42687
+202504,Movilidad dispersa,B2,Movilidad extendida con mayor actividad vespertina,1,9,8893,324229.365976,39723.973860,8857
+202505,C0,B0,Movilidad urbana de corta distancia,1,7,318,4558.418903,454.964870,318
+202505,C0,B2,Movilidad extendida con mayor actividad vespertina,1,9,59,7639.072102,342.160418,55
+202505,C1,B0,Movilidad urbana de corta distancia,1,7,306,2883.034295,268.639449,306
+202505,C1,B1,Movilidad intermedia con mayor uso electrico,1,8,38,612.000518,144.128127,38
+202505,C1,B2,Movilidad extendida con mayor actividad vespertina,1,9,105,7788.985961,442.343261,102
+202505,C2,B0,Movilidad urbana de corta distancia,1,7,22585,179415.835785,22623.749370,22584
+202505,C2,B2,Movilidad extendida con mayor actividad vespertina,1,9,1657,110379.141805,13918.410042,1642
+202505,C3,B0,Movilidad urbana de corta distancia,1,7,187539,1351904.682703,194958.938994,187539
+202505,C3,B1,Movilidad intermedia con mayor uso electrico,1,8,61744,920728.012929,178976.885773,61718
+202505,C3,B2,Movilidad extendida con mayor actividad vespertina,1,9,113268,3635271.358730,416067.514278,112927
+202505,C4,B0,Movilidad urbana de corta distancia,1,7,328,1709.060582,211.495135,328
+202505,C4,B1,Movilidad intermedia con mayor uso electrico,1,8,574,16322.161697,2031.653832,571
+202505,C4,B2,Movilidad extendida con mayor actividad vespertina,1,9,57,5726.190652,443.454680,55
+202505,Movilidad dispersa,B0,Movilidad urbana de corta distancia,1,7,39391,282677.653642,37805.677827,39384
+202505,Movilidad dispersa,B1,Movilidad intermedia con mayor uso electrico,1,8,59505,1101334.463771,182021.558224,59446
+202505,Movilidad dispersa,B2,Movilidad extendida con mayor actividad vespertina,1,9,14982,599522.630815,66821.821268,14892
+202506,C0,B0,Movilidad urbana de corta distancia,1,7,313,5374.063163,447.330165,312
+202506,C0,B2,Movilidad extendida con mayor actividad vespertina,1,9,64,8685.303132,281.883950,60
+202506,C1,B0,Movilidad urbana de corta distancia,1,7,334,3299.030973,315.969005,334
+202506,C1,B1,Movilidad intermedia con mayor uso electrico,1,8,47,812.922131,185.201836,47
+202506,C1,B2,Movilidad extendida con mayor actividad vespertina,1,9,98,7992.815601,420.074063,96
+202506,C2,B0,Movilidad urbana de corta distancia,1,7,14612,163284.387502,15919.593719,14610
+202506,C2,B2,Movilidad extendida con mayor actividad vespertina,1,9,2095,145597.055507,18224.867508,2071
+202506,C3,B0,Movilidad urbana de corta distancia,1,7,240247,1841811.937430,244722.160263,240241
+202506,C3,B1,Movilidad intermedia con mayor uso electrico,1,8,85209,1333464.060268,244911.509418,85168
+202506,C3,B2,Movilidad extendida con mayor actividad vespertina,1,9,176811,6024050.653067,633033.347688,176136
+202506,C4,B0,Movilidad urbana de corta distancia,1,7,428,2204.684692,271.382874,428
+202506,C4,B1,Movilidad intermedia con mayor uso electrico,1,8,863,23013.980660,3254.863054,860
+202506,C4,B2,Movilidad extendida con mayor actividad vespertina,1,9,48,2331.697365,372.974349,48
+202506,Movilidad dispersa,B0,Movilidad urbana de corta distancia,1,7,51866,396882.654730,47364.739176,51849
+202506,Movilidad dispersa,B1,Movilidad intermedia con mayor uso electrico,1,8,80161,1558655.502132,250576.654062,80075
+202506,Movilidad dispersa,B2,Movilidad extendida con mayor actividad vespertina,1,9,25708,958339.544848,112243.051003,25581

@@ -1,0 +1,4 @@
+
+docs/evidence/lakehouse/transactions/** -text
+docs/evidence/warehouse/transactions/** -text
+docs/evidence/warehouse/scd_history_*.csv -text

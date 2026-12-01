@@ -1,0 +1,10 @@
+segmento_sk,tipo_segmento,codigo_segmento,nombre_segmento,modelo_origen,version_definicion,vigente_desde,vigente_hasta,es_actual
+1,espacial,C0,Nucleo de baja actividad A,optics_v1,1,2025-03-31,,True
+2,espacial,C1,Nucleo de baja actividad B,optics_v1,1,2025-03-31,,True
+3,espacial,C2,Nucleo secundario de demanda,optics_v1,1,2025-03-31,,True
+4,espacial,C3,Nucleo de demanda intensiva,optics_v1,1,2025-03-31,,True
+5,espacial,C4,Nucleo de demanda moderada-baja,optics_v1,1,2025-03-31,,True
+6,espacial,Movilidad dispersa,Movilidad dispersa,optics_v1,1,2025-03-31,,True
+7,comportamiento,B0,Movilidad urbana de corta distancia,bkm_v1,1,2025-03-31,,True
+8,comportamiento,B1,Movilidad intermedia con mayor uso electrico,bkm_v1,1,2025-03-31,,True
+9,comportamiento,B2,Movilidad extendida con mayor actividad vespertina,bkm_v1,1,2025-03-31,,True

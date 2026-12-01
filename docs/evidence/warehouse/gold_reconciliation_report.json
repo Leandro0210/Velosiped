@@ -1,0 +1,69 @@
+{
+    "status": "passed",
+    "represented_trips": 1552701,
+    "fact_delta_version": 0,
+    "dimension_versions": {
+        "dim_estacion": 0,
+        "dim_tiempo": 1,
+        "dim_usuario": 0,
+        "dim_segmento": 2
+    },
+    "reference_gold_version": 0,
+    "gold_tables_validated": 4,
+    "total_gold_rows_reconciled": 68742,
+    "results": {
+        "gold_segment": {
+            "table": "gold_segment",
+            "expected_rows": 60570,
+            "actual_rows": 60570,
+            "compared_columns": 25,
+            "missing_rows": 0,
+            "unexpected_rows": 0
+        },
+        "gold_station": {
+            "table": "gold_station",
+            "expected_rows": 8103,
+            "actual_rows": 8103,
+            "compared_columns": 5,
+            "missing_rows": 0,
+            "unexpected_rows": 0
+        },
+        "gold_kpis": {
+            "table": "gold_kpis",
+            "expected_rows": 36,
+            "actual_rows": 36,
+            "compared_columns": 10,
+            "missing_rows": 0,
+            "unexpected_rows": 0
+        },
+        "gold_quality": {
+            "table": "gold_quality",
+            "expected_rows": 33,
+            "actual_rows": 33,
+            "compared_columns": 9,
+            "missing_rows": 0,
+            "unexpected_rows": 0
+        }
+    },
+    "station_metadata_validation": {
+        "table": "gold_station",
+        "expected_rows": 8103,
+        "actual_rows": 8103,
+        "compared_columns": 6,
+        "missing_rows": 0,
+        "unexpected_rows": 0
+    },
+    "station_metadata_source": "Silver version 1",
+    "station_measure_source": "Star schema",
+    "station_events": 3105402,
+    "monthly_kpis_validated": 27,
+    "global_kpis_validated": 9,
+    "quality_rows_validated": 33,
+    "missing_rows": 0,
+    "unexpected_rows": 0,
+    "historical_scd_used": true,
+    "gold_tables_modified": false,
+    "fact_table_modified": false,
+    "dimension_tables_modified": false,
+    "elapsed_seconds": 182.94217398400002
+}
