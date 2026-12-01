@@ -1,0 +1,12 @@
+{
+    "expected_trips": 1552701,
+    "timezone": "America/Chicago",
+    "calendar_basis": "trip_start_date",
+    "focus_month": "202506",
+    "focus_zone": "C3",
+    "dice_behavior_segments": ["B0", "B2"],
+    "dice_hours": [16, 17, 18],
+    "dice_day_type": "Laboral",
+    "dice_bicycle_types": ["classic_bike", "electric_bike"],
+    "top_stations": 10
+}

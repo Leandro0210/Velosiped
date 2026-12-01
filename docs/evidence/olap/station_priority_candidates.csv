@@ -1,0 +1,11 @@
+estacion_sk,station_id,station_name,station_missing,departures,arrivals,total_events,cohort_net_flow,network_departures,network_arrivals,network_net_flow,priority_rank,operational_review,inventory_verification_required
+2283,CHI01747,Streeter Dr & Grand Ave,False,1675,1411,3086,-264,1675,1609,-66,1,Review potential replenishment,True
+1271,CHI00299,Kingsbury St & Kinzie St,False,1237,871,2108,-366,1237,949,-288,2,Review potential replenishment,True
+1480,CHI00509,Clinton St & Washington Blvd,False,1151,879,2030,-272,1151,970,-181,3,Review potential replenishment,True
+1469,CHI00498,Canal St & Madison St,False,1061,832,1893,-229,1061,872,-189,4,Review potential replenishment,True
+1224,CHI00252,Michigan Ave & Oak St,False,1015,836,1851,-179,1015,979,-36,5,Review potential replenishment,True
+1420,CHI00449,Franklin St & Monroe St,False,957,95,1052,-862,957,103,-854,6,Review potential replenishment,True
+1345,CHI00374,DuSable Lake Shore Dr & Monroe St,False,940,860,1800,-80,940,981,41,7,Review potential collection,True
+1205,CHI00233,Clinton St & Madison St,False,927,630,1557,-297,927,766,-161,8,Review potential replenishment,True
+2279,CHI01743,Canal St & Adams St,False,874,615,1489,-259,874,675,-199,9,Review potential replenishment,True
+1958,CHI01091,Clinton St & Jackson Blvd,False,859,562,1421,-297,859,655,-204,10,Review potential replenishment,True

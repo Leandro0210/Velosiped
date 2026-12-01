@@ -1,0 +1,46 @@
+{
+    "status": "passed",
+    "reference_table": "gold_segment",
+    "reference_delta_version": 0,
+    "reference_rows": 60570,
+    "represented_trips": 1552701,
+    "validation_engine": "Pandas",
+    "queries_validated": 5,
+    "rows_validated": 837,
+    "mismatched_rows": 0,
+    "exact_count_validation": true,
+    "mean_absolute_tolerance": 1e-06,
+    "results": [
+        {
+            "query": "01_rollup.csv",
+            "rows": 8,
+            "mismatched_rows": 0,
+            "maximum_mean_absolute_error": 4.388876417849019e-08
+        },
+        {
+            "query": "02_drilldown.csv",
+            "rows": 751,
+            "mismatched_rows": 0,
+            "maximum_mean_absolute_error": 1.1126190457844132e-07
+        },
+        {
+            "query": "03_hourly_demand.csv",
+            "rows": 24,
+            "mismatched_rows": 0,
+            "maximum_mean_absolute_error": 0.0
+        },
+        {
+            "query": "04_slice.csv",
+            "rows": 30,
+            "mismatched_rows": 0,
+            "maximum_mean_absolute_error": 2.1811191630582982e-08
+        },
+        {
+            "query": "05_dice.csv",
+            "rows": 24,
+            "mismatched_rows": 0,
+            "maximum_mean_absolute_error": 2.5666072933638873e-08
+        }
+    ],
+    "gold_modified": false
+}

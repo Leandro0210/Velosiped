@@ -1,0 +1,1152 @@
+estacion_sk,station_id,station_name,station_missing,departures,arrivals,total_events,net_flow,flow_type
+1420,CHI00449,Franklin St & Monroe St,False,957,103,1060,-854,Net outflow
+1225,CHI00253,Daley Center Plaza,False,856,295,1151,-561,Net outflow
+1479,CHI00508,Ravenswood Ave & Lawrence Ave,False,809,296,1105,-513,Net outflow
+1217,CHI00245,Larrabee St & Kingsbury St,False,743,252,995,-491,Net outflow
+1376,CHI00405,Dearborn St & Monroe St,False,625,168,793,-457,Net outflow
+2581,CHI02050,Franklin St & Jackson Blvd,False,638,205,843,-433,Net outflow
+1338,CHI00367,Orleans St & Merchandise Mart Plaza,False,637,260,897,-377,Net outflow
+1347,CHI00376,Franklin St & Lake St,False,558,197,755,-361,Net outflow
+2280,CHI01744,St. Clair St & Erie St,False,557,220,777,-337,Net outflow
+1524,CHI00553,Michigan Ave & Lake St,False,644,313,957,-331,Net outflow
+1238,CHI00266,Wells St & Randolph St,False,509,190,699,-319,Net outflow
+1712,CHI00761,Clark St & Lake St,False,615,300,915,-315,Net outflow
+1271,CHI00299,Kingsbury St & Kinzie St,False,1237,949,2186,-288,Net outflow
+2246,CHI01677,Michigan Ave & Washington St,False,775,501,1276,-274,Net outflow
+1303,CHI00332,Wells St & Hubbard St,False,697,434,1131,-263,Net outflow
+1492,CHI00521,Canal St & Jackson Blvd,False,486,224,710,-262,Net outflow
+1522,CHI00551,University Ave & 57th St,False,349,116,465,-233,Net outflow
+1598,CHI00627,Paulina St & Flournoy St,False,298,67,365,-231,Net outflow
+1418,CHI00447,LaSalle St & Jackson Blvd,False,391,166,557,-225,Net outflow
+1329,CHI00358,LaSalle St & Illinois St,False,655,432,1087,-223,Net outflow
+2282,CHI01746,Clinton St & Lake St,False,542,319,861,-223,Net outflow
+1260,CHI00288,State St & Kinzie St,False,456,240,696,-216,Net outflow
+2278,CHI01742,Millennium Park,False,825,617,1442,-208,Net outflow
+1223,CHI00251,State St & Randolph St,False,480,274,754,-206,Net outflow
+1958,CHI01091,Clinton St & Jackson Blvd,False,859,655,1514,-204,Net outflow
+2279,CHI01743,Canal St & Adams St,False,874,675,1549,-199,Net outflow
+2351,CHI01815,Wacker Dr & Washington St Corral,False,214,15,229,-199,Net outflow
+1266,CHI00294,Wells St & Huron St,False,648,453,1101,-195,Net outflow
+1469,CHI00498,Canal St & Madison St,False,1061,872,1933,-189,Net outflow
+1409,CHI00438,Dearborn St & Adams St,False,345,158,503,-187,Net outflow
+1480,CHI00509,Clinton St & Washington Blvd,False,1151,970,2121,-181,Net outflow
+1526,CHI00555,Rush St & Hubbard St,False,319,141,460,-178,Net outflow
+1390,CHI00419,McClurg Ct & Erie St,False,386,212,598,-174,Net outflow
+1369,CHI00398,Canal St & Monroe St,False,326,153,479,-173,Net outflow
+1727,CHI00786,Wabash Ave & Adams St,False,335,172,507,-163,Net outflow
+1205,CHI00233,Clinton St & Madison St,False,927,766,1693,-161,Net outflow
+2323,CHI01787,Wacker Dr & Washington St,False,255,95,350,-160,Net outflow
+1252,CHI00280,Elizabeth St & Fulton St,False,267,110,377,-157,Net outflow
+2156,CHI01540,Wells St & Randolph St Corral,False,165,12,177,-153,Net outflow
+1431,CHI00460,Ellis Ave & 58th St,False,169,26,195,-143,Net outflow
+2451,CHI01915,Michigan Ave & Madison St,False,309,166,475,-143,Net outflow
+2237,CHI01666,LaSalle St & Washington St,False,222,80,302,-142,Net outflow
+1387,CHI00416,Wabash Ave & Wacker Pl,False,314,173,487,-141,Net outflow
+2158,CHI01542,Clinton St & Tilden St,False,241,104,345,-137,Net outflow
+1489,CHI00518,Desplaines St & Jackson Blvd,False,336,202,538,-134,Net outflow
+2292,CHI01756,LaSalle St & Washington St Corral N,False,159,25,184,-134,Net outflow
+1411,CHI00440,Wood St & Taylor St (Temp),False,210,79,289,-131,Net outflow
+1214,CHI00242,Sangamon St & Lake St,False,356,227,583,-129,Net outflow
+1422,CHI00451,LaSalle St & Adams St,False,189,60,249,-129,Net outflow
+1488,CHI00517,Desplaines St & Kinzie St,False,600,471,1071,-129,Net outflow
+1197,CHI00225,Sheffield Ave & Fullerton Ave,False,584,457,1041,-127,Net outflow
+1791,CHI00855,N Green St & W Lake St,False,303,183,486,-120,Net outflow
+1472,CHI00501,Wolcott Ave & Polk St,False,216,100,316,-116,Net outflow
+2159,CHI01543,Franklin St & Adams St Corral,False,119,8,127,-111,Net outflow
+2519,CHI01983,Peterson/Ridge Metra,False,139,29,168,-110,Net outflow
+1213,CHI00241,Sedgwick St & Huron St,False,350,241,591,-109,Net outflow
+2416,CHI01880,Halsted St & Fulton St,False,674,566,1240,-108,Net outflow
+1324,CHI00353,Wilton Ave & Belmont Ave,False,643,537,1180,-106,Net outflow
+1255,CHI00283,Hermitage Ave & Polk St,False,155,51,206,-104,Net outflow
+1704,CHI00750,Orleans St & Hubbard St,False,307,205,512,-102,Net outflow
+1246,CHI00274,Sheffield Ave & Wellington Ave,False,417,316,733,-101,Net outflow
+1218,CHI00246,State St & Van Buren St,False,231,134,365,-97,Net outflow
+1341,CHI00370,Desplaines St & Randolph St,False,213,116,329,-97,Net outflow
+1403,CHI00432,Stetson Ave & South Water St,False,272,175,447,-97,Net outflow
+1424,CHI00453,Franklin St & Adams St,False,274,178,452,-96,Net outflow
+1188,CHI00216,Clark St & Ida B Wells Dr,False,264,171,435,-93,Net outflow
+1285,CHI00313,Wabash Ave & Grand Ave,False,607,514,1121,-93,Net outflow
+1677,CHI00718,Cherry Ave & Blackhawk St,False,123,30,153,-93,Net outflow
+1813,CHI00878,Morgan St & Lake St*,False,384,292,676,-92,Net outflow
+1892,CHI00964,Dearborn St & Adams St Corral,False,103,11,114,-92,Net outflow
+1316,CHI00345,Columbus Dr & Randolph St,False,483,394,877,-89,Net outflow
+1484,CHI00513,Jefferson St & Monroe St,False,177,88,265,-89,Net outflow
+1276,CHI00304,Sheridan Rd & Irving Park Rd,False,319,232,551,-87,Net outflow
+1548,CHI00577,Kimball Ave & Belmont Ave,False,147,60,207,-87,Net outflow
+1244,CHI00272,Broadway & Wilson Ave,False,343,257,600,-86,Net outflow
+2284,CHI01748,900 W Harrison St,False,167,82,249,-85,Net outflow
+2287,CHI01751,Michigan Ave & Pearson St,False,241,157,398,-84,Net outflow
+1187,CHI00215,Avondale Ave & Irving Park Rd,False,133,50,183,-83,Net outflow
+1343,CHI00372,Morgan St & Polk St,False,207,124,331,-83,Net outflow
+1663,CHI00701,Larrabee St & Oak St,False,211,130,341,-81,Net outflow
+1619,CHI00648,Franklin St & Illinois St,False,405,325,730,-80,Net outflow
+1355,CHI00384,Ashland Ave & Lake St,False,176,98,274,-78,Net outflow
+1352,CHI00381,Damen Ave & Leland Ave,False,185,108,293,-77,Net outflow
+1747,CHI00808,N Carpenter St & W Lake St,False,128,53,181,-75,Net outflow
+1675,CHI00715,Aberdeen St & Randolph St,False,271,197,468,-74,Net outflow
+1590,CHI00619,Damen Ave & Lake St,False,135,62,197,-73,Net outflow
+2532,CHI01996,Woodlawn Ave & 58th St,False,141,71,212,-70,Net outflow
+1891,CHI00963,LaSalle St & Adams St Corral,False,79,10,89,-69,Net outflow
+2478,CHI01942,Milwaukee Ave & Ainslie St,False,87,18,105,-69,Net outflow
+1613,CHI00642,Clark St & Lunt Ave,False,141,74,215,-67,Net outflow
+1349,CHI00378,Kedzie Ave & Milwaukee Ave,False,248,182,430,-66,Net outflow
+2283,CHI01747,Streeter Dr & Grand Ave,False,1675,1609,3284,-66,Net outflow
+1578,CHI00607,McCormick Place,False,139,75,214,-64,Net outflow
+1889,CHI00961,LaSalle St & Jackson Blvd Corral,False,72,8,80,-64,Net outflow
+1339,CHI00368,Rush St & Superior St,False,400,339,739,-61,Net outflow
+1195,CHI00223,State St & 33rd St,False,125,67,192,-58,Net outflow
+1335,CHI00364,Halsted St & Roosevelt Rd,False,111,54,165,-57,Net outflow
+1460,CHI00489,Canal St & Harrison St,False,91,34,125,-57,Net outflow
+1454,CHI00483,Cityfront Plaza Dr & Pioneer Ct,False,290,234,524,-56,Net outflow
+1660,CHI00697,Fairbanks St & Superior St,False,183,127,310,-56,Net outflow
+1554,CHI00583,Ellis Ave & 55th St,False,262,208,470,-54,Net outflow
+1389,CHI00418,Mies van der Rohe Way & Chestnut St,False,398,345,743,-53,Net outflow
+1507,CHI00536,Drake Ave & Addison St,False,89,37,126,-52,Net outflow
+1231,CHI00259,Elston Ave & Cortland St,False,414,363,777,-51,Net outflow
+1279,CHI00307,California Ave & Milwaukee Ave,False,289,238,527,-51,Net outflow
+1423,CHI00452,Michigan Ave & Jackson Blvd,False,316,267,583,-49,Net outflow
+1724,CHI00781,Financial Pl & Ida B Wells Dr,False,258,210,468,-48,Net outflow
+1198,CHI00226,Wilton Ave & Diversey Pkwy,False,330,283,613,-47,Net outflow
+2285,CHI01749,Field Museum,False,229,183,412,-46,Net outflow
+1354,CHI00383,Field Blvd & South Water St,False,405,361,766,-44,Net outflow
+1953,CHI01076,Dearborn St & Van Buren St,False,152,108,260,-44,Net outflow
+1330,CHI00359,Halsted St & Polk St,False,214,171,385,-43,Net outflow
+2582,CHI02052,Wilton Ave & Diversey Pkwy*,False,157,114,271,-43,Net outflow
+2281,CHI01745,Franklin St & Chicago Ave,False,341,299,640,-42,Net outflow
+1289,CHI00317,Damen Ave & Madison St,False,70,30,100,-40,Net outflow
+1611,CHI00640,LaSalle Dr & Huron St,False,301,261,562,-40,Net outflow
+1634,CHI00663,Keystone Ave & Fullerton Ave,False,59,19,78,-40,Net outflow
+1603,CHI00632,Halsted St & North Branch St,False,70,32,102,-38,Net outflow
+1224,CHI00252,Michigan Ave & Oak St,False,1015,979,1994,-36,Net outflow
+1282,CHI00310,Sheffield Ave & Waveland Ave,False,362,326,688,-36,Net outflow
+1967,CHI01114,Sheridan Rd & Noyes St (NU),False,98,62,160,-36,Net outflow
+1270,CHI00298,Lakefront Trail & Bryn Mawr Ave,False,423,388,811,-35,Net outflow
+2585,CHI02055,Wilton Ave & Addison St,False,76,41,117,-35,Net outflow
+1693,CHI00737,Benson Ave & Church St,False,175,142,317,-33,Net outflow
+1700,CHI00746,Malcolm X College,False,51,19,70,-32,Net outflow
+1443,CHI00472,Leavitt St & Lawrence Ave,False,97,67,164,-30,Net outflow
+2439,CHI01903,Elizabeth St & Randolph St,False,241,211,452,-30,Net outflow
+1245,CHI00273,Racine Ave & Fullerton Ave,False,315,286,601,-29,Net outflow
+2449,CHI01913,University Ave & 59th St,False,78,49,127,-29,Net outflow
+1206,CHI00234,Southport Ave & Roscoe St,False,373,345,718,-28,Net outflow
+1676,CHI00716,Walsh Park,False,187,159,346,-28,Net outflow
+1689,CHI00733,Knox Ave & Montrose Ave,False,37,9,46,-28,Net outflow
+1222,CHI00250,Michigan Ave & Ida B Wells Dr,False,180,153,333,-27,Net outflow
+2438,CHI01902,Drexel Ave & 60th St,False,70,44,114,-26,Net outflow
+2561,CHI02028,Kingsbury St & Erie St,False,570,544,1114,-26,Net outflow
+1254,CHI00282,Western Ave & Winnebago Ave,False,207,182,389,-25,Net outflow
+1277,CHI00305,Ogden Ave & Congress Pkwy,False,97,72,169,-25,Net outflow
+1545,CHI00574,Griffin Museum of Science and Industry,False,98,73,171,-25,Net outflow
+1985,CHI01143,Glenwood Ave & Touhy Ave,False,43,18,61,-25,Net outflow
+2286,CHI01750,Milwaukee Ave & Grand Ave,False,384,359,743,-25,Net outflow
+1237,CHI00265,Racine Ave & Congress Pkwy,False,97,73,170,-24,Net outflow
+1439,CHI00468,Sheridan Rd & Buena Ave,False,222,198,420,-24,Net outflow
+1397,CHI00426,Halsted St & Archer Ave,False,56,33,89,-23,Net outflow
+1893,CHI00965,Daley Center Plaza Corral,False,26,3,29,-23,Net outflow
+1334,CHI00363,Ashland Ave & Archer Ave,False,44,22,66,-22,Net outflow
+2157,CHI01541,Franklin St & Monroe St Corral,False,26,4,30,-22,Net outflow
+1350,CHI00379,Green St & Washington Blvd,False,216,195,411,-21,Net outflow
+1434,CHI00463,Paulina St & Montrose Ave,False,133,112,245,-21,Net outflow
+1621,CHI00650,California Ave & Lake St,False,37,16,53,-21,Net outflow
+2524,CHI01988,Green St & Randolph St*,False,243,222,465,-21,Net outflow
+1552,CHI00581,Rockwell St & Eastwood Ave,False,94,74,168,-20,Net outflow
+2574,CHI02043,Chicago Ave & Sheridan Rd,False,75,55,130,-20,Net outflow
+2584,CHI02054,Sheffield Ave & Addison St,False,110,90,200,-20,Net outflow
+1504,CHI00533,Shedd Aquarium,False,354,335,689,-19,Net outflow
+1584,CHI00613,Glenwood Ave & Morse Ave,False,108,89,197,-19,Net outflow
+2155,CHI01539,St Louis Ave & Foster Ave,False,25,6,31,-19,Net outflow
+1483,CHI00512,California Ave & Francis Pl,False,143,125,268,-18,Net outflow
+1745,CHI00806,W Washington Blvd & N Peoria St,False,42,24,66,-18,Net outflow
+2022,CHI01214,Paulina St & Howard St,False,42,24,66,-18,Net outflow
+1558,CHI00587,Cottage Grove Ave & 63rd St,False,18,1,19,-17,Net outflow
+2464,CHI01928,Wells St & Institute Pl,False,201,184,385,-17,Net outflow
+1331,CHI00360,Adler Planetarium,False,314,298,612,-16,Net outflow
+1583,CHI00612,Delano Ct & Roosevelt Rd,False,135,119,254,-16,Net outflow
+2384,CHI01848,Western Ave & Lake St,False,21,5,26,-16,Net outflow
+1262,CHI00290,Sheridan Rd & Montrose Ave,False,293,279,572,-14,Net outflow
+1557,CHI00586,DuSable Museum,False,28,14,42,-14,Net outflow
+1410,CHI00439,Sangamon St & Washington Blvd,False,222,209,431,-13,Net outflow
+1568,CHI00597,Sacramento Blvd & Franklin Blvd,False,13,1,14,-12,Net outflow
+1623,CHI00652,Western Ave & Monroe St,False,34,22,56,-12,Net outflow
+1630,CHI00659,St. Louis Ave & Balmoral Ave,False,24,12,36,-12,Net outflow
+1207,CHI00235,Clinton St & 18th St,False,92,81,173,-11,Net outflow
+1373,CHI00402,Peoria St & Jackson Blvd,False,347,336,683,-11,Net outflow
+1430,CHI00459,Damen Ave & Sunnyside Ave,False,115,104,219,-11,Net outflow
+1448,CHI00477,Lincoln Ave & Melrose St,False,262,251,513,-11,Net outflow
+1529,CHI00558,Burnham Harbor,False,272,261,533,-11,Net outflow
+1588,CHI00617,Marine Dr & Ainslie St,False,186,175,361,-11,Net outflow
+1600,CHI00629,Washtenaw Ave & Ogden Ave,False,21,10,31,-11,Net outflow
+1610,CHI00639,Kedzie Ave & Leland Ave,False,43,32,75,-11,Net outflow
+1641,CHI00674,Clark St & Newport St,False,457,446,903,-11,Net outflow
+2017,CHI01208,University Library (NU),False,40,29,69,-11,Net outflow
+1242,CHI00270,Sheridan Rd & Argyle St,False,155,145,300,-10,Net outflow
+1508,CHI00537,Rush St & Cedar St,False,354,344,698,-10,Net outflow
+1551,CHI00580,Ogden Ave & Roosevelt Rd,False,36,26,62,-10,Net outflow
+1627,CHI00656,Kedzie Ave & 21st St,False,13,3,16,-10,Net outflow
+2564,CHI02032,Lake Park Ave & 35th St,False,49,39,88,-10,Net outflow
+1427,CHI00456,Racine Ave & 35th St,False,34,25,59,-9,Net outflow
+1533,CHI00562,Clark St & Montrose Ave,False,165,156,321,-9,Net outflow
+1555,CHI00584,Harper Ave & 59th St,False,35,26,61,-9,Net outflow
+1581,CHI00610,Talman Ave & Addison St,False,53,44,97,-9,Net outflow
+1591,CHI00620,Warren Park East,False,19,10,29,-9,Net outflow
+1695,CHI00739,Elmwood Ave & Austin St,False,41,32,73,-9,Net outflow
+1705,CHI00751,Clark St & Touhy Ave,False,17,8,25,-9,Net outflow
+2412,CHI01876,Pulaski Rd & 51st St,False,13,4,17,-9,Net outflow
+2559,CHI02026,Fort Dearborn Dr & 31st St*,False,120,111,231,-9,Net outflow
+1256,CHI00284,May St & Cullerton St,False,59,51,110,-8,Net outflow
+1582,CHI00611,2112 W Peterson Ave,False,21,13,34,-8,Net outflow
+1667,CHI00705,Archer (Damen) Ave & 37th St,False,13,5,18,-8,Net outflow
+1961,CHI01097,Eastlake Ter & Howard St,False,32,24,56,-8,Net outflow
+2236,CHI01665,Hastings LWS,False,9,1,10,-8,Net outflow
+2324,CHI01788,Rockwell St & Archer Ave,False,13,5,18,-8,Net outflow
+1372,CHI00401,Halsted St & 35th St,False,44,37,81,-7,Net outflow
+1543,CHI00572,Hoyne Ave & 47th St,False,8,1,9,-7,Net outflow
+2428,CHI01892,Bernard St & Peterson Ave,False,11,4,15,-7,Net outflow
+2538,CHI02002,Lavergne Ave & Lawrence Ave,False,9,2,11,-7,Net outflow
+1203,CHI00231,State St & 29th St,False,15,9,24,-6,Net outflow
+1371,CHI00400,Cottage Grove Ave & Oakwood Blvd,False,25,19,44,-6,Net outflow
+1516,CHI00545,Prairie Ave & 43rd St,False,15,9,24,-6,Net outflow
+1572,CHI00601,Ashland Ave & Pershing Rd,False,9,3,12,-6,Net outflow
+1607,CHI00636,Humboldt Blvd & Armitage Ave,False,120,114,234,-6,Net outflow
+1633,CHI00662,California Ave & 26th St,False,6,0,6,-6,Net outflow
+1858,CHI00924,Albany Ave & Belmont Ave,False,21,15,36,-6,Net outflow
+1859,CHI00925,Rockwell St & Fletcher St,False,44,38,82,-6,Net outflow
+2521,CHI01985,Cumberland Ave & Catherine Ave,False,10,4,14,-6,Net outflow
+2573,CHI02042,Central St & Girard Ave,False,28,22,50,-6,Net outflow
+1194,CHI00222,Fort Dearborn Dr & 31st St,False,24,19,43,-5,Net outflow
+1257,CHI00285,Lincoln Ave & Diversey Pkwy,False,259,254,513,-5,Net outflow
+1267,CHI00295,Dearborn St & Erie St,False,586,581,1167,-5,Net outflow
+1283,CHI00311,Broadway & Argyle St,False,137,132,269,-5,Net outflow
+1351,CHI00380,Ashland Ave & Belle Plaine Ave,False,58,53,111,-5,Net outflow
+1407,CHI00436,Indiana Ave & 31st St,False,54,49,103,-5,Net outflow
+1502,CHI00531,Dusable Harbor,False,683,678,1361,-5,Net outflow
+1517,CHI00546,Jeffery Blvd & 67th St,False,19,14,33,-5,Net outflow
+1546,CHI00575,Larrabee St & Division St,False,244,239,483,-5,Net outflow
+1559,CHI00588,Streeter Dr/Grand Ave,False,165,160,325,-5,Net outflow
+1754,CHI00815,Grace St & Cicero Ave,False,20,15,35,-5,Net outflow
+1758,CHI00820,W 103rd St & S Avers Ave,False,7,2,9,-5,Net outflow
+1808,CHI00873,Burnham Greenway & 112th St,False,9,4,13,-5,Net outflow
+1870,CHI00936,Western Ave & Ardmore Ave,False,12,7,19,-5,Net outflow
+1887,CHI00959,Keeler Ave & Carmen Ave,False,14,9,23,-5,Net outflow
+2011,CHI01200,Public Rack - Prairie Ave & 47th St,False,6,1,7,-5,Net outflow
+2034,CHI01236,Public Rack - Karlov Ave & Milwaukee Ave,False,5,0,5,-5,Net outflow
+2058,CHI01278,Public Rack - Christiana Ave & Belmont Ave,False,12,7,19,-5,Net outflow
+2088,CHI01377,Public Rack - Emerald Ave & 43rd St,False,10,5,15,-5,Net outflow
+2184,CHI01581,Public Rack - Milwaukee Ave & Higgins Ave,False,6,1,7,-5,Net outflow
+2274,CHI01735,Public Rack - Peterson Park,False,7,2,9,-5,Net outflow
+2303,CHI01767,Kedzie Ave & 48th Pl,False,14,9,23,-5,Net outflow
+2315,CHI01779,Sacramento Ave & Lunt Ave,False,12,7,19,-5,Net outflow
+2389,CHI01853,Harding Ave & Chicago Ave,False,7,2,9,-5,Net outflow
+2462,CHI01926,Pine Ave & Division St,False,7,2,9,-5,Net outflow
+2550,CHI02015,Milwaukee Ave & Highland Ave,False,6,1,7,-5,Net outflow
+2571,CHI02040,MLK Jr Dr & Pershing Rd,False,17,12,29,-5,Net outflow
+1375,CHI00404,Claremont Ave & Hirsch St,False,49,45,94,-4,Net outflow
+1400,CHI00429,Calumet Ave & 51st St,False,13,9,22,-4,Net outflow
+1615,CHI00644,Spaulding Ave & Division St,False,40,36,76,-4,Net outflow
+1618,CHI00647,Artesian Ave & Hubbard St,False,193,189,382,-4,Net outflow
+1622,CHI00651,Kedzie Ave & Foster Ave,False,16,12,28,-4,Net outflow
+1768,CHI00830,Stewart Ave & 83rd St,False,5,1,6,-4,Net outflow
+1816,CHI00881,Dauphin Ave & 87th St,False,5,1,6,-4,Net outflow
+1831,CHI00897,California & 16th St,False,8,4,12,-4,Net outflow
+1837,CHI00903,Western Ave & Lake St,False,5,1,6,-4,Net outflow
+1914,CHI01001,Public Rack - Pulaski Rd & Fullerton Ave,False,4,0,4,-4,Net outflow
+1956,CHI01081,Kilbourn Ave & Irving Park Rd,False,18,14,32,-4,Net outflow
+1973,CHI01122,Laramie Ave & Kinzie St,False,4,0,4,-4,Net outflow
+1982,CHI01139,Damen Ave & Pershing Rd,False,7,3,10,-4,Net outflow
+2262,CHI01712,Public Rack - Keating & Peterson,False,9,5,14,-4,Net outflow
+2371,CHI01835,Homan Ave & Arthington Ave,False,5,1,6,-4,Net outflow
+2401,CHI01865,Richmond St & Lincoln Ave,False,10,6,16,-4,Net outflow
+2518,CHI01982,Linder Ave & Montrose Ave,False,10,6,16,-4,Net outflow
+2586,CHI02056,Aberdeen St & Carroll Ave,False,51,47,98,-4,Net outflow
+1265,CHI00293,Calumet Ave & 71st St,False,3,0,3,-3,Net outflow
+1287,CHI00315,63rd St Beach,False,16,13,29,-3,Net outflow
+1297,CHI00326,Wood St & 35th St,False,17,14,31,-3,Net outflow
+1314,CHI00343,State St & 35th St,False,69,66,135,-3,Net outflow
+1332,CHI00361,Clark St & Schreiber Ave,False,63,60,123,-3,Net outflow
+1368,CHI00397,California Ave & 21st St,False,22,19,41,-3,Net outflow
+1525,CHI00554,Perry Ave & 69th St,False,3,0,3,-3,Net outflow
+1570,CHI00599,Winchester Ave & Elston Ave,False,91,88,179,-3,Net outflow
+1592,CHI00621,Wabash Ave & Cermak Rd,False,58,55,113,-3,Net outflow
+1626,CHI00655,Central Park Ave & Ogden Ave,False,13,10,23,-3,Net outflow
+1671,CHI00710,Woodlawn Ave & 75th St,False,3,0,3,-3,Net outflow
+1694,CHI00738,Loomis St & 89th St,False,3,0,3,-3,Net outflow
+1702,CHI00748,State St & 95th St,False,6,3,9,-3,Net outflow
+1749,CHI00810,Orange Ave & Addison St,False,8,5,13,-3,Net outflow
+1757,CHI00819,Eggleston Ave & 92nd St,False,3,0,3,-3,Net outflow
+1796,CHI00860,Baltimore Ave & 87th St,False,3,0,3,-3,Net outflow
+1809,CHI00874,Meade Ave & Addison St,False,4,1,5,-3,Net outflow
+1863,CHI00929,Virginia Ave & Catalpa Ave,False,10,7,17,-3,Net outflow
+1888,CHI00960,Addison Red Line,False,67,64,131,-3,Net outflow
+1917,CHI01006,Lamon Ave & Belmont Ave,False,7,4,11,-3,Net outflow
+1933,CHI01035,Public Rack - Kimbark Ave & 67th St,False,3,0,3,-3,Net outflow
+1995,CHI01165,Damen Ave & 51st St,False,3,0,3,-3,Net outflow
+2020,CHI01212,Clark St & Jarvis Ave,False,18,15,33,-3,Net outflow
+2067,CHI01293,Public Rack - Evans Ave & 63rd St,False,5,2,7,-3,Net outflow
+2133,CHI01486,Public Rack - Kedvale Ave & 63rd St W,False,5,2,7,-3,Net outflow
+2136,CHI01502,Public Rack - Western Ave & 47th Pl,False,3,0,3,-3,Net outflow
+2245,CHI01676,Public Rack - Richard Daley College,False,3,0,3,-3,Net outflow
+2301,CHI01765,Kostner Ave & Belmont Ave,False,14,11,25,-3,Net outflow
+2308,CHI01772,State St & Chicago Ave,False,572,569,1141,-3,Net outflow
+2316,CHI01780,Fairfield Ave & Pratt Blvd,False,8,5,13,-3,Net outflow
+2346,CHI01810,Avers Ave & Foster Ave,False,7,4,11,-3,Net outflow
+2355,CHI01819,Oketo Ave & Addison St,False,4,1,5,-3,Net outflow
+2359,CHI01823,21st St & Pulaski Rd,False,3,0,3,-3,Net outflow
+2386,CHI01850,Lavergne Ave & Fullerton Ave,False,8,5,13,-3,Net outflow
+2404,CHI01868,Lincoln Ave & Peterson Ave,False,15,12,27,-3,Net outflow
+2423,CHI01887,Kildare Ave & Chicago Ave,False,4,1,5,-3,Net outflow
+2429,CHI01893,Kostner Ave & 63rd St,False,3,0,3,-3,Net outflow
+2437,CHI01901,Midway Orange Line,False,11,8,19,-3,Net outflow
+2441,CHI01905,Kedvale Ave & Peterson Ave,False,4,1,5,-3,Net outflow
+2446,CHI01910,Menard Ave & Lawrence Ave,False,6,3,9,-3,Net outflow
+2456,CHI01920,Narragansett Ave & North Ave,False,4,1,5,-3,Net outflow
+2491,CHI01955,California Ave & Granville Ave,False,21,18,39,-3,Net outflow
+2498,CHI01962,Steelworkers Park,False,6,3,9,-3,Net outflow
+2500,CHI01964,Farragut Ave & Central Ave,False,10,7,17,-3,Net outflow
+2526,CHI01990,Ave L & 114th,False,6,3,9,-3,Net outflow
+2530,CHI01994,University Ave & 65th St,False,9,6,15,-3,Net outflow
+1221,CHI00249,Halsted St & 63rd St,False,3,1,4,-2,Net outflow
+1239,CHI00267,Damen Ave & Cullerton St,False,62,60,122,-2,Net outflow
+1250,CHI00278,Ada St & Washington Blvd,False,160,158,318,-2,Net outflow
+1362,CHI00391,Winthrop Ave & Lawrence Ave,False,116,114,230,-2,Net outflow
+1366,CHI00395,Clarendon Ave & Junior Ter,False,322,320,642,-2,Net outflow
+1459,CHI00488,Cottage Grove Ave & 47th St,False,13,11,24,-2,Net outflow
+1462,CHI00491,State St & Pershing Rd,False,4,2,6,-2,Net outflow
+1499,CHI00528,Kedzie Ave & Lake St,False,8,6,14,-2,Net outflow
+1512,CHI00541,Austin Blvd & Lake St,False,4,2,6,-2,Net outflow
+1636,CHI00665,Cicero Ave & Lake St,False,3,1,4,-2,Net outflow
+1652,CHI00688,Damen Ave & 74th St,False,2,0,2,-2,Net outflow
+1680,CHI00722,Exchange Ave & 79th St,False,3,1,4,-2,Net outflow
+1722,CHI00779,Doty Ave & 111th St,False,2,0,2,-2,Net outflow
+1742,CHI00803,Leamington Ave & Hirsch St,False,5,3,8,-2,Net outflow
+1750,CHI00811,Long Ave & Belmont Ave,False,3,1,4,-2,Net outflow
+1777,CHI00839,Major Taylor Trail & 124th St,False,2,0,2,-2,Net outflow
+1785,CHI00849,Altgeld Gardens,False,2,0,2,-2,Net outflow
+1787,CHI00851,Ewing Ave & Burnham Greenway,False,3,1,4,-2,Net outflow
+1810,CHI00875,Loomis Blvd & 84th St,False,5,3,8,-2,Net outflow
+1830,CHI00896,Rockwell St & Cermak Rd,False,6,4,10,-2,Net outflow
+1842,CHI00908,Sacramento Ave & 25th St,False,3,1,4,-2,Net outflow
+1897,CHI00969,Public Rack - Avers Ave & Irving Park Rd,False,6,4,10,-2,Net outflow
+1910,CHI00994,Public Rack - Nagle Ave & Belmont Ave,False,3,1,4,-2,Net outflow
+1945,CHI01053,Public Rack - Trumbull Ave & 111th St,False,2,0,2,-2,Net outflow
+1954,CHI01078,State St & 54th St,False,6,4,10,-2,Net outflow
+2010,CHI01199,Public Rack - Rutherford Ave & Belmont Ave,False,2,0,2,-2,Net outflow
+2015,CHI01205,May St & 69th St,False,2,0,2,-2,Net outflow
+2023,CHI01217,Stewart Ave & 63rd St,False,2,0,2,-2,Net outflow
+2076,CHI01315,South Chicago Ave & Elliot Ave,False,2,0,2,-2,Net outflow
+2109,CHI01416,Public Rack - Woodlawn Ave & 63rd St S,False,2,0,2,-2,Net outflow
+2195,CHI01592,Public Rack - Lawrence Ave & Kimball Ave,False,2,0,2,-2,Net outflow
+2221,CHI01635,Public Rack - Harlem & Palatine,False,2,0,2,-2,Net outflow
+2254,CHI01696,Public Rack - St Louis & Lincoln,False,5,3,8,-2,Net outflow
+2255,CHI01699,Public Rack - Pulaski & Rosemont,False,2,0,2,-2,Net outflow
+2313,CHI01777,Monticello Ave & Lawrence Ave,False,15,13,28,-2,Net outflow
+2330,CHI01794,La Villita Park,False,2,0,2,-2,Net outflow
+2331,CHI01795,Kedzie Ave & Redfield Dr,False,3,1,4,-2,Net outflow
+2341,CHI01805,Columbus Ave & 79th St,False,2,0,2,-2,Net outflow
+2344,CHI01808,Central Park Ave & Washington Blvd,False,4,2,6,-2,Net outflow
+2356,CHI01820,North Boundary Park,False,16,14,30,-2,Net outflow
+2363,CHI01827,Kildare Ave & North Ave,False,6,4,10,-2,Net outflow
+2381,CHI01845,St Louis Ave & Norman Bobbins Pl,False,3,1,4,-2,Net outflow
+2410,CHI01874,Rockwell St & 47th St,False,2,0,2,-2,Net outflow
+2445,CHI01909,Mozart St & 55th St,False,5,3,8,-2,Net outflow
+2473,CHI01937,Vincennes Ave & 79th St,False,4,2,6,-2,Net outflow
+2520,CHI01984,Higgins Ave & Austin Ave,False,11,9,20,-2,Net outflow
+2536,CHI02000,Lynch Ave & Elston Ave,False,4,2,6,-2,Net outflow
+2540,CHI02004,State St & 45th St,False,3,1,4,-2,Net outflow
+2541,CHI02005,Halsted St & 119th St,False,2,0,2,-2,Net outflow
+2577,CHI02046,SCOOTERS CLASSIC - 2132 W Hubbard ST,False,2,0,2,-2,Net outflow
+1193,CHI00221,South Shore Dr & 74th St,False,7,6,13,-1,Net outflow
+1510,CHI00539,Central Ave & Lake St,False,1,0,1,-1,Net outflow
+1532,CHI00561,Stony Island Ave & 67th St,False,3,2,5,-1,Net outflow
+1536,CHI00565,Stony Island Ave & 75th St,False,6,5,11,-1,Net outflow
+1542,CHI00571,Broadway & Thorndale Ave,False,149,148,297,-1,Net outflow
+1574,CHI00603,Oakley Ave & Touhy Ave,False,13,12,25,-1,Net outflow
+1644,CHI00678,Kenton Ave & Madison St,False,1,0,1,-1,Net outflow
+1649,CHI00683,Ashland Ave & 66th St,False,1,0,1,-1,Net outflow
+1650,CHI00684,Laramie Ave & Gladys Ave,False,1,0,1,-1,Net outflow
+1672,CHI00711,Evans Ave & 75th St,False,1,0,1,-1,Net outflow
+1679,CHI00721,Phillips Ave & 79th St,False,1,0,1,-1,Net outflow
+1682,CHI00724,Stony Island Ave & 82nd St,False,2,1,3,-1,Net outflow
+1688,CHI00730,South Chicago Ave & 83rd St,False,1,0,1,-1,Net outflow
+1711,CHI00760,Halsted St & 56th St,False,2,1,3,-1,Net outflow
+1731,CHI00790,Eberhart Ave & 91st St,False,5,4,9,-1,Net outflow
+1738,CHI00799,Michigan Ave & 71st St,False,3,2,5,-1,Net outflow
+1748,CHI00809,Ashland Ave & 74th St,False,1,0,1,-1,Net outflow
+1755,CHI00817,Martin Luther King Dr & 111th St,False,1,0,1,-1,Net outflow
+1756,CHI00818,Kedzie Ave & 110th St,False,1,0,1,-1,Net outflow
+1759,CHI00821,Elizabeth St & 92nd St,False,1,0,1,-1,Net outflow
+1762,CHI00824,Kildare Ave & Division St,False,2,1,3,-1,Net outflow
+1767,CHI00829,Halsted St & 104th St,False,1,0,1,-1,Net outflow
+1770,CHI00832,Houston Ave & 92nd St,False,2,1,3,-1,Net outflow
+1773,CHI00835,Clyde Ave & 87th St,False,1,0,1,-1,Net outflow
+1779,CHI00841,Torrence Ave & 126th Pl,False,2,1,3,-1,Net outflow
+1783,CHI00846,Halsted St & 73rd St,False,2,1,3,-1,Net outflow
+1789,CHI00853,Calumet Park,False,4,3,7,-1,Net outflow
+1797,CHI00861,Vincennes Ave & 104th St,False,2,1,3,-1,Net outflow
+1798,CHI00862,Major Taylor Trail & 115th St,False,2,1,3,-1,Net outflow
+1814,CHI00879,Greenwood Ave & 97th St,False,1,0,1,-1,Net outflow
+1818,CHI00884,Central Park Ave & Ohio St,False,1,0,1,-1,Net outflow
+1832,CHI00898,Homan Ave & Fillmore St,False,1,0,1,-1,Net outflow
+1843,CHI00909,Maplewood Ave & 59th St,False,5,4,9,-1,Net outflow
+1851,CHI00917,Rockwell St & 63rd St,False,2,1,3,-1,Net outflow
+1867,CHI00933,Western Ave & Gunnison St,False,4,3,7,-1,Net outflow
+1875,CHI00941,Mason Ave & Belmont Ave,False,1,0,1,-1,Net outflow
+1879,CHI00950,Public Rack - California Ave & Devon Ave - NW,False,1,0,1,-1,Net outflow
+1881,CHI00953,Public Rack - Rockwell Ave & Touhy Ave,False,2,1,3,-1,Net outflow
+1924,CHI01018,Public Rack - Milwaukee Ave & Addison St,False,3,2,5,-1,Net outflow
+1936,CHI01038,Public Rack - Cicero Ave & Cortland St - midblock,False,1,0,1,-1,Net outflow
+1940,CHI01044,Public Rack - Menard Ave & Belmont Ave,False,1,0,1,-1,Net outflow
+1963,CHI01101,Public Rack - Hyde Park Blvd & 53rd St,False,8,7,15,-1,Net outflow
+1970,CHI01118,Public Rack - Harper Ave & 63rd St,False,1,0,1,-1,Net outflow
+1977,CHI01130,Public Rack - Lake Park Ave & 44th St,False,1,0,1,-1,Net outflow
+1981,CHI01136,Pulaski Rd & Congress Pkwy,False,2,1,3,-1,Net outflow
+2009,CHI01196,Major Ave & Bloomingdale Ave,False,1,0,1,-1,Net outflow
+2012,CHI01201,Public Rack - Austin Blvd & North Ave,False,1,0,1,-1,Net outflow
+2024,CHI01219,Public Rack - Kostner Ave & North Ave,False,1,0,1,-1,Net outflow
+2029,CHI01226,Vernon Ave & 79th St,False,1,0,1,-1,Net outflow
+2049,CHI01265,Public Rack - Legler Regional Library,False,1,0,1,-1,Net outflow
+2051,CHI01267,Public Rack - Avers Ave & Ogden Ave,False,1,0,1,-1,Net outflow
+2054,CHI01272,Public Rack - Pulaski Rd & 44th St,False,1,0,1,-1,Net outflow
+2059,CHI01279,North Ave & New England Ave,False,1,0,1,-1,Net outflow
+2075,CHI01310,Public Rack - Calumet Ave & 51st St,False,1,0,1,-1,Net outflow
+2086,CHI01373,Public Rack - Normal Blvd & 61st Pl,False,1,0,1,-1,Net outflow
+2091,CHI01383,Public Rack - Ada St & 119th St,False,1,0,1,-1,Net outflow
+2107,CHI01411,Public Rack - Eberhart Ave & 61st St,False,1,0,1,-1,Net outflow
+2113,CHI01426,Public Rack - Kingston Ave & 75th St,False,1,0,1,-1,Net outflow
+2118,CHI01438,Public Rack - Lockwood Ave & Diversey Ave,False,1,0,1,-1,Net outflow
+2119,CHI01445,Public Rack - Ewing Ave & 107th St,False,1,0,1,-1,Net outflow
+2138,CHI01506,Public Rack - Division St & Christiana Ave,False,2,1,3,-1,Net outflow
+2141,CHI01510,Public Rack - Kildare Ave & North Ave,False,1,0,1,-1,Net outflow
+2160,CHI01544,Kedzie Ave & 83rd St,False,1,0,1,-1,Net outflow
+2164,CHI01560,Public Rack - Melvina Ave & Montrose Ave,False,1,0,1,-1,Net outflow
+2168,CHI01565,Public Rack - Irving Park Rd & Parkside Ave,False,1,0,1,-1,Net outflow
+2171,CHI01568,Public Rack - Cicero Ave & Belle Plaine Ave,False,1,0,1,-1,Net outflow
+2172,CHI01569,Public Rack - Milwaukee Ave & Sunnyside Ave,False,1,0,1,-1,Net outflow
+2185,CHI01582,Public Rack - Winona St & Elston Ave,False,1,0,1,-1,Net outflow
+2187,CHI01584,Public Rack - Lotus Ave & Lawrence Ave,False,1,0,1,-1,Net outflow
+2188,CHI01585,Public Rack - Milwaukee Ave & Kennedy Expy,False,1,0,1,-1,Net outflow
+2194,CHI01591,Public Rack - Springfield Ave & Lawrence Ave,False,2,1,3,-1,Net outflow
+2206,CHI01607,Public Rack - Kedvale Ave & Peterson Ave,False,1,0,1,-1,Net outflow
+2209,CHI01615,Public Rack - Northwest Hwy & Neva Ave,False,1,0,1,-1,Net outflow
+2239,CHI01669,Public Rack - Avers & Lawrence,False,3,2,5,-1,Net outflow
+2247,CHI01679,Public Rack - Kenneth & Carmen,False,1,0,1,-1,Net outflow
+2249,CHI01688,Public Rack - Monticello & Lawrence,False,2,1,3,-1,Net outflow
+2257,CHI01703,Public Rack - Norwood Park,False,1,0,1,-1,Net outflow
+2260,CHI01707,Public Rack - Leamington & Elston,False,2,1,3,-1,Net outflow
+2263,CHI01714,Public Rack - Forest Glen & Peterson,False,1,0,1,-1,Net outflow
+2268,CHI01721,Public Rack - Pulaski & Ardmore,False,2,1,3,-1,Net outflow
+2276,CHI01739,Public Rack - St Louis & 83rd,False,1,0,1,-1,Net outflow
+2288,CHI01752,Columbus Ave & 83rd Pl,False,1,0,1,-1,Net outflow
+2289,CHI01753,Pulaski Rd & 84th St,False,2,1,3,-1,Net outflow
+2306,CHI01770,Artesian Ave & 71st St,False,1,0,1,-1,Net outflow
+2333,CHI01797,St. Louis & 71st St,False,4,3,7,-1,Net outflow
+2335,CHI01799,Grace St & Central Ave,False,6,5,11,-1,Net outflow
+2337,CHI01801,Cicero Ave & Roscoe Ave,False,8,7,15,-1,Net outflow
+2345,CHI01809,Western Ave & 81st St,False,1,0,1,-1,Net outflow
+2347,CHI01811,Homan Ave & 77th St,False,1,0,1,-1,Net outflow
+2353,CHI01817,Mozart St & 79th St,False,2,1,3,-1,Net outflow
+2354,CHI01818,Kostner Ave & Bryn Mawr Ave,False,10,9,19,-1,Net outflow
+2361,CHI01825,Karlov Ave & Armitage Ave,False,16,15,31,-1,Net outflow
+2365,CHI01829,Harding Ave & Division St,False,1,0,1,-1,Net outflow
+2369,CHI01833,Addison/Racine,False,35,34,69,-1,Net outflow
+2374,CHI01838,Archer Ave & Homan Ave,False,1,0,1,-1,Net outflow
+2380,CHI01844,Western Ave & 43rd St,False,6,5,11,-1,Net outflow
+2382,CHI01846,Parkside Ave & Armitage Ave,False,1,0,1,-1,Net outflow
+2385,CHI01849,Kedzie Ave & 52nd St,False,3,2,5,-1,Net outflow
+2407,CHI01871,Sayre Ave & Diversey Ave,False,3,2,5,-1,Net outflow
+2418,CHI01882,Lawndale Ave & 30th St,False,4,3,7,-1,Net outflow
+2422,CHI01886,Long Ave & North Ave,False,3,2,5,-1,Net outflow
+2435,CHI01899,Wellington Ave & Mulligan Ave,False,1,0,1,-1,Net outflow
+2442,CHI01906,Laramie Ave & Bloomingdale Ave,False,3,2,5,-1,Net outflow
+2460,CHI01924,Wentworth Ave & 92nd St,False,2,1,3,-1,Net outflow
+2472,CHI01936,Shields Ave & 57th St,False,1,0,1,-1,Net outflow
+2477,CHI01941,State St & 111th St,False,1,0,1,-1,Net outflow
+2481,CHI01945,Kenneth Ave & Lawrence Ave,False,10,9,19,-1,Net outflow
+2483,CHI01947,Baltimore Ave & 133rd St,False,1,0,1,-1,Net outflow
+2486,CHI01950,Pulaski Rd & Ann Lurie Pl,False,1,0,1,-1,Net outflow
+2487,CHI01951,Manistee Ave & 95th St,False,1,0,1,-1,Net outflow
+2496,CHI01960,Michigan Ave & 105th St,False,1,0,1,-1,Net outflow
+2497,CHI01961,Commercial Ave & 90th St,False,2,1,3,-1,Net outflow
+2501,CHI01965,Racine Ave & 115th St,False,1,0,1,-1,Net outflow
+2513,CHI01977,Narragansett Ave & Montrose Ave,False,5,4,9,-1,Net outflow
+2517,CHI01981,Western Ave & 101st St,False,1,0,1,-1,Net outflow
+2545,CHI02010,Major Taylor Trail & 111th St,False,1,0,1,-1,Net outflow
+2552,CHI02017,Mason Ave & Grand Ave,False,1,0,1,-1,Net outflow
+2563,CHI02031,Stony Island Ave & 63rd St,False,21,20,41,-1,Net outflow
+2572,CHI02041,Central St Metra,False,38,37,75,-1,Net outflow
+2580,CHI02049,Cottage Grove Ave & 71st St,False,1,0,1,-1,Net outflow
+1220,CHI00248,Union Ave & Root St,False,7,7,14,0,Balanced
+1327,CHI00356,Springfield Ave & 47th St,False,1,1,2,0,Balanced
+1500,CHI00529,Leavitt St & Addison St,False,58,58,116,0,Balanced
+1514,CHI00543,Cicero Ave & Flournoy St,False,1,1,2,0,Balanced
+1518,CHI00547,Jeffery Blvd & 76th St,False,1,1,2,0,Balanced
+1528,CHI00557,Stony Island Ave & 64th St,False,6,6,12,0,Balanced
+1539,CHI00568,Wentworth Ave & 63rd St,False,1,1,2,0,Balanced
+1540,CHI00569,Kedzie Ave & Harrison St,False,1,1,2,0,Balanced
+1565,CHI00594,Central Ave & Harrison St,False,1,1,2,0,Balanced
+1571,CHI00600,Austin Blvd & Chicago Ave,False,1,1,2,0,Balanced
+1589,CHI00618,Western Ave & 28th St,False,3,3,6,0,Balanced
+1625,CHI00654,Kedzie Ave & Roosevelt Rd,False,3,3,6,0,Balanced
+1629,CHI00658,Central Park Ave & 24th St,False,1,1,2,0,Balanced
+1639,CHI00670,Pulaski Rd & Lake St,False,1,1,2,0,Balanced
+1645,CHI00679,Ashland Ave & 50th St,False,1,1,2,0,Balanced
+1647,CHI00681,Ashland Ave & Garfield Blvd,False,1,1,2,0,Balanced
+1648,CHI00682,Ashland Ave & 63rd St,False,2,2,4,0,Balanced
+1657,CHI00693,Elizabeth St & 47th St,False,1,1,2,0,Balanced
+1658,CHI00694,Kilbourn Ave & Milwaukee Ave,False,17,17,34,0,Balanced
+1665,CHI00703,Damen Ave & 59th St,False,1,1,2,0,Balanced
+1669,CHI00708,Carpenter St & 63rd St,False,1,1,2,0,Balanced
+1687,CHI00729,Wabash Ave & 83rd St,False,3,3,6,0,Balanced
+1696,CHI00740,Prospect Sq & 91st St,False,2,2,4,0,Balanced
+1701,CHI00747,Indiana Ave & 103rd St,False,1,1,2,0,Balanced
+1715,CHI00767,Chicago State University,False,1,1,2,0,Balanced
+1717,CHI00771,Eggleston Ave & 69th St,False,2,2,4,0,Balanced
+1725,CHI00782,Wells St & 19th St,False,58,58,116,0,Balanced
+1761,CHI00823,Michigan Ave & 114th St,False,1,1,2,0,Balanced
+1788,CHI00852,Oglesby Ave & 100th St,False,1,1,2,0,Balanced
+1795,CHI00859,Western Ave & 104th St,False,1,1,2,0,Balanced
+1811,CHI00876,Hegewisch Metra Station,False,1,1,2,0,Balanced
+1819,CHI00885,Hamlin Ave & Grand Ave,False,1,1,2,0,Balanced
+1826,CHI00892,Kilpatrick Ave & Parker Ave,False,12,12,24,0,Balanced
+1836,CHI00902,Sacramento Blvd & Fulton Ave,False,6,6,12,0,Balanced
+1839,CHI00905,Sacramento Blvd & Polk St,False,1,1,2,0,Balanced
+1847,CHI00913,Whipple St & Roosevelt Rd,False,1,1,2,0,Balanced
+1882,CHI00954,Public Rack - Chase Ave & Touhy Ave - NE,False,1,1,2,0,Balanced
+1883,CHI00955,Public Rack - Kimball Ave & Carmen Ave,False,3,3,6,0,Balanced
+1898,CHI00970,Public Rack - Keystone Ave & Irving Park Rd,False,6,6,12,0,Balanced
+1903,CHI00981,Public Rack - Walden Pkwy & 103rd St,False,1,1,2,0,Balanced
+1905,CHI00985,Public Rack - Spaulding Ave & Foster Ave,False,1,1,2,0,Balanced
+1913,CHI00997,Public Rack - Langley Ave & 105th Pl,False,1,1,2,0,Balanced
+1935,CHI01037,Public Rack - Kedvale Ave & Avondale Ave,False,1,1,2,0,Balanced
+1966,CHI01108,Public Rack - Ashland Ave & 76th St,False,1,1,2,0,Balanced
+1978,CHI01132,Public Rack - Throop St & 58th St,False,1,1,2,0,Balanced
+1979,CHI01133,Public Rack - Komensky Ave & 59th St,False,2,2,4,0,Balanced
+1987,CHI01147,Public Rack - Kostner Ave & Armitage Ave,False,1,1,2,0,Balanced
+2001,CHI01172,Public Rack - Lafayette Ave & 95th St,False,1,1,2,0,Balanced
+2007,CHI01185,Public Rack - California Ave & Cortez St,False,4,4,8,0,Balanced
+2026,CHI01221,Public Rack - Western Ave & 92nd Pl,False,2,2,4,0,Balanced
+2030,CHI01227,Public Rack - Western Blvd & 49th St,False,1,1,2,0,Balanced
+2043,CHI01254,Cottage Grove Ave & 83rd St,False,2,2,4,0,Balanced
+2052,CHI01268,Public Rack - Jeffrey Blvd & 71st St,False,1,1,2,0,Balanced
+2057,CHI01277,Public Rack - Monticello Ave & Belmont Ave,False,6,6,12,0,Balanced
+2061,CHI01283,Public Rack - Greenwood Ave & Lake Park Ave,False,1,1,2,0,Balanced
+2071,CHI01300,Latrobe Ave & Chicago Ave,False,1,1,2,0,Balanced
+2079,CHI01327,Public Rack - Avondale Ave & Addison St,False,1,1,2,0,Balanced
+2096,CHI01395,Public Rack - Campbell Ave & Pratt Blvd,False,1,1,2,0,Balanced
+2105,CHI01407,Public Rack - Cornell Ave & 87th Pl,False,1,1,2,0,Balanced
+2127,CHI01470,Public Rack - Peterson Ave & Drake Ave,False,1,1,2,0,Balanced
+2129,CHI01473,Public Rack - Kostner Ave & Wrightwood Ave,False,1,1,2,0,Balanced
+2150,CHI01530,Public Rack - 85th Pl & Pulaski Rd,False,1,1,2,0,Balanced
+2181,CHI01578,Public Rack - Mont Clare Ave & Higgins Ave,False,1,1,2,0,Balanced
+2183,CHI01580,Public Rack - Milwaukee Ave & Catalpa Ave,False,1,1,2,0,Balanced
+2207,CHI01610,Public Rack - Bryn Mawr Ave & Spaulding Ave,False,2,2,4,0,Balanced
+2208,CHI01613,Public Rack - Olmstead Ave & Oliphant Ave,False,3,3,6,0,Balanced
+2222,CHI01637,Public Rack - N. Oakview and W. Gregory St,False,1,1,2,0,Balanced
+2225,CHI01640,Public Rack - Canfield & Victoria,False,1,1,2,0,Balanced
+2244,CHI01675,Public Rack - Wilbur Wright College South,False,4,4,8,0,Balanced
+2250,CHI01689,Public Rack - Christiana & Lincoln,False,4,4,8,0,Balanced
+2258,CHI01704,Public Rack - Kostner & Peterson,False,1,1,2,0,Balanced
+2275,CHI01738,Public Rack - Nagel & Higgins,False,1,1,2,0,Balanced
+2277,CHI01740,Public Rack - Forest Glen Station,False,1,1,2,0,Balanced
+2290,CHI01754,Scottsdale Park,False,2,2,4,0,Balanced
+2295,CHI01759,Central Ave & Wellington Ave,False,1,1,2,0,Balanced
+2298,CHI01762,Mango Ave & Diversey Ave,False,1,1,2,0,Balanced
+2320,CHI01784,Francisco Ave & 47th St,False,1,1,2,0,Balanced
+2322,CHI01786,Paulina Ave & 87th St,False,1,1,2,0,Balanced
+2328,CHI01792,Harlem Ave & Bloomingdale Ave,False,1,1,2,0,Balanced
+2332,CHI01796,Springfield Ave & 71st St,False,2,2,4,0,Balanced
+2339,CHI01803,Western Ave & 79th St,False,1,1,2,0,Balanced
+2366,CHI01830,Lawler Ave & North Ave,False,1,1,2,0,Balanced
+2367,CHI01831,Kedzie Ave & Jackson Blvd,False,1,1,2,0,Balanced
+2375,CHI01839,Kedzie Ave & 38th Pl,False,1,1,2,0,Balanced
+2377,CHI01841,California Ave & 41st St,False,3,3,6,0,Balanced
+2379,CHI01843,Harlem Ave & Irving Park Rd,False,3,3,6,0,Balanced
+2383,CHI01847,Knox Ave & Marquette Ave,False,1,1,2,0,Balanced
+2392,CHI01856,Kilbourn Ave & Belden Ave,False,22,22,44,0,Balanced
+2396,CHI01860,Lawler Ave & 50th St,False,3,3,6,0,Balanced
+2403,CHI01867,Tripp Ave & 65th St,False,2,2,4,0,Balanced
+2406,CHI01870,Spaulding Ave & 16th St,False,1,1,2,0,Balanced
+2411,CHI01875,California Ave & 36th St,False,2,2,4,0,Balanced
+2419,CHI01883,Meade Ave & Fullerton Ave,False,3,3,6,0,Balanced
+2421,CHI01885,Kedzie Ave & Archer Ave,False,2,2,4,0,Balanced
+2426,CHI01890,Sacramento Ave & 51st St,False,1,1,2,0,Balanced
+2427,CHI01891,Panama Ave & Grace St,False,1,1,2,0,Balanced
+2431,CHI01895,Pulaski Rd & 54th St,False,3,3,6,0,Balanced
+2433,CHI01897,Lamon Ave & Armitage Ave,False,6,6,12,0,Balanced
+2436,CHI01900,Kedzie Ave & 60th St,False,1,1,2,0,Balanced
+2443,CHI01907,Mulligan Ave & Archer Ave,False,1,1,2,0,Balanced
+2448,CHI01912,Vincennes Ave & 95th St,False,1,1,2,0,Balanced
+2455,CHI01919,Kedzie Ave & 54th Pl,False,3,3,6,0,Balanced
+2458,CHI01922,Overhill Ave & Belmont Ave,False,5,5,10,0,Balanced
+2459,CHI01923,Artesian Ave & 55th St,False,2,2,4,0,Balanced
+2463,CHI01927,Spaulding Ave & 63rd,False,1,1,2,0,Balanced
+2466,CHI01930,Harding Ave & 31st St,False,1,1,2,0,Balanced
+2475,CHI01939,Wentworth Ave & 107th St,False,1,1,2,0,Balanced
+2485,CHI01949,Ewing Ave & 98th St,False,1,1,2,0,Balanced
+2494,CHI01958,St Louis Ave & 51st St,False,3,3,6,0,Balanced
+2507,CHI01971,Vincennes Ave & 107th St,False,1,1,2,0,Balanced
+2509,CHI01973,Martin Luther King Dr & 87th St,False,1,1,2,0,Balanced
+2515,CHI01979,Nagle Ave & Belmont Ave,False,1,1,2,0,Balanced
+2539,CHI02003,Menard Ave & Milwaukee Ave,False,2,2,4,0,Balanced
+2544,CHI02008,Le Mai Ave & Devon Ave,False,3,3,6,0,Balanced
+1264,CHI00292,Loomis St & Archer Ave,False,14,15,29,1,Net inflow
+1321,CHI00350,Budlong Woods Library,False,13,14,27,1,Net inflow
+1363,CHI00392,Normal Ave & Archer Ave,False,16,17,33,1,Net inflow
+1394,CHI00423,Woodlawn Ave & 55th St,False,138,139,277,1,Net inflow
+1456,CHI00485,Commercial Ave & 83rd St,False,2,3,5,1,Net inflow
+1473,CHI00502,Cottage Grove Ave & 51st St,False,8,9,17,1,Net inflow
+1494,CHI00523,Halsted St & 47th Pl,False,8,9,17,1,Net inflow
+1497,CHI00526,Rainbow - Beach,False,1,2,3,1,Net inflow
+1505,CHI00534,Kedzie Ave & 24th St,False,2,3,5,1,Net inflow
+1513,CHI00542,Central Park Blvd & 5th Ave,False,1,2,3,1,Net inflow
+1535,CHI00564,MLK Jr Dr & 63rd St,False,2,3,5,1,Net inflow
+1544,CHI00573,Yates Blvd & 75th St,False,1,2,3,1,Net inflow
+1549,CHI00578,Fairfield Ave & Roosevelt Rd,False,0,1,1,1,Net inflow
+1553,CHI00582,Cottage Grove Ave & 67th St,False,12,13,25,1,Net inflow
+1562,CHI00591,Cicero Ave & Quincy St,False,1,2,3,1,Net inflow
+1567,CHI00596,Austin Blvd & Madison St,False,2,3,5,1,Net inflow
+1569,CHI00598,Central Ave & Chicago Ave,False,1,2,3,1,Net inflow
+1595,CHI00624,Damen Ave/Coulter St,False,17,18,35,1,Net inflow
+1635,CHI00664,Bosworth Ave & Howard St,False,10,11,21,1,Net inflow
+1653,CHI00689,Vincennes Ave & 75th St,False,0,1,1,1,Net inflow
+1654,CHI00690,Public Rack - Laramie Ave & Fullerton Ave,False,0,1,1,1,Net inflow
+1666,CHI00704,Racine Ave & 61st St,False,0,1,1,1,Net inflow
+1668,CHI00706,Racine Ave & 65th St,False,2,3,5,1,Net inflow
+1673,CHI00712,Vernon Ave & 75th St,False,2,3,5,1,Net inflow
+1678,CHI00720,Public Rack - Ozark Ave & Addison St,False,0,1,1,1,Net inflow
+1681,CHI00723,Phillips Ave & 83rd St,False,0,1,1,1,Net inflow
+1697,CHI00741,Dodge Ave & Church St,False,19,20,39,1,Net inflow
+1718,CHI00772,Vernon Ave & 107th St,False,0,1,1,1,Net inflow
+1720,CHI00776,Olive Harvey College,False,0,1,1,1,Net inflow
+1737,CHI00798,Dodge Ave & Mulford St,False,12,13,25,1,Net inflow
+1744,CHI00805,Narragansett Ave & McLean Ave,False,5,6,11,1,Net inflow
+1766,CHI00828,Commercial Ave & 130th St,False,6,7,13,1,Net inflow
+1771,CHI00833,N Paulina St & Lincoln Ave,False,31,32,63,1,Net inflow
+1776,CHI00838,State St & 123rd St,False,0,1,1,1,Net inflow
+1782,CHI00845,Greenwood Ave & 91st St,False,0,1,1,1,Net inflow
+1786,CHI00850,Stony Island Ave & 90th St,False,0,1,1,1,Net inflow
+1794,CHI00858,Big Marsh Park,False,7,8,15,1,Net inflow
+1799,CHI00863,Burnham Greenway & 105th St,False,2,3,5,1,Net inflow
+1806,CHI00871,Marquette Ave & 89th St,False,0,1,1,1,Net inflow
+1820,CHI00886,Augusta Blvd & Laramie Ave,False,0,1,1,1,Net inflow
+1823,CHI00889,Public Rack - Spaulding Ave & Bryn Mawr Ave,False,1,2,3,1,Net inflow
+1825,CHI00891,Central Ave & Parker Ave,False,2,3,5,1,Net inflow
+1838,CHI00904,Troy St & Jackson Blvd,False,1,2,3,1,Net inflow
+1841,CHI00907,Albany Ave & 16th St,False,2,3,5,1,Net inflow
+1853,CHI00919,Public Rack - Sacramento Ave & Devon Ave,False,0,1,1,1,Net inflow
+1857,CHI00923,Elston Ave & Henderson St,False,22,23,45,1,Net inflow
+1865,CHI00931,California Ave & Winona St,False,10,11,21,1,Net inflow
+1869,CHI00935,Francisco Ave & Hollywood Ave,False,2,3,5,1,Net inflow
+1884,CHI00956,Halsted St & 111th St,False,0,1,1,1,Net inflow
+1885,CHI00957,Ashland Ave & 78th St,False,0,1,1,1,Net inflow
+1918,CHI01009,Roscoe & Harlem,False,0,1,1,1,Net inflow
+1919,CHI01010,Public Rack - Christiana Ave & Bryn Mawr Ave,False,0,1,1,1,Net inflow
+1920,CHI01011,Public Rack - Justine St & 87th St,False,5,6,11,1,Net inflow
+1927,CHI01021,Public Rack - Menard Ave & Agusta Blvd,False,1,2,3,1,Net inflow
+1930,CHI01030,State St & 76th St,False,0,1,1,1,Net inflow
+1941,CHI01045,Marshfield Ave & 59th St,False,0,1,1,1,Net inflow
+1942,CHI01048,Seeley Ave & Garfield Blvd,False,2,3,5,1,Net inflow
+1944,CHI01051,Public Rack - Milwaukee Ave & Waveland Ave,False,0,1,1,1,Net inflow
+1951,CHI01073,Public Rack - Harold Washington Park,False,3,4,7,1,Net inflow
+1957,CHI01084,Public Rack - Newland Ave & Diversey Ave,False,0,1,1,1,Net inflow
+1960,CHI01096,Public Rack - Keystone Ave & North Ave,False,0,1,1,1,Net inflow
+1965,CHI01104,Cottage Grove Ave & 78th St,False,0,1,1,1,Net inflow
+1971,CHI01119,Public Rack - Kenton Ave & Palmer St,False,0,1,1,1,Net inflow
+1976,CHI01128,Public Rack - Marshfield Ave & 45th St,False,0,1,1,1,Net inflow
+1991,CHI01153,Public Rack - Mason Ave & Roosevelt Rd,False,0,1,1,1,Net inflow
+1999,CHI01170,Conservatory Dr & Lake St,False,8,9,17,1,Net inflow
+2002,CHI01180,Public Rack - Melvina Ave & Belmont Ave,False,0,1,1,1,Net inflow
+2004,CHI01182,Public Rack - Racine Ave & 74th St,False,0,1,1,1,Net inflow
+2006,CHI01184,Public Rack - Kolin Ave & Archer Ave,False,0,1,1,1,Net inflow
+2008,CHI01190,Public Rack - Sacramento Blvd & Washington Blvd,False,0,1,1,1,Net inflow
+2014,CHI01203,Stony Island Ave & South Chicago Ave,False,0,1,1,1,Net inflow
+2031,CHI01228,Public Rack - Talman Ave & 51st St,False,0,1,1,1,Net inflow
+2106,CHI01409,Public Rack - Halsted St & 113th St,False,0,1,1,1,Net inflow
+2112,CHI01422,Public Rack - South Shore Dr & 71st St,False,2,3,5,1,Net inflow
+2125,CHI01466,Public Rack - Fullerton Ave & Narragansett Ave,False,2,3,5,1,Net inflow
+2134,CHI01497,Public Rack - Loomis Blvd & 47th St,False,0,1,1,1,Net inflow
+2142,CHI01511,Public Rack - Garfield Park Conservatory,False,0,1,1,1,Net inflow
+2152,CHI01536,Public Rack - Linder Ave & 64th Pl,False,0,1,1,1,Net inflow
+2166,CHI01563,Public Rack - Irving Park Rd & Menard Ave,False,0,1,1,1,Net inflow
+2173,CHI01570,Public Rack - Milwaukee Ave & Culyer Ave,False,0,1,1,1,Net inflow
+2176,CHI01573,Public Rack - Irving Park Rd & Leclaire Ave,False,0,1,1,1,Net inflow
+2180,CHI01577,Public Rack - Nordica Ave & Higgins Ave,False,1,2,3,1,Net inflow
+2186,CHI01583,Public Rack - Milwaukee Ave & Lawrence Ave,False,1,2,3,1,Net inflow
+2192,CHI01589,Public Rack - Elston Ave & Kenneth Ave,False,0,1,1,1,Net inflow
+2196,CHI01594,Public Rack - Kimball Ave & Lawrence Ave,False,6,7,13,1,Net inflow
+2204,CHI01605,Public Rack - Peterson Ave & Milwaukee Ave,False,0,1,1,1,Net inflow
+2223,CHI01638,Public Rack - Delphina & Foster,False,1,2,3,1,Net inflow
+2226,CHI01643,Public Rack - Oketo & Talcott,False,0,1,1,1,Net inflow
+2230,CHI01653,Public Rack - Wilbur Wright College North,False,0,1,1,1,Net inflow
+2231,CHI01655,Public Rack - Lynch & Elston,False,7,8,15,1,Net inflow
+2233,CHI01662,Public Rack - Kilpatrick & Elston,False,1,2,3,1,Net inflow
+2242,CHI01673,Public Rack - S. Kilpatrick and W. 79th,False,1,2,3,1,Net inflow
+2253,CHI01695,Public Rack - Kimball & Ardmore,False,0,1,1,1,Net inflow
+2266,CHI01718,Public Rack - Oak Park & Higgins,False,0,1,1,1,Net inflow
+2269,CHI01723,Public Rack - Norwood Park Station,False,0,1,1,1,Net inflow
+2293,CHI01757,Springfield Ave & 80th St,False,0,1,1,1,Net inflow
+2314,CHI01778,Dan Ryan Woods & 83rd St,False,6,7,13,1,Net inflow
+2317,CHI01781,Wood St & 84th St,False,1,2,3,1,Net inflow
+2318,CHI01782,Nordica Ave & Medill Ave,False,2,3,5,1,Net inflow
+2319,CHI01783,Marmora Ave & Belmont Ave,False,1,2,3,1,Net inflow
+2321,CHI01785,Kedzie Ave & 66th Pl,False,2,3,5,1,Net inflow
+2325,CHI01789,Laramie Ave & Addison St,False,1,2,3,1,Net inflow
+2329,CHI01793,Artesian Ave & Marquette Rd,False,0,1,1,1,Net inflow
+2348,CHI01812,Central Park Ave & 66th St,False,0,1,1,1,Net inflow
+2358,CHI01822,Harding Ave & 26th St,False,0,1,1,1,Net inflow
+2364,CHI01828,Lexington St & California Ave,False,1,2,3,1,Net inflow
+2372,CHI01836,California Ave & Madison St,False,7,8,15,1,Net inflow
+2388,CHI01852,Lamon Ave & Chicago Ave,False,0,1,1,1,Net inflow
+2390,CHI01854,Homan Ave & 26th St,False,1,2,3,1,Net inflow
+2413,CHI01877,Rockwell St & 57th St,False,0,1,1,1,Net inflow
+2420,CHI01884,Pulaski Rd & 60th Pl,False,0,1,1,1,Net inflow
+2434,CHI01898,Hoyne Ave & 34th St,False,3,4,7,1,Net inflow
+2440,CHI01904,Mayfield Ave & Roosevelt Rd,False,1,2,3,1,Net inflow
+2457,CHI01921,Oconto Ave & Belmont Ave,False,1,2,3,1,Net inflow
+2465,CHI01929,Halsted St & 93rd St,False,0,1,1,1,Net inflow
+2468,CHI01932,Long Ave & Diversey Ave,False,2,3,5,1,Net inflow
+2474,CHI01938,Milwaukee Ave & Agatite Ave,False,5,6,11,1,Net inflow
+2479,CHI01943,Lavergne Ave & Diversey Ave,False,0,1,1,1,Net inflow
+2489,CHI01953,Stewart Ave & 123rd St,False,0,1,1,1,Net inflow
+2495,CHI01959,Throop St & 99th St,False,0,1,1,1,Net inflow
+2506,CHI01970,Loomis St & 95th St,False,0,1,1,1,Net inflow
+2511,CHI01975,Kilbourn Ave & 49th St,False,0,1,1,1,Net inflow
+2523,CHI01987,Wabash Ave & 49th St,False,1,2,3,1,Net inflow
+2546,CHI02011,Monticello Ave & Chicago Ave,False,0,1,1,1,Net inflow
+2562,CHI02029,Halsted St & 96th St,False,0,1,1,1,Net inflow
+2579,CHI02048,South Shore Dr & 71st St,False,37,38,75,1,Net inflow
+1395,CHI00424,Halsted St & 18th St,False,115,117,232,2,Net inflow
+1632,CHI00661,Albany Ave & 26th St,False,2,4,6,2,Net inflow
+1643,CHI00677,Kostner Ave & Lake St,False,1,3,4,2,Net inflow
+1692,CHI00736,Wabash Ave & 87th St,False,3,5,8,2,Net inflow
+1769,CHI00831,Kedzie Ave & 104th St,False,0,2,2,2,Net inflow
+1829,CHI00895,Lawndale Ave & 16th St,False,1,3,4,2,Net inflow
+1845,CHI00911,Narragansett Ave & School St,False,0,2,2,2,Net inflow
+1849,CHI00915,Homan Ave & 65th St,False,2,4,6,2,Net inflow
+1856,CHI00922,Sacramento Blvd & Addison St,False,16,18,34,2,Net inflow
+1868,CHI00934,Washtenaw Ave & Peterson Ave,False,7,9,16,2,Net inflow
+1878,CHI00948,Public Rack - Western Ave & Jarvis Ave,False,0,2,2,2,Net inflow
+1896,CHI00968,Public Rack - St Louis Ave & Berteau Ave,False,0,2,2,2,Net inflow
+1900,CHI00976,Public Rack - Ewing Ave & Indianapolis Ave,False,0,2,2,2,Net inflow
+1904,CHI00984,Public Rack - Sawyer Ave & Bryn Mawr Ave - SE,False,0,2,2,2,Net inflow
+1909,CHI00991,State St & 79th St,False,2,4,6,2,Net inflow
+1923,CHI01017,Public Rack - Karlov Ave & Kamerling Ave,False,3,5,8,2,Net inflow
+1974,CHI01124,Public Rack - Spaulding Ave & North Ave,False,1,3,4,2,Net inflow
+2036,CHI01241,MLK Jr Dr & 83rd St,False,3,5,8,2,Net inflow
+2056,CHI01276,Laramie Ave & Madison St,False,0,2,2,2,Net inflow
+2066,CHI01290,Public Rack - Hamlin Ave & Fullerton Ave,False,1,3,4,2,Net inflow
+2111,CHI01419,Public Rack - Woodlawn Ave & 63rd St N,False,10,12,22,2,Net inflow
+2182,CHI01579,Public Rack - Central Ave & Lawrence Ave,False,3,5,8,2,Net inflow
+2235,CHI01664,Public Rack - Mulligan & Northwest Hwy,False,0,2,2,2,Net inflow
+2299,CHI01763,Cicero Ave & Wrightwood Ave,False,2,4,6,2,Net inflow
+2300,CHI01764,Leclaire Ave & Belmont Ave,False,8,10,18,2,Net inflow
+2305,CHI01769,Waveland/Racine,False,41,43,84,2,Net inflow
+2360,CHI01824,Richmond St & 59th St,False,1,3,4,2,Net inflow
+2370,CHI01834,California Ave & Touhy Ave,False,2,4,6,2,Net inflow
+2378,CHI01842,Wood St & 33rd St,False,3,5,8,2,Net inflow
+2387,CHI01851,St Louis Ave & 59th St,False,1,3,4,2,Net inflow
+2391,CHI01855,Komensky Ave & 47th St,False,1,3,4,2,Net inflow
+2400,CHI01864,Cicero Ave & Wellington Ave,False,4,6,10,2,Net inflow
+2417,CHI01881,McCormick Blvd & Devon Ave,False,22,24,46,2,Net inflow
+2432,CHI01896,Lawndale Ave & 59th St,False,0,2,2,2,Net inflow
+2450,CHI01914,Shabbona Park,False,1,3,4,2,Net inflow
+2461,CHI01925,Kedzie Ave & 57th St,False,3,5,8,2,Net inflow
+2476,CHI01940,Parnell Ave & 127th St,False,0,2,2,2,Net inflow
+2484,CHI01948,Ewing Ave & 106th St,False,0,2,2,2,Net inflow
+2516,CHI01980,Tripp Ave & 15th St,False,3,5,8,2,Net inflow
+2522,CHI01986,Elston Ave & Carmen Ave,False,4,6,10,2,Net inflow
+2525,CHI01989,Halsted St & 123rd St,False,0,2,2,2,Net inflow
+2531,CHI01995,Austin Ave & Milwaukee Ave,False,2,4,6,2,Net inflow
+2533,CHI01997,Karlov Ave & Fillmore St,False,0,2,2,2,Net inflow
+2553,CHI02018,Eggleston Ave & 115th St,False,0,2,2,2,Net inflow
+1196,CHI00224,Calumet Ave & 33rd St,False,62,65,127,3,Net inflow
+1295,CHI00323,Halsted St & 21st St,False,57,60,117,3,Net inflow
+1393,CHI00422,Greenwood Ave & 47th St,False,36,39,75,3,Net inflow
+1441,CHI00470,Mies van der Rohe Way & Chicago Ave,False,248,251,499,3,Net inflow
+1481,CHI00510,Central Park & Augusta Blvd,False,6,9,15,3,Net inflow
+1503,CHI00532,Canal St & Taylor St,False,85,88,173,3,Net inflow
+1604,CHI00633,Manor Ave & Leland Ave,False,36,39,75,3,Net inflow
+1661,CHI00698,Bernard St & Elston Ave,False,21,24,45,3,Net inflow
+1685,CHI00727,Public Rack - Houston Ave & 131st St,False,2,5,7,3,Net inflow
+1699,CHI00745,Morgan St & Pershing Rd,False,0,3,3,3,Net inflow
+1709,CHI00756,Halsted St & 51st St,False,1,4,5,3,Net inflow
+1723,CHI00780,Jeffery Blvd & 71st St,False,7,10,17,3,Net inflow
+1734,CHI00794,Hale Ave & 107th St,False,1,4,5,3,Net inflow
+1741,CHI00802,Lawndale Ave & 111th St,False,0,3,3,3,Net inflow
+1751,CHI00812,Narragansett Ave & Wrightwood Ave,False,6,9,15,3,Net inflow
+1784,CHI00847,Lavergne Ave & Division St,False,1,4,5,3,Net inflow
+1790,CHI00854,Bradley Park,False,0,3,3,3,Net inflow
+1812,CHI00877,Komensky Ave & 55th St,False,0,3,3,3,Net inflow
+1840,CHI00906,Washtenaw Ave & Polk St,False,4,7,11,3,Net inflow
+1848,CHI00914,Francisco Ave & Bloomingdale Ave,False,27,30,57,3,Net inflow
+1901,CHI00977,Valli Produce - Evanston Plaza,False,14,17,31,3,Net inflow
+1950,CHI01069,Marshfield Ave & 44th St,False,0,3,3,3,Net inflow
+1962,CHI01098,Public Rack - Lawndale Ave & Diversey Ave,False,4,7,11,3,Net inflow
+1988,CHI01148,Public Rack - Milwaukee Ave & Diversey Ave,False,8,11,19,3,Net inflow
+2116,CHI01433,Public Rack - Prairie Ave & Garfield Blvd N,False,0,3,3,3,Net inflow
+2162,CHI01546,Francisco Ave & 85th St,False,3,6,9,3,Net inflow
+2296,CHI01760,Central Ave & Altgeld St,False,9,12,21,3,Net inflow
+2309,CHI01773,California Ave & Marquette Rd,False,0,3,3,3,Net inflow
+2334,CHI01798,California Ave & 71st St,False,4,7,11,3,Net inflow
+2340,CHI01804,Marmora Ave & Irving Park Rd,False,0,3,3,3,Net inflow
+2357,CHI01821,Central Park Ave & Douglas Blvd,False,0,3,3,3,Net inflow
+2394,CHI01858,Kenosha Ave & Wellington Ave,False,5,8,13,3,Net inflow
+2444,CHI01908,Avers Ave & 16th St,False,0,3,3,3,Net inflow
+2490,CHI01954,Melvina Ave & Giddings Ave,False,6,9,15,3,Net inflow
+2529,CHI01993,Kilbourn Ave & Diversey Ave,False,16,19,35,3,Net inflow
+2537,CHI02001,Wabash Ave & 59th St,False,0,3,3,3,Net inflow
+2567,CHI02035,Grace/Sheffield,False,20,23,43,3,Net inflow
+2568,CHI02036,Clark/Racine,False,16,19,35,3,Net inflow
+1192,CHI00220,Eberhart Ave & 61st St,False,5,9,14,4,Net inflow
+1228,CHI00256,Indiana Ave & 40th St,False,1,5,6,4,Net inflow
+1274,CHI00302,Christiana Ave & Lawrence Ave,False,29,33,62,4,Net inflow
+1281,CHI00309,Ravenswood Ave & Irving Park Rd,False,133,137,270,4,Net inflow
+1292,CHI00320,Racine Ave & Randolph St,False,103,107,210,4,Net inflow
+1344,CHI00373,Emerald Ave & 28th St,False,44,48,92,4,Net inflow
+1370,CHI00399,MLK Jr Dr & 47th St,False,11,15,26,4,Net inflow
+1523,CHI00552,Richmond St & Diversey Ave,False,63,67,130,4,Net inflow
+1560,CHI00589,Millard Ave & 26th St,False,1,5,6,4,Net inflow
+1640,CHI00672,Ashland Ave & McDowell Ave,False,2,6,8,4,Net inflow
+1736,CHI00796,Oak Park & Wellington,False,6,10,16,4,Net inflow
+1743,CHI00804,Princeton Ave & 47th St,False,5,9,14,4,Net inflow
+1753,CHI00814,Merrimac Park,False,1,5,6,4,Net inflow
+1760,CHI00822,Ping Tom Park (East),False,11,15,26,4,Net inflow
+1846,CHI00912,Pershing Rd & Sacramento Ave,False,0,4,4,4,Net inflow
+1934,CHI01036,Public Rack - Lowell Ave & Elston Ave,False,1,5,6,4,Net inflow
+1980,CHI01135,Public Rack - Milwaukee Ave & Haussen Ct,False,2,6,8,4,Net inflow
+1990,CHI01150,Public Rack - Hyde Park Blvd & 55th St,False,10,14,24,4,Net inflow
+2174,CHI01571,Public Rack - Lavergne Ave & Belle Plaine Ave,False,1,5,6,4,Net inflow
+2294,CHI01758,Lockwood Ave & Grand Ave,False,4,8,12,4,Net inflow
+2302,CHI01766,Kostner Ave & Devon Ave,False,10,14,24,4,Net inflow
+2307,CHI01771,Laramie Ave & Irving Park Rd,False,4,8,12,4,Net inflow
+2327,CHI01791,Major Ave & Addison St,False,1,5,6,4,Net inflow
+2447,CHI01911,Central Ave & Roscoe St,False,1,5,6,4,Net inflow
+2551,CHI02016,Central & Elston,False,1,5,6,4,Net inflow
+2560,CHI02027,Edgebrook Metra,False,18,22,40,4,Net inflow
+1416,CHI00445,Cottage Grove Ave & 43rd St,False,14,19,33,5,Net inflow
+1509,CHI00538,Pulaski Rd & Eddy St,False,10,15,25,5,Net inflow
+1520,CHI00549,Stony Island Ave & 71st St,False,2,7,9,5,Net inflow
+1538,CHI00567,MLK Jr Dr & 56th St,False,4,9,13,5,Net inflow
+1612,CHI00641,Troy St & North Ave,False,38,43,81,5,Net inflow
+1617,CHI00646,Kedzie Ave & Bryn Mawr Ave,False,17,22,39,5,Net inflow
+1691,CHI00735,Western Blvd & 48th Pl,False,2,7,9,5,Net inflow
+1854,CHI00920,Troy St & Grace St,False,24,29,53,5,Net inflow
+1938,CHI01041,Ridge Blvd & Howard St,False,7,12,19,5,Net inflow
+2062,CHI01285,Public Rack - Jonathan Y Scammon Public School,False,2,7,9,5,Net inflow
+2099,CHI01398,Public Rack - Jensen Park,False,2,7,9,5,Net inflow
+2241,CHI01672,Public Rack - Mango & Higgins,False,4,9,13,5,Net inflow
+2336,CHI01800,Karlov Ave & Lawrence Ave,False,15,20,35,5,Net inflow
+2342,CHI01806,Blackstone Ave & 59th St,False,66,71,137,5,Net inflow
+2425,CHI01889,Kilpatrick Ave & Grand Ave,False,0,5,5,5,Net inflow
+2454,CHI01918,Campbell Ave & 51st St,False,0,5,5,5,Net inflow
+2548,CHI02013,Komensky Ave & 31st St,False,4,9,13,5,Net inflow
+2578,CHI02047,Shields Ave & 43rd St,False,1,6,7,5,Net inflow
+1219,CHI00247,South Shore Dr & 67th St,False,21,27,48,6,Net inflow
+1302,CHI00331,Wood St & Webster Ave,False,70,76,146,6,Net inflow
+1317,CHI00346,Prairie Ave & Garfield Blvd,False,21,27,48,6,Net inflow
+1342,CHI00371,Sheridan Rd & Greenleaf Ave,False,42,48,90,6,Net inflow
+1386,CHI00415,Halsted St & 37th St,False,9,15,24,6,Net inflow
+1498,CHI00527,Dorchester Ave & 49th St,False,26,32,58,6,Net inflow
+1537,CHI00566,Dorchester Ave & 63rd St,False,21,27,48,6,Net inflow
+1599,CHI00628,California Ave & Altgeld St,False,85,91,176,6,Net inflow
+1620,CHI00649,Leavitt St/North Ave,False,78,84,162,6,Net inflow
+1733,CHI00793,Ridge Blvd & Touhy Ave,False,12,18,30,6,Net inflow
+1772,CHI00834,N Southport Ave & W Newport Ave,False,61,67,128,6,Net inflow
+1890,CHI00962,Avers Ave & Belmont Ave,False,58,64,122,6,Net inflow
+1895,CHI00967,Public Rack - Hamlin Ave & Montrose Ave,False,2,8,10,6,Net inflow
+2137,CHI01504,Public Rack - Rockwell & Division,False,10,16,26,6,Net inflow
+2471,CHI01935,Wallace St & Pershing Rd,False,6,12,18,6,Net inflow
+2534,CHI01998,Pulaski Rd & 75th St,False,2,8,10,6,Net inflow
+2575,CHI02044,Dodge Ave & Main St,False,16,22,38,6,Net inflow
+1315,CHI00344,Clybourn Ave & Division St,False,116,123,239,7,Net inflow
+1605,CHI00634,Campbell Ave & Fullerton Ave,False,77,84,161,7,Net inflow
+1631,CHI00660,California Ave & 23rd Pl,False,1,8,9,7,Net inflow
+1713,CHI00762,Princeton Ave & Garfield Blvd,False,1,8,9,7,Net inflow
+1735,CHI00795,Walden Pkwy & 100th St,False,1,8,9,7,Net inflow
+1916,CHI01003,Public Rack - Spaulding Ave & Evergreen Ave,False,3,10,13,7,Net inflow
+1943,CHI01050,Sheridan Rd & Columbia Ave,False,62,69,131,7,Net inflow
+2161,CHI01545,Damen Ave & 81st St,False,1,8,9,7,Net inflow
+2352,CHI01816,Kostner Ave & Wrightwood Ave,False,15,22,37,7,Net inflow
+2368,CHI01832,Sacramento Ave & Pratt Blvd,False,9,16,25,7,Net inflow
+2399,CHI01863,Central Park Ave & Ardmore Ave,False,7,14,21,7,Net inflow
+1602,CHI00631,Clark St & Elmdale Ave,False,58,66,124,8,Net inflow
+1732,CHI00791,Racine Ave & Washington Blvd,False,125,133,258,8,Net inflow
+1880,CHI00951,Francisco Ave & Montrose Ave,False,28,36,64,8,Net inflow
+2027,CHI01222,Evanston Civic Center,False,24,32,56,8,Net inflow
+2238,CHI01667,Public Rack - Nashotah & Northwest Hwy,False,3,11,14,8,Net inflow
+2393,CHI01857,Kilbourn Ave & Roscoe St,False,8,16,24,8,Net inflow
+2556,CHI02023,Sheffield Ave & Kingsbury St,False,307,315,622,8,Net inflow
+2565,CHI02033,Wentworth Ave & 35th St,False,66,74,140,8,Net inflow
+1280,CHI00308,Western Ave & 21st St,False,13,22,35,9,Net inflow
+1291,CHI00319,Leavitt St & Archer Ave,False,10,19,29,9,Net inflow
+1374,CHI00403,Damen Ave & Charleston St,False,138,147,285,9,Net inflow
+1426,CHI00455,Clarendon Ave & Gordon Ter,False,328,337,665,9,Net inflow
+1638,CHI00669,Western Ave & Howard St,False,7,16,23,9,Net inflow
+1864,CHI00930,Lincoln Ave & Balmoral Ave,False,15,24,39,9,Net inflow
+1886,CHI00958,Damen Ave & Wabansia Ave,False,53,62,115,9,Net inflow
+1949,CHI01061,Public Rack - Washtenaw Ave & Superior St,False,19,28,47,9,Net inflow
+2097,CHI01396,Public Rack - Washtenaw Ave & Devon Ave,False,2,11,13,9,Net inflow
+2326,CHI01790,Fairfield Ave & 44th St,False,2,11,13,9,Net inflow
+2557,CHI02024,Lowell Ave & Armitage Ave,False,7,16,23,9,Net inflow
+2569,CHI02038,Chicago Ave & Washington St,False,75,84,159,9,Net inflow
+1259,CHI00287,Clark St & Wrightwood Ave,False,447,457,904,10,Net inflow
+1296,CHI00325,Western Ave & 24th St,False,13,23,36,10,Net inflow
+1299,CHI00328,Rhodes Ave & 32nd St,False,74,84,158,10,Net inflow
+1311,CHI00340,California Ave & Division St,False,74,84,158,10,Net inflow
+1323,CHI00352,Laflin St & Cullerton St,False,41,51,92,10,Net inflow
+1326,CHI00355,Calumet Ave & 35th St,False,25,35,60,10,Net inflow
+1382,CHI00411,Racine Ave & Belmont Ave,False,262,272,534,10,Net inflow
+1463,CHI00492,Sheridan Rd & Lawrence Ave,False,117,127,244,10,Net inflow
+1485,CHI00514,Shields Ave & 28th Pl,False,35,45,80,10,Net inflow
+1550,CHI00579,Sawyer Ave & Irving Park Rd,False,44,54,98,10,Net inflow
+1594,CHI00623,Kosciuszko Park,False,69,79,148,10,Net inflow
+1716,CHI00768,Western Ave & Fillmore St,False,26,36,62,10,Net inflow
+1752,CHI00813,Lockwood Ave & Wrightwood Ave,False,4,14,18,10,Net inflow
+1894,CHI00966,Public Rack - Kedzie Ave & Argyle St,False,11,21,32,10,Net inflow
+2098,CHI01397,Public Rack - Western Ave & Devon Ave,False,4,14,18,10,Net inflow
+2362,CHI01826,Springfield Ave & North Ave,False,9,19,28,10,Net inflow
+2402,CHI01866,Mozart St & Jackson Blvd,False,2,12,14,10,Net inflow
+2488,CHI01952,Portage Park,False,9,19,28,10,Net inflow
+1337,CHI00366,Lake Park Ave & 47th St,False,64,75,139,11,Net inflow
+1379,CHI00408,Ashland Ave & Wellington Ave,False,147,158,305,11,Net inflow
+1534,CHI00563,Broadway & Granville Ave,False,130,141,271,11,Net inflow
+1656,CHI00692,Milwaukee Ave & Cuyler Ave,False,8,19,27,11,Net inflow
+1817,CHI00882,N Damen Ave & W Chicago Ave,False,10,21,31,11,Net inflow
+1860,CHI00926,Kedzie Ave & George St,False,37,48,85,11,Net inflow
+2100,CHI01399,Public Rack - Drake Ave & Leland Ave,False,4,15,19,11,Net inflow
+1383,CHI00412,Stave St & Armitage Ave,False,113,125,238,12,Net inflow
+1628,CHI00657,Kedzie Ave & Chicago Ave,False,15,27,42,12,Net inflow
+1728,CHI00787,Leavitt St & Division St,False,74,86,160,12,Net inflow
+2050,CHI01266,Wolcott Ave & Fargo Ave,False,6,18,24,12,Net inflow
+2543,CHI02007,Hampden Ct & Diversey Ave,False,115,127,242,12,Net inflow
+2549,CHI02014,Hyacinth Ave & Milwaukee Ave,False,3,15,18,12,Net inflow
+1200,CHI00228,Racine Ave & 13th St,False,19,32,51,13,Net inflow
+1240,CHI00268,California Ave & North Ave,False,83,96,179,13,Net inflow
+1414,CHI00443,Blue Island Ave & 18th St,False,77,90,167,13,Net inflow
+1470,CHI00499,Wood St & Hubbard St,False,93,106,199,13,Net inflow
+1490,CHI00519,Wentworth Ave & 33rd St,False,47,60,107,13,Net inflow
+1521,CHI00550,Central Park Ave & Elbridge Ave,False,63,76,139,13,Net inflow
+1580,CHI00609,Kildare Ave & Montrose Ave,False,9,22,31,13,Net inflow
+1774,CHI00836,W Armitage Ave & N Sheffield Ave,False,114,127,241,13,Net inflow
+1850,CHI00916,Long & Irving Park,False,3,16,19,13,Net inflow
+2310,CHI01774,State St & Harrison St,False,158,171,329,13,Net inflow
+1305,CHI00334,Woodlawn Ave & Lake Park Ave,False,26,40,66,14,Net inflow
+1328,CHI00357,Wolcott (Ravenswood) Ave & Montrose Ave,False,127,141,268,14,Net inflow
+1476,CHI00505,Burling St & Diversey Pkwy,False,22,36,58,14,Net inflow
+2405,CHI01869,Albany Ave & Douglas Blvd,False,1,15,16,14,Net inflow
+2576,CHI02045,Lincolnwood Dr & Central St,False,5,19,24,14,Net inflow
+1186,CHI00214,Campbell Ave & Montrose Ave,False,58,73,131,15,Net inflow
+1348,CHI00377,Clark St & Wellington Ave,False,375,390,765,15,Net inflow
+1399,CHI00428,Leavitt St & North Ave,False,120,135,255,15,Net inflow
+1453,CHI00482,Pine Grove Ave & Irving Park Rd,False,366,381,747,15,Net inflow
+1491,CHI00520,Blackstone Ave & Hyde Park Blvd,False,80,95,175,15,Net inflow
+1609,CHI00638,Francisco Ave & Foster Ave,False,35,50,85,15,Net inflow
+1706,CHI00752,Sheridan Rd & Loyola Ave,False,63,78,141,15,Net inflow
+2304,CHI01768,Albany Ave & Montrose Ave,False,41,56,97,15,Net inflow
+1301,CHI00330,McClurg Ct & Ohio St,False,599,615,1214,16,Net inflow
+1308,CHI00337,Broadway & Ridge Ave,False,92,108,200,16,Net inflow
+1358,CHI00387,Wallace St & 35th St,False,33,49,82,16,Net inflow
+1486,CHI00515,Ashland Ave & 13th St,False,51,67,118,16,Net inflow
+1564,CHI00593,Monticello Ave & Irving Park Rd,False,49,65,114,16,Net inflow
+1573,CHI00602,Warren Park West,False,22,38,60,16,Net inflow
+1866,CHI00932,N Shore Channel Trail & Argyle St,False,12,28,40,16,Net inflow
+1874,CHI00940,Elston Ave & George St,False,31,47,78,16,Net inflow
+1209,CHI00237,Indiana Ave & 26th St,False,39,56,95,17,Net inflow
+1336,CHI00365,Clarendon Ave & Leland Ave,False,173,190,363,17,Net inflow
+1435,CHI00464,Lincoln Ave & Belle Plaine Ave,False,144,161,305,17,Net inflow
+1563,CHI00592,Maplewood Ave & Peterson Ave,False,11,28,39,17,Net inflow
+1614,CHI00643,Keystone Ave & Montrose Ave,False,14,31,45,17,Net inflow
+1624,CHI00653,Western Ave & Congress Pkwy,False,24,41,65,17,Net inflow
+1199,CHI00227,Drake Ave & Montrose Ave,False,30,48,78,18,Net inflow
+1404,CHI00433,Southport Ave & Clark St,False,75,93,168,18,Net inflow
+1576,CHI00605,Fairbanks Ct & Grand Ave,False,396,414,810,18,Net inflow
+1616,CHI00645,Albany Ave & Bloomingdale Ave,False,115,133,248,18,Net inflow
+1855,CHI00921,Western Ave & Grace St,False,42,60,102,18,Net inflow
+2312,CHI01776,Clark St & 9th St (AMLI),False,86,104,190,18,Net inflow
+1249,CHI00277,Racine Ave & 18th St,False,94,113,207,19,Net inflow
+1579,CHI00608,Clark St & Bryn Mawr Ave,False,140,159,299,19,Net inflow
+1719,CHI00773,Hoyne Ave & Balmoral Ave,False,35,54,89,19,Net inflow
+1740,CHI00801,Western Ave & Lunt Ave,False,22,41,63,19,Net inflow
+2503,CHI01967,Mason Ave & Montrose Ave,False,1,20,21,19,Net inflow
+1208,CHI00236,Southport Ave & Wellington Ave,False,251,271,522,20,Net inflow
+1273,CHI00301,Clark St & Grace St,False,217,237,454,20,Net inflow
+1346,CHI00375,Western Ave & Division St,False,101,121,222,20,Net inflow
+1608,CHI00637,Central Park Ave & North Ave,False,22,42,64,20,Net inflow
+1664,CHI00702,Central Park Ave & Bloomingdale Ave,False,59,79,138,20,Net inflow
+2350,CHI01814,Clark/Newport,False,52,72,124,20,Net inflow
+1353,CHI00382,Greenview Ave & Diversey Pkwy,False,174,195,369,21,Net inflow
+1360,CHI00389,Throop St & Taylor St,False,95,116,211,21,Net inflow
+1365,CHI00394,Shore Dr & 55th St,False,252,273,525,21,Net inflow
+1406,CHI00435,Western Ave & Leland Ave,False,93,114,207,21,Net inflow
+1408,CHI00437,Halsted St & Maxwell St,False,167,188,355,21,Net inflow
+1429,CHI00458,Clinton St & Polk St,False,24,45,69,21,Net inflow
+1319,CHI00348,Damen Ave & Clybourn Ave,False,118,140,258,22,Net inflow
+1432,CHI00461,Clark St & Leland Ave,False,193,215,408,22,Net inflow
+1862,CHI00928,Campbell Ave & Irving Park Rd,False,11,33,44,22,Net inflow
+1189,CHI00217,Washtenaw Ave & Lawrence Ave,False,56,79,135,23,Net inflow
+1202,CHI00230,Loomis St & Jackson Blvd,False,97,120,217,23,Net inflow
+1210,CHI00238,Loomis St & Lexington St,False,238,261,499,23,Net inflow
+1284,CHI00312,Paulina St & 18th St,False,77,100,177,23,Net inflow
+1293,CHI00321,Aberdeen St & Monroe St,False,166,189,355,23,Net inflow
+1312,CHI00341,Campbell Ave & North Ave,False,135,158,293,23,Net inflow
+1852,CHI00918,Milwaukee Ave & Fullerton Ave,False,50,73,123,23,Net inflow
+1877,CHI00943,Whipple/Irving Park,False,16,39,55,23,Net inflow
+1457,CHI00486,Emerald Ave & 31st St,False,79,103,182,24,Net inflow
+1561,CHI00590,Western Ave & Granville Ave,False,20,44,64,24,Net inflow
+2040,CHI01251,Orleans St & Chestnut St (NEXT Apts),False,202,226,428,24,Net inflow
+1380,CHI00409,Wentworth Ave & 24th St,False,24,49,73,25,Net inflow
+1506,CHI00535,California Ave & Byron St,False,65,90,155,25,Net inflow
+1531,CHI00560,Calumet Ave & 21st St,False,106,131,237,25,Net inflow
+1487,CHI00516,Damen Ave & Melrose Ave,False,85,112,197,27,Net inflow
+1835,CHI00901,Francisco Ave & Chicago Ave,False,37,64,101,27,Net inflow
+1306,CHI00335,Southport Ave & Belmont Ave,False,218,246,464,28,Net inflow
+1318,CHI00347,Green St & Madison St,False,490,518,1008,28,Net inflow
+1442,CHI00471,Ravenswood Ave & Berteau Ave,False,92,120,212,28,Net inflow
+1493,CHI00522,Stockton Dr & Wrightwood Ave,False,325,353,678,28,Net inflow
+2414,CHI01878,Clark/Eddy,False,95,123,218,28,Net inflow
+1449,CHI00478,Lincoln Ave & Addison St,False,62,91,153,29,Net inflow
+1541,CHI00570,Troy St & Elston Ave,False,51,80,131,29,Net inflow
+1586,CHI00615,Leavitt St & Belmont Ave,False,102,131,233,29,Net inflow
+1385,CHI00414,Broadway & Berwyn Ave,False,133,163,296,30,Net inflow
+1585,CHI00614,Western Ave & Roscoe St,False,56,86,142,30,Net inflow
+1593,CHI00622,Milwaukee Ave & The 606,False,266,296,562,30,Net inflow
+1708,CHI00754,Clark St & Columbia Ave,False,26,56,82,30,Net inflow
+2558,CHI02025,Buckingham Fountain,False,293,323,616,30,Net inflow
+1272,CHI00300,California Ave & Montrose Ave,False,76,107,183,31,Net inflow
+1300,CHI00329,Wood St & Milwaukee Ave,False,270,301,571,31,Net inflow
+1377,CHI00406,Aberdeen St & Jackson Blvd,False,290,321,611,31,Net inflow
+1440,CHI00469,Lakeview Ave & Fullerton Pkwy,False,484,515,999,31,Net inflow
+1333,CHI00362,Ashland Ave & Grand Ave,False,122,154,276,32,Net inflow
+1438,CHI00467,Leavitt St & Armitage Ave,False,125,157,282,32,Net inflow
+1468,CHI00497,Clinton St & Roosevelt Rd,False,107,139,246,32,Net inflow
+2373,CHI01837,Lincoln Ave & Roscoe St*,False,224,256,480,32,Net inflow
+1278,CHI00306,Dearborn Pkwy & Delaware Pl,False,544,577,1121,33,Net inflow
+1322,CHI00351,Clark St & Chicago Ave,False,281,314,595,33,Net inflow
+1356,CHI00385,Clark St & Drummond Pl,False,370,403,773,33,Net inflow
+1388,CHI00417,Damen Ave & Grand Ave,False,120,153,273,33,Net inflow
+1587,CHI00616,California Ave & Fletcher St,False,87,120,207,33,Net inflow
+2035,CHI01237,Smith Park,False,52,85,137,33,Net inflow
+1452,CHI00481,Southport Ave & Irving Park Rd,False,155,189,344,34,Net inflow
+1340,CHI00369,Oakley Ave & Irving Park Rd,False,34,69,103,35,Net inflow
+1519,CHI00548,Lincoln Ave & Winona St,False,49,84,133,35,Net inflow
+1596,CHI00625,Damen Ave & Foster Ave,False,87,122,209,35,Net inflow
+1601,CHI00630,Winchester (Ravenswood) Ave & Balmoral Ave,False,37,72,109,35,Net inflow
+1191,CHI00219,St. Louis Ave & Fullerton Ave,False,63,99,162,36,Net inflow
+1325,CHI00354,Pine Grove Ave & Waveland Ave,False,456,492,948,36,Net inflow
+2311,CHI01775,Federal St & Polk St,False,389,425,814,36,Net inflow
+2554,CHI02021,Wentworth Ave & Cermak Rd*,False,88,124,212,36,Net inflow
+1413,CHI00442,Kedzie Ave & Palmer Ct,False,97,134,231,37,Net inflow
+1451,CHI00480,DuSable Lake Shore Dr & Belmont Ave,False,592,629,1221,37,Net inflow
+1286,CHI00314,Cannon Dr & Fullerton Ave,False,79,117,196,38,Net inflow
+1501,CHI00530,Clark St & Berwyn Ave,False,235,273,508,38,Net inflow
+1227,CHI00255,DuSable Lake Shore Dr & Wellington Ave,False,496,535,1031,39,Net inflow
+1467,CHI00496,Broadway & Waveland Ave,False,355,394,749,39,Net inflow
+1477,CHI00506,Racine Ave & Wrightwood Ave,False,148,187,335,39,Net inflow
+2570,CHI02039,Calumet Ave & 18th St,False,166,205,371,39,Net inflow
+1261,CHI00289,Milwaukee Ave & Rockwell St,False,91,131,222,40,Net inflow
+1417,CHI00446,Lincoln Ave & Waveland Ave,False,105,145,250,40,Net inflow
+1861,CHI00927,Western Ave & Berteau Ave,False,19,59,78,40,Net inflow
+1204,CHI00232,Greenview Ave & Fullerton Ave,False,218,259,477,41,Net inflow
+1216,CHI00244,Ashland Ave & Division St,False,409,450,859,41,Net inflow
+1345,CHI00374,DuSable Lake Shore Dr & Monroe St,False,940,981,1921,41,Net inflow
+1392,CHI00421,Clifton Ave & Armitage Ave,False,291,332,623,41,Net inflow
+1444,CHI00473,Halsted St & Roscoe St,False,410,451,861,41,Net inflow
+1446,CHI00475,Seeley Ave & Roscoe St,False,124,165,289,41,Net inflow
+1822,CHI00888,Campbell Ave & Augusta Blvd,False,43,84,127,41,Net inflow
+1201,CHI00229,Ogden Ave & Race Ave,False,198,240,438,42,Net inflow
+1527,CHI00556,Shields Ave & 31st St,False,50,92,142,42,Net inflow
+1662,CHI00700,California Ave & Cortez St,False,130,172,302,42,Net inflow
+2542,CHI02006,Archer & Wentworth,False,15,57,72,42,Net inflow
+1304,CHI00333,Ashland Ave & Blackhawk St,False,227,270,497,43,Net inflow
+1357,CHI00386,MLK Jr Dr & 29th St,False,108,151,259,43,Net inflow
+1437,CHI00466,Southport Ave & Clybourn Ave,False,157,201,358,44,Net inflow
+1298,CHI00327,Burling St & Diversey Pkwy,False,271,316,587,45,Net inflow
+1466,CHI00495,Clark St & Winnemac Ave,False,343,388,731,45,Net inflow
+1530,CHI00559,Lake Park Ave & 53rd St,False,116,161,277,45,Net inflow
+1211,CHI00239,Broadway & Belmont Ave,False,347,393,740,46,Net inflow
+1714,CHI00765,Ellis Ave & 60th St,False,112,158,270,46,Net inflow
+1247,CHI00275,Ogden Ave & Chicago Ave,False,296,343,639,47,Net inflow
+1361,CHI00390,Broadway & Barry Ave,False,515,562,1077,47,Net inflow
+1402,CHI00431,Morgan St & 31st St,False,66,113,179,47,Net inflow
+1243,CHI00271,State St & Pearson St,False,150,198,348,48,Net inflow
+1258,CHI00286,Carpenter St & Huron St,False,205,253,458,48,Net inflow
+2555,CHI02022,Bissell St & Armitage Ave*,False,312,361,673,49,Net inflow
+1381,CHI00410,Logan Blvd & Elston Ave,False,109,159,268,50,Net inflow
+1642,CHI00676,State St & 19th St,False,48,98,146,50,Net inflow
+1226,CHI00254,Damen Ave & Pierce Ave,False,370,421,791,51,Net inflow
+1405,CHI00434,Racine Ave & 15th St,False,40,91,131,51,Net inflow
+1474,CHI00503,Ashland Ave & Grace St,False,135,186,321,51,Net inflow
+1556,CHI00585,Ellis Ave & 53rd St,False,87,138,225,51,Net inflow
+1606,CHI00635,Spaulding Ave & Armitage Ave,False,87,138,225,51,Net inflow
+1515,CHI00544,Ritchie Ct & Banks St,False,289,341,630,52,Net inflow
+1248,CHI00276,Ashland Ave & Wrightwood Ave,False,132,185,317,53,Net inflow
+1471,CHI00500,Elston Ave & Wabansia Ave,False,68,121,189,53,Net inflow
+2064,CHI01287,Greenview Ave & Jarvis Ave,False,42,95,137,53,Net inflow
+1215,CHI00243,Michigan Ave & 18th St,False,191,245,436,54,Net inflow
+1447,CHI00476,Broadway & Sheridan Rd,False,313,368,681,55,Net inflow
+1475,CHI00504,Halsted St & Wrightwood Ave,False,363,420,783,57,Net inflow
+1269,CHI00297,Larrabee St & North Ave,False,172,230,402,58,Net inflow
+1294,CHI00322,May St & Taylor St,False,158,218,376,60,Net inflow
+1450,CHI00479,Morgan St & 18th St,False,89,149,238,60,Net inflow
+1674,CHI00713,Leavitt St & Chicago Ave,False,91,151,242,60,Net inflow
+2415,CHI01879,Lincoln Ave & Byron St,False,91,151,242,60,Net inflow
+1307,CHI00336,Southport Ave & Waveland Ave,False,394,456,850,62,Net inflow
+1396,CHI00425,Lincoln Ave & Sunnyside Ave,False,123,188,311,65,Net inflow
+1455,CHI00484,Damen Ave & Wellington Ave,False,117,183,300,66,Net inflow
+1313,CHI00342,Michigan Ave & 14th St,False,248,315,563,67,Net inflow
+1428,CHI00457,Noble St & Milwaukee Ave,False,174,241,415,67,Net inflow
+1495,CHI00524,Wabash Ave & Roosevelt Rd,False,427,495,922,68,Net inflow
+1290,CHI00318,Damen Ave & Division St,False,177,247,424,70,Net inflow
+1320,CHI00349,Eckhart Park,False,175,245,420,70,Net inflow
+1577,CHI00606,Wells St & Polk St,False,207,278,485,71,Net inflow
+2566,CHI02034,Cornell Ave & Hyde Park Blvd,False,112,183,295,71,Net inflow
+1359,CHI00388,Damen Ave & Cortland St,False,276,348,624,72,Net inflow
+1482,CHI00511,Lake Park Ave & 56th St,False,138,210,348,72,Net inflow
+1461,CHI00490,Kimbark Ave & 53rd St,False,242,315,557,73,Net inflow
+1275,CHI00303,Sedgwick St & Schiller St,False,85,159,244,74,Net inflow
+1458,CHI00487,Sedgwick St & Webster Ave,False,260,334,594,74,Net inflow
+1478,CHI00507,Sheffield Ave & Webster Ave,False,357,433,790,76,Net inflow
+1993,CHI01161,Halsted St & Clybourn Ave,False,426,502,928,76,Net inflow
+1230,CHI00258,Paulina Ave & North Ave,False,152,230,382,78,Net inflow
+1235,CHI00263,Orleans St & Elm St,False,112,191,303,79,Net inflow
+2005,CHI01183,Wood St & Chicago Ave,False,202,281,483,79,Net inflow
+1233,CHI00261,Morgan Ave & 14th Pl,False,80,160,240,80,Net inflow
+1419,CHI00448,Wabash Ave & 9th St,False,282,364,646,82,Net inflow
+1465,CHI00494,Lincoln Ave & Fullerton Ave,False,369,452,821,83,Net inflow
+1464,CHI00493,DuSable Lake Shore Dr & Diversey Pkwy,False,589,674,1263,85,Net inflow
+1241,CHI00269,Honore St & Division St,False,214,300,514,86,Net inflow
+1994,CHI01163,Michigan Ave & 8th St,False,336,426,762,90,Net inflow
+1268,CHI00296,Damen Ave & Thomas St (Augusta Blvd),False,179,270,449,91,Net inflow
+1401,CHI00430,Broadway & Cornelia Ave,False,524,615,1139,91,Net inflow
+1263,CHI00291,Halsted St & Dickens Ave,False,238,330,568,92,Net inflow
+1412,CHI00441,Larrabee St & Armitage Ave,False,179,271,450,92,Net inflow
+1597,CHI00626,Lincoln Park Conservatory,False,236,328,564,92,Net inflow
+1236,CHI00264,Sheffield Ave & Willow St,False,192,285,477,93,Net inflow
+1436,CHI00465,Sheffield Ave & Wrightwood Ave,False,356,449,805,93,Net inflow
+2018,CHI01209,Lakefront Trail & Wilson Ave,False,201,295,496,94,Net inflow
+1378,CHI00407,Halsted St & Willow St,False,189,285,474,96,Net inflow
+1234,CHI00262,Larrabee St & Menomonee St,False,117,214,331,97,Net inflow
+1251,CHI00279,New St & Illinois St,False,493,590,1083,97,Net inflow
+1232,CHI00260,Wells St & Walton St,False,324,422,746,98,Net inflow
+1575,CHI00604,Wabash Ave & 16th St,False,104,208,312,104,Net inflow
+1309,CHI00338,Ashland Ave & Chicago Ave,False,140,246,386,106,Net inflow
+1729,CHI00788,Wood St & Augusta Blvd,False,159,266,425,107,Net inflow
+1212,CHI00240,Dayton St & North Ave,False,224,334,558,110,Net inflow
+1367,CHI00396,Wells St & Concord Ln,False,613,726,1339,113,Net inflow
+1421,CHI00450,Indiana Ave & Roosevelt Rd,False,529,648,1177,119,Net inflow
+2547,CHI02012,Ashland Ave & Augusta Blvd,False,113,233,346,120,Net inflow
+1547,CHI00576,Western Ave & Walton St,False,112,233,345,121,Net inflow
+1511,CHI00540,Wells St & Elm St,False,691,820,1511,129,Net inflow
+1310,CHI00339,Southport Ave & Wrightwood Ave,False,207,343,550,136,Net inflow
+1425,CHI00454,Larrabee St & Webster Ave,False,343,479,822,136,Net inflow
+1229,CHI00257,Sedgwick St & North Ave,False,288,425,713,137,Net inflow
+1364,CHI00393,Wells St & Evergreen Ave,False,298,449,747,151,Net inflow
+1288,CHI00316,Damen Ave & Chicago Ave,False,199,351,550,152,Net inflow
+1415,CHI00444,Clark St & North Ave,False,194,357,551,163,Net inflow
+1433,CHI00462,Clark St & Schiller St,False,386,556,942,170,Net inflow
+1391,CHI00420,Theater on the Lake,False,791,980,1771,189,Net inflow
+1384,CHI00413,Clark St & Lincoln Ave,False,549,759,1308,210,Net inflow
+1253,CHI00281,Clark St & Elm St,False,782,1013,1795,231,Net inflow
+1445,CHI00474,Clark St & Armitage Ave,False,563,810,1373,247,Net inflow
+1496,CHI00525,DuSable Lake Shore Dr & North Blvd,False,853,1149,2002,296,Net inflow
+1398,CHI00427,Montrose Harbor,False,494,866,1360,372,Net inflow
+0,,Estacion desconocida,True,28261,32387,60648,4126,Net inflow

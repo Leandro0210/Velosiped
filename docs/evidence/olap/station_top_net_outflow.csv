@@ -1,0 +1,11 @@
+estacion_sk,station_id,station_name,station_missing,departures,arrivals,total_events,net_flow,flow_type
+1420,CHI00449,Franklin St & Monroe St,False,957,103,1060,-854,Net outflow
+1225,CHI00253,Daley Center Plaza,False,856,295,1151,-561,Net outflow
+1479,CHI00508,Ravenswood Ave & Lawrence Ave,False,809,296,1105,-513,Net outflow
+1217,CHI00245,Larrabee St & Kingsbury St,False,743,252,995,-491,Net outflow
+1376,CHI00405,Dearborn St & Monroe St,False,625,168,793,-457,Net outflow
+2581,CHI02050,Franklin St & Jackson Blvd,False,638,205,843,-433,Net outflow
+1338,CHI00367,Orleans St & Merchandise Mart Plaza,False,637,260,897,-377,Net outflow
+1347,CHI00376,Franklin St & Lake St,False,558,197,755,-361,Net outflow
+2280,CHI01744,St. Clair St & Erie St,False,557,220,777,-337,Net outflow
+1524,CHI00553,Michigan Ave & Lake St,False,644,313,957,-331,Net outflow

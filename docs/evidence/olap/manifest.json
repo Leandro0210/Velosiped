@@ -1,0 +1,147 @@
+[
+    {
+        "path": "docs/evidence/olap/01_rollup.csv",
+        "bytes": 783,
+        "sha256": "2c158257cfc08e1b36e97c9dea2afffe3bfe4aea0ad9c8aae4d0fab26f04b76d"
+    },
+    {
+        "path": "docs/evidence/olap/02_drilldown.csv",
+        "bytes": 35766,
+        "sha256": "697a1431cfafbebe5cf5023fdc6d93ccd9af3d1295b1f82770fa95a982b7bb37"
+    },
+    {
+        "path": "docs/evidence/olap/03_hourly_demand.csv",
+        "bytes": 706,
+        "sha256": "eaf8b792ab7c8953bd058bea01db8b951d980576bb9048aa4273a0a09cb7367e"
+    },
+    {
+        "path": "docs/evidence/olap/04_slice.csv",
+        "bytes": 2448,
+        "sha256": "faa24e46458cd483800926d1b30dce04fee8ac9f37dab6c9d455e0cc87ab6dcf"
+    },
+    {
+        "path": "docs/evidence/olap/05_dice.csv",
+        "bytes": 2175,
+        "sha256": "1d4af79b6e2cdf7cc6b07b373f65eb6f7ae52db175077bfe426dd2f2e8c248d5"
+    },
+    {
+        "path": "docs/evidence/olap/06_dice_stations.csv",
+        "bytes": 37393,
+        "sha256": "1faa7cd98f15d565bf2a4cbf780a1b780102c760e0efe2a32b9e50df05bfe66d"
+    },
+    {
+        "path": "docs/evidence/olap/07_station_temporal_balance.csv",
+        "bytes": 79798,
+        "sha256": "ec4ad5f258d7ed04859531a7808b4df2bf77a34edaecbb662032476ef81aa2e2"
+    },
+    {
+        "path": "docs/evidence/olap/08_olap_analysis.executed.html",
+        "bytes": 1201677,
+        "sha256": "5fae71fa993a2f9093a166aac1bc27dcbec5fe2a84a1b33329b34fc0a5bc46e8"
+    },
+    {
+        "path": "docs/evidence/olap/08_olap_analysis.executed.ipynb",
+        "bytes": 909931,
+        "sha256": "5f64451a44af8de664af3cf24c94729a648c76eb3e21873fe1a5b0af032fdb95"
+    },
+    {
+        "path": "docs/evidence/olap/all_olap_query_executions.csv",
+        "bytes": 911,
+        "sha256": "73281ad95ff0a2809fbb60e99fffe61760410764151db04190a80f4fbbcdf552"
+    },
+    {
+        "path": "docs/evidence/olap/figures/01_rollup_monthly.png",
+        "bytes": 51455,
+        "sha256": "ba079dbdd6291e1826e4363a34148a6be24714702c152634474b8fc160f2fe6a"
+    },
+    {
+        "path": "docs/evidence/olap/figures/02_drilldown_daily.png",
+        "bytes": 45203,
+        "sha256": "afe03ab70d021c78c0a670f38c49862dc17f8c9908b5dcd767c9e071d38c8400"
+    },
+    {
+        "path": "docs/evidence/olap/figures/03_hourly_demand.png",
+        "bytes": 117893,
+        "sha256": "24cbdbc12e4e2388a2db0fe7db301e71035ba68f108368a72966e9ea494d4b69"
+    },
+    {
+        "path": "docs/evidence/olap/figures/04_drilldown_heatmap.png",
+        "bytes": 80374,
+        "sha256": "ab1681240cb06d61f043fe26224fc97f21d337594d7029bbec821b654ebde438"
+    },
+    {
+        "path": "docs/evidence/olap/figures/05_slice_profiles.png",
+        "bytes": 60037,
+        "sha256": "1f8742e09e4d1157fded2ea25c441196c3096695253f03aa8ff3040df4abb164"
+    },
+    {
+        "path": "docs/evidence/olap/figures/06_dice_combinations.png",
+        "bytes": 109144,
+        "sha256": "594fec9e8cb21423e2938d29f4ccd4e78f28ad58f5ac71dab04579a3171599f4"
+    },
+    {
+        "path": "docs/evidence/olap/figures/07_station_candidates.png",
+        "bytes": 137516,
+        "sha256": "0977b56250f924ea76e34e6d0775ae99b162aa5dbd0f9d7e01d156fa36be0fd3"
+    },
+    {
+        "path": "docs/evidence/olap/figures/08_station_net_flow.png",
+        "bytes": 232732,
+        "sha256": "067f784ea820cb8f8737bf745e593d23f299432c0ce2e5c8cc9ca9c4a5ae6f1e"
+    },
+    {
+        "path": "docs/evidence/olap/olap_business_summary.csv",
+        "bytes": 327,
+        "sha256": "891a4090346a19a67da9c27f1a6f4554044f76cc9efb0026939f342d70190306"
+    },
+    {
+        "path": "docs/evidence/olap/olap_independent_validation.csv",
+        "bytes": 252,
+        "sha256": "85e20f5c61caf0fa57cce913c093f9ceb60f646501ba243ff99006dba5399df7"
+    },
+    {
+        "path": "docs/evidence/olap/olap_independent_validation.json",
+        "bytes": 1305,
+        "sha256": "ef140e86b8a6894557abcb9067974b8bf2a8f090b0ae08d9233bda2618e9a902"
+    },
+    {
+        "path": "docs/evidence/olap/olap_query_executions.csv",
+        "bytes": 630,
+        "sha256": "97fdbc15dd9c0782b43388bad64fdbf0b04257bb466b985d4553c348628204fc"
+    },
+    {
+        "path": "docs/evidence/olap/olap_report.json",
+        "bytes": 3228,
+        "sha256": "acc1ebb12c05561dc753aa44c3a4c3a7efcee960580cd4986e9dcbe0ea0aeeae"
+    },
+    {
+        "path": "docs/evidence/olap/station_analysis_report.json",
+        "bytes": 2071,
+        "sha256": "708b4de0e5723de79120e4e08ed7f62116279f60df936c66382f047669147dac"
+    },
+    {
+        "path": "docs/evidence/olap/station_priority_candidates.csv",
+        "bytes": 1363,
+        "sha256": "08882802f5bf9f313dc5da483a730842de19a517c2bb4d07e72f2df8a0eb5e6e"
+    },
+    {
+        "path": "docs/evidence/olap/station_query_executions.csv",
+        "bytes": 327,
+        "sha256": "d4fd7cb2361aafdb24383970020c459080cf8c533c7d360cfbd223668cc68272"
+    },
+    {
+        "path": "docs/evidence/olap/station_top_net_inflow.csv",
+        "bytes": 811,
+        "sha256": "3ad6a576adf9cc2ef873af8087cad4a606dd6482360f3d7a347485720d86c0ed"
+    },
+    {
+        "path": "docs/evidence/olap/station_top_net_outflow.csv",
+        "bytes": 852,
+        "sha256": "a201a866cebb10b1a662ce00e4837f33d0d48d73acdb459edfdf07c5080a85b8"
+    },
+    {
+        "path": "docs/evidence/olap/test_results.txt",
+        "bytes": 9178,
+        "sha256": "dea542355ac186c6af7d54c79372da67e462c81830678d89f99d515e6ab19214"
+    }
+]
