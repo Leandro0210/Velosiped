@@ -1,0 +1,21 @@
+weighting_scheme,id,domain,priority_score,priority_rank
+Original,R05,Gobierno de datos,94.0,1
+Original,R01,Operaciones,88.78768729550211,1
+Original,R02,Operaciones,72.02985493814158,2
+Original,R04,Operaciones,70.00000000000001,3
+Original,R03,Operaciones,50.80203901082698,4
+Mayor alcance,R05,Gobierno de datos,96.00000000000001,1
+Mayor alcance,R01,Operaciones,89.18153094325316,1
+Mayor alcance,R04,Operaciones,80.0,2
+Mayor alcance,R02,Operaciones,73.04478240721237,3
+Mayor alcance,R03,Operaciones,42.20305851624047,4
+Mayor factibilidad,R05,Gobierno de datos,88.00000000000001,1
+Mayor factibilidad,R01,Operaciones,84.39384364775107,1
+Mayor factibilidad,R02,Operaciones,67.01492746907081,2
+Mayor factibilidad,R03,Operaciones,63.4010195054135,3
+Mayor factibilidad,R04,Operaciones,56.00000000000001,4
+Menor riesgo,R05,Gobierno de datos,88.00000000000001,1
+Menor riesgo,R01,Operaciones,78.39384364775105,1
+Menor riesgo,R02,Operaciones,67.0149274690708,2
+Menor riesgo,R03,Operaciones,57.4010195054135,3
+Menor riesgo,R04,Operaciones,56.00000000000001,4

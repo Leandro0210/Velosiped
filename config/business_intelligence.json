@@ -1,0 +1,122 @@
+{
+    "analysis_period": {
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+    },
+    "priority_weights": {
+        "reach": 0.40,
+        "urgency": 0.30,
+        "feasibility": 0.20,
+        "risk_inverse": 0.10
+    },
+    "recommendations": [
+        {
+            "id": "R01",
+            "name": "Planificacion de disponibilidad y redistribucion",
+            "domain": "Operaciones",
+            "filters": {
+                "zona": ["C3"],
+                "horario": ["Tarde"]
+            },
+            "evidence": ["OPTICS", "ACM", "AFM"],
+            "action": "Evaluar redistribucion preventiva de bicicletas antes del horario vespertino en C3",
+            "benefit": "Mejor disponibilidad para atender demanda",
+            "risk": "Trasladar bicicletas desde zonas que tambien presentan demanda",
+            "urgency": 5,
+            "feasibility": 4,
+            "risk_score": 3,
+            "scenario_rates": [0.01, 0.03, 0.05],
+            "scenario_unit": "Viajes equivalentes con una mejora hipotetica de servicio",
+            "kpi": "Tasa de disponibilidad de bicicletas",
+            "kpi_formula": "Observaciones con bicicletas disponibles / observaciones totales de inventario",
+            "additional_data": "Inventario historico, capacidad y solicitudes no atendidas",
+            "validation": "Piloto con estaciones comparables y seguimiento de disponibilidad"
+        },
+        {
+            "id": "R02",
+            "name": "Disponibilidad de bicicletas electricas",
+            "domain": "Operaciones",
+            "filters": {
+                "segmento_comportamiento": ["B1"],
+                "bicicleta": ["Electrica"]
+            },
+            "evidence": ["Bisecting K-Means", "ACM"],
+            "action": "Priorizar evaluacion de disponibilidad y recarga electrica en zonas con mayor volumen B1",
+            "benefit": "Reducir potenciales interrupciones por falta de carga",
+            "risk": "Aumento de costos de recarga y mantenimiento",
+            "urgency": 4,
+            "feasibility": 3,
+            "risk_score": 3,
+            "scenario_rates": [0.01, 0.03, 0.05],
+            "scenario_unit": "Viajes equivalentes con una mejora hipotetica de servicio electrico",
+            "kpi": "Tasa de disponibilidad electrica",
+            "kpi_formula": "Observaciones con bicicletas electricas operativas / observaciones totales",
+            "additional_data": "Estado de bateria, inventario electrico y costos de mantenimiento",
+            "validation": "Piloto de recarga y comparacion con un grupo de control"
+        },
+        {
+            "id": "R03",
+            "name": "Promociones para viajes extensos",
+            "domain": "Operaciones",
+            "filters": {
+                "cliente": ["Ocasional"],
+                "duracion": ["30 min o mas"]
+            },
+            "evidence": ["ACM", "Bisecting K-Means"],
+            "action": "Evaluar promociones de duracion para clientes ocasionales",
+            "benefit": "Posible mejora de conversion y retencion comercial",
+            "risk": "Reducir ingresos por descuentos que no generan demanda adicional",
+            "urgency": 3,
+            "feasibility": 4,
+            "risk_score": 3,
+            "scenario_rates": [0.01, 0.03, 0.05],
+            "scenario_unit": "Viajes historicos equivalentes con respuesta favorable hipotetica",
+            "kpi": "Conversion incremental de promociones",
+            "kpi_formula": "Tasa de conversion del tratamiento menos tasa del control",
+            "additional_data": "Precios, ingresos, exposicion a promociones y conversion",
+            "validation": "Experimento comercial controlado"
+        },
+        {
+            "id": "R04",
+            "name": "Evaluacion de cobertura territorial",
+            "domain": "Operaciones",
+            "filters": {
+                "zona": ["Movilidad dispersa"]
+            },
+            "evidence": ["OPTICS", "AFM"],
+            "action": "Identificar celdas dispersas con demanda suficiente para estudiar ampliacion de cobertura",
+            "benefit": "Detectar oportunidades de acceso y cobertura",
+            "risk": "Invertir en infraestructura con utilizacion insuficiente",
+            "urgency": 3,
+            "feasibility": 2,
+            "risk_score": 4,
+            "scenario_rates": [0.01, 0.03, 0.05],
+            "scenario_unit": "Viajes equivalentes potencialmente beneficiados por mejoras de cobertura",
+            "kpi": "Utilizacion de nueva capacidad",
+            "kpi_formula": "Viajes asociados a nueva capacidad / capacidad instalada",
+            "additional_data": "Infraestructura, demanda no atendida, capacidad y costos",
+            "validation": "Estudio territorial y piloto temporal antes de invertir"
+        },
+        {
+            "id": "R05",
+            "name": "Calidad de coordenadas de destino",
+            "domain": "Gobierno de datos",
+            "filters": {
+                "distancia": ["Desconocida"]
+            },
+            "evidence": ["EDA", "ACM", "AFM"],
+            "action": "Investigar el proceso de cierre y registro de viajes con distancia desconocida",
+            "benefit": "Reducir registros incompletos en futuras capturas",
+            "risk": "Corregir mediante imputaciones datos cuya causa real no se conoce",
+            "urgency": 5,
+            "feasibility": 4,
+            "risk_score": 2,
+            "scenario_rates": [0.10, 0.25, 0.50],
+            "scenario_unit": "Registros incompletos equivalentes potencialmente evitados",
+            "kpi": "Tasa de distancia desconocida",
+            "kpi_formula": "Viajes con distancia desconocida / total de viajes",
+            "additional_data": "Logs de cierre de viajes y telemetria de captura",
+            "validation": "Auditoria de registros y comparacion de tasas antes y despues"
+        }
+    ]
+}

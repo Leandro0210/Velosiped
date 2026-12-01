@@ -1,0 +1,34 @@
+{
+    "status": "passed",
+    "source": "docs/evidence/factorial/factorial_profiles.csv",
+    "source_sha256": "6b097abf6ad7ba425c9ed2c3efe99b4cb65bbf08e965899058c472e60c662bbd",
+    "represented_trips": 1552701,
+    "aggregated_profiles": 23252,
+    "spatial_segments": 6,
+    "behavior_segments": 3,
+    "possible_segment_combinations": 18,
+    "observed_segment_combinations": 16,
+    "recommendations": 5,
+    "scenarios": 15,
+    "kpis": 9,
+    "priority_schemes": 4,
+    "unique_target_trips": 839072,
+    "unique_target_pct": 54.03950921652012,
+    "summed_target_trips_with_overlaps": 1048804,
+    "priority_weights": {
+        "reach": 0.4,
+        "urgency": 0.3,
+        "feasibility": 0.2,
+        "risk_inverse": 0.1
+    },
+    "realized_business_benefits_verified": false,
+    "limitations": [
+        "Historical completed trips only",
+        "No observed unmet demand",
+        "No inventory or battery telemetry",
+        "No revenue or operational cost data",
+        "Priority scores contain managerial assumptions",
+        "Impact scenarios are hypothetical",
+        "Target populations overlap"
+    ]
+}
