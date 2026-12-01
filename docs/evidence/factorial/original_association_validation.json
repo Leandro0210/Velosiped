@@ -1,0 +1,117 @@
+{
+    "status": "passed",
+    "source": "Original Divvy CSV files",
+    "source_trips": 1552701,
+    "validated_associations": 9,
+    "count_mismatches": 0,
+    "validation": [
+        {
+            "variable_a": "duracion",
+            "category_a": "30 min o mas",
+            "variable_b": "distancia",
+            "category_b": "5 km o mas",
+            "raw_observed_trips": 58480,
+            "factorial_observed_trips": 58480,
+            "raw_lift": 4.369146000541231,
+            "factorial_lift": 4.369146000541231,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "duracion",
+            "category_a": "Menos de 5 min",
+            "variable_b": "distancia",
+            "category_b": "Menos de 1 km",
+            "raw_observed_trips": 258877,
+            "factorial_observed_trips": 258877,
+            "raw_lift": 2.849269533208039,
+            "factorial_lift": 2.849269533208039,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "duracion",
+            "category_a": "15 a menos de 30 min",
+            "variable_b": "distancia",
+            "category_b": "3 a menos de 5 km",
+            "raw_observed_trips": 123489,
+            "factorial_observed_trips": 123489,
+            "raw_lift": 2.5089448622909765,
+            "factorial_lift": 2.5089448622909765,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "cliente",
+            "category_a": "Ocasional",
+            "variable_b": "duracion",
+            "category_b": "30 min o mas",
+            "raw_observed_trips": 96153,
+            "factorial_observed_trips": 96153,
+            "raw_lift": 1.7232662291941527,
+            "factorial_lift": 1.7232662291941527,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "bicicleta",
+            "category_a": "Clasica",
+            "variable_b": "duracion",
+            "category_b": "30 min o mas",
+            "raw_observed_trips": 90335,
+            "factorial_observed_trips": 90335,
+            "raw_lift": 1.6332681363244146,
+            "factorial_lift": 1.6332681363244146,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "duracion",
+            "category_a": "30 min o mas",
+            "variable_b": "distancia",
+            "category_b": "Desconocida",
+            "raw_observed_trips": 1816,
+            "factorial_observed_trips": 1816,
+            "raw_lift": 10.39685241227269,
+            "factorial_lift": 10.39685241227269,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "distancia",
+            "category_a": "Desconocida",
+            "variable_b": "estaciones",
+            "category_b": "Solo origen",
+            "raw_observed_trips": 1828,
+            "factorial_observed_trips": 1828,
+            "raw_lift": 8.560108717224955,
+            "factorial_lift": 8.560108717224955,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "duracion",
+            "category_a": "Menos de 5 min",
+            "variable_b": "zona",
+            "category_b": "C2",
+            "raw_observed_trips": 27271,
+            "factorial_observed_trips": 27271,
+            "raw_lift": 2.0282014999085223,
+            "factorial_lift": 2.0282014999085223,
+            "count_difference": 0,
+            "status": "passed"
+        },
+        {
+            "variable_a": "bicicleta",
+            "category_a": "Electrica",
+            "variable_b": "estaciones",
+            "category_b": "Ninguna registrada",
+            "raw_observed_trips": 156455,
+            "factorial_observed_trips": 156455,
+            "raw_lift": 1.5943813163726128,
+            "factorial_lift": 1.5943813163726128,
+            "count_difference": 0,
+            "status": "passed"
+        }
+    ]
+}

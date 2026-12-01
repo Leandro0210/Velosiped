@@ -1,0 +1,28 @@
+{
+    "random_seed": 42,
+    "dimensions_to_report": 5,
+    "rare_category_threshold": 0.01,
+    "minimum_association_count": 100,
+    "grid_multiplier": 200,
+    "behavior_model_version": "bkm_v1",
+    "groups": {
+        "Comportamiento": [
+            "cliente",
+            "bicicleta",
+            "duracion",
+            "distancia"
+        ],
+        "Temporalidad": [
+            "horario",
+            "tipo_dia",
+            "mes"
+        ],
+        "Contexto espacial": [
+            "zona",
+            "estaciones"
+        ]
+    },
+    "supplementary_variables": [
+        "segmento_comportamiento"
+    ]
+}

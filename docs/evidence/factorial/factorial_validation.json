@@ -1,0 +1,73 @@
+{
+    "status": "passed",
+    "represented_trips": 1552701,
+    "full_weighted_svd_validation": {
+        "mca_eigenvalue_max_error": 1.9290125052862095e-15,
+        "mfa_eigenvalue_max_error": 2.220446049250313e-15,
+        "mca_contribution_max_error": 4.60786964140425e-12,
+        "mfa_group_contribution_max_error": 1.1510792319313623e-12
+    },
+    "expanded_fixture_validation": {
+        "fixture_profiles": 150,
+        "expanded_rows": 462,
+        "mca_max_error": 6.938893903907228e-16,
+        "mfa_max_error": 8.881784197001252e-16,
+        "rv_max_error": 5.88418203051333e-15
+    },
+    "rare_category_sensitivity": {
+        "original_trips": 1552701,
+        "diagnostic_trips": 1545649,
+        "excluded_trips": 7052,
+        "excluded_pct": 0.4541763031002105,
+        "rare_categories": 4,
+        "production_dataset_modified": false,
+        "methods": {
+            "mca": {
+                "same_axis_abs_correlations": [
+                    0.9997982609014437,
+                    0.9992982217337326,
+                    0.998964293719763,
+                    0.9986759032593122,
+                    0.9602648943809262
+                ],
+                "first_three_subspace_similarities": [
+                    0.9999988016633382,
+                    0.9999886727200518,
+                    0.999717703576229
+                ],
+                "first_five_subspace_similarities": [
+                    0.9999997971009074,
+                    0.9999986561207713,
+                    0.9999908941843575,
+                    0.9999578046416606,
+                    0.9655077827331988
+                ]
+            },
+            "mfa": {
+                "same_axis_abs_correlations": [
+                    0.9998923472420684,
+                    0.9995597620449507,
+                    0.9995269359978702,
+                    0.9687603222182131,
+                    0.8882755433218349
+                ],
+                "first_three_subspace_similarities": [
+                    0.9999933272096984,
+                    0.9999863126371489,
+                    0.9994415082941145
+                ],
+                "first_five_subspace_similarities": [
+                    0.9999963189612575,
+                    0.9999909045209006,
+                    0.999981132613908,
+                    0.9992829343140688,
+                    0.9131169286781053
+                ]
+            }
+        }
+    },
+    "coordinate_validation": {
+        "mca_principal_coordinates_verified": true,
+        "common_barycentric_maps_generated": true
+    }
+}

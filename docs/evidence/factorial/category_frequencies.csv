@@ -1,0 +1,37 @@
+variable,category,trips,share,rare,supplementary
+cliente,Miembro,968755,0.6239160018574085,False,False
+cliente,Ocasional,583946,0.3760839981425915,False,False
+bicicleta,Clasica,578843,0.3727974671234191,False,False
+bicicleta,Electrica,973858,0.6272025328765809,False,False
+duracion,15 a menos de 30 min,321130,0.2068202442067082,False,False
+duracion,30 min o mas,148363,0.09555155822015958,False,False
+duracion,5 a menos de 15 min,750923,0.4836236983166753,False,False
+duracion,Menos de 5 min,332285,0.21400449925645698,False,False
+distancia,1 a menos de 3 km,748254,0.48190475822453904,False,False
+distancia,3 a menos de 5 km,237982,0.15326968939931127,False,False
+distancia,5 km o mas,140079,0.090216339140633,False,False
+distancia,Desconocida,1828,0.0011773032927781975,True,False
+distancia,Menos de 1 km,424558,0.27343190994273847,False,False
+horario,Madrugada,60414,0.038908972171718834,False,False
+horario,Manana,251292,0.16184184849497746,False,False
+horario,Mediodia,521858,0.33609690468416004,False,False
+horario,Noche,280022,0.1803450889772081,False,False
+horario,Tarde,439115,0.2828071856719355,False,False
+tipo_dia,Fin de semana,455705,0.29349179268899805,False,False
+tipo_dia,Laboral,1096996,0.706508207311002,False,False
+mes,202504,371341,0.2391580864570835,False,False
+mes,202505,502456,0.32360125999790046,False,False
+mes,202506,678904,0.43724065354501607,False,False
+zona,C0,1012,0.0006517674684308183,True,False
+zona,C1,1216,0.000783151424517663,True,False
+zona,C2,62830,0.040464970396747346,False,False
+zona,C3,1128557,0.7268347222034377,False,False
+zona,C4,3031,0.0019520822102903263,True,False
+zona,Movilidad dispersa,356055,0.2293133062965761,False,False
+estaciones,Ambas registradas,1045853,0.6735701207122299,False,False
+estaciones,Ninguna registrada,156455,0.10076312181160442,False,False
+estaciones,Solo destino,169005,0.10884581126694708,False,False
+estaciones,Solo origen,181388,0.11682094620921865,False,False
+segmento_comportamiento,B0,761710,0.4905709470142674,False,True
+segmento_comportamiento,B1,373229,0.24037403208988722,False,True
+segmento_comportamiento,B2,417762,0.2690550208958454,False,True

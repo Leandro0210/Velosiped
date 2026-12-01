@@ -46,7 +46,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] Ingesta y exploración de datos.
 - [x] Clustering espacial.
 - [x] Clustering escalable.
-- [ ] ACM y AFM.
+- [x] ACM y AFM.
 - [ ] Interpretación de negocio.
 - [ ] Lakehouse Medallion.
 - [ ] Modelo dimensional.
@@ -205,3 +205,53 @@ de entorno VELOSIPED_REBUILD_SCALABLE=1.
 - [Modelo versionado](docs/evidence/scalable/bkm_v1.tar.gz)
 - [Gráficos](docs/evidence/scalable/figures/)
 - [Pruebas automatizadas](docs/evidence/scalable/test_results.txt)
+
+
+## Análisis de Correspondencias Múltiples y Análisis Factorial Múltiple
+
+Se implementaron ACM y AFM ponderados por frecuencias,
+conservando todos los viajes originales.
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes representados | 1.552.701 |
+| Perfiles ponderados | 23.252 |
+| Variables activas | 9 |
+| Categorías activas | 33 |
+| Grupos AFM | 3 |
+| Categorías raras analizadas | 4 |
+| Asociaciones verificadas | 9 |
+| Discrepancias de conteos | 0 |
+| Gráficos factoriales | 12 |
+| Pruebas acumuladas aprobadas | 49 |
+
+### Reproducción
+
+Después de reproducir las fases de EDA, clustering
+espacial y clustering escalable, ejecutar:
+
+```bash
+docker compose run --rm analytics python src/segmentation/build_factorial_notebook.py
+docker compose run --rm analytics jupyter nbconvert --to notebook --execute notebooks/04_factorial_analysis.ipynb --output 04_factorial_analysis.executed.ipynb --output-dir artifacts/factorial --ExecutePreprocessor.timeout=-1
+docker compose run --rm analytics jupyter nbconvert --to html artifacts/factorial/04_factorial_analysis.executed.ipynb
+docker compose run --rm analytics python -m pytest tests/test_factorial_artifacts.py -v
+```
+
+El notebook reutiliza resultados existentes o reconstruye
+los análisis si sus archivos no están disponibles.
+
+Para forzar la reconstrucción factorial, utilizar
+la variable VELOSIPED_REBUILD_FACTORIAL=1.
+
+### Evidencias
+
+- [Metodología factorial](docs/evidence/factorial/README.md)
+- [Notebook ejecutado](docs/evidence/factorial/04_factorial_analysis.executed.ipynb)
+- [Resultados factoriales](docs/evidence/factorial/factorial_report.json)
+- [Validación matemática](docs/evidence/factorial/factorial_validation.json)
+- [Asociaciones originales verificadas](docs/evidence/factorial/original_association_validation.csv)
+- [Interpretación de ejes](docs/evidence/factorial/factorial_axis_interpretations.csv)
+- [Perfiles de negocio](docs/evidence/factorial/factorial_business_profiles.csv)
+- [Matriz RV](docs/evidence/factorial/mfa_rv_matrix.csv)
+- [Gráficos](docs/evidence/factorial/figures/)
+- [Pruebas](docs/evidence/factorial/test_results.txt)
