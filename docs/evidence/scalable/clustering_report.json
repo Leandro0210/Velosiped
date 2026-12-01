@@ -1,0 +1,251 @@
+{
+    "algorithm": "BisectingKMeans",
+    "implementation": "Spark MLlib",
+    "spark_version": "3.5.5",
+    "spark_master": "local[2]",
+    "training_rows": 1552701,
+    "partitions": 16,
+    "random_seed": 42,
+    "silhouette_distance": "squaredEuclidean",
+    "davies_bouldin_distance": "euclidean",
+    "results": [
+        {
+            "requested_k": 2,
+            "actual_clusters": 2,
+            "training_rows": 1552701,
+            "silhouette": 0.21030656395010314,
+            "davies_bouldin": 2.5436334768189877,
+            "wcss": 11468060.51392942,
+            "fit_seconds": 92.32524027699999,
+            "evaluation_seconds": 15.617501290999996,
+            "smallest_cluster_pct": 49.05709470142674,
+            "largest_cluster_pct": 50.94290529857326,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 761710
+                },
+                {
+                    "cluster": 1,
+                    "size": 790991
+                }
+            ]
+        },
+        {
+            "requested_k": 3,
+            "actual_clusters": 3,
+            "training_rows": 1552701,
+            "silhouette": 0.1637559998892233,
+            "davies_bouldin": 2.426480692946976,
+            "wcss": 10698378.170040578,
+            "fit_seconds": 119.64462089899999,
+            "evaluation_seconds": 13.742608537000024,
+            "smallest_cluster_pct": 24.03740320898872,
+            "largest_cluster_pct": 49.05709470142674,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 761710
+                },
+                {
+                    "cluster": 1,
+                    "size": 373229
+                },
+                {
+                    "cluster": 2,
+                    "size": 417762
+                }
+            ]
+        },
+        {
+            "requested_k": 4,
+            "actual_clusters": 4,
+            "training_rows": 1552701,
+            "silhouette": 0.15894374326621608,
+            "davies_bouldin": 2.6563020981746215,
+            "wcss": 10123627.887601938,
+            "fit_seconds": 135.239023864,
+            "evaluation_seconds": 13.213895412,
+            "smallest_cluster_pct": 24.043650387292853,
+            "largest_cluster_pct": 25.496924391753467,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 373326
+                },
+                {
+                    "cluster": 1,
+                    "size": 388384
+                },
+                {
+                    "cluster": 2,
+                    "size": 395891
+                },
+                {
+                    "cluster": 3,
+                    "size": 395100
+                }
+            ]
+        },
+        {
+            "requested_k": 5,
+            "actual_clusters": 5,
+            "training_rows": 1552701,
+            "silhouette": 0.13457764261666888,
+            "davies_bouldin": 2.442806229309258,
+            "wcss": 9728707.439000953,
+            "fit_seconds": 183.539175775,
+            "evaluation_seconds": 27.594241844999942,
+            "smallest_cluster_pct": 12.102523280399769,
+            "largest_cluster_pct": 25.44598090681979,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 373326
+                },
+                {
+                    "cluster": 1,
+                    "size": 388384
+                },
+                {
+                    "cluster": 2,
+                    "size": 187916
+                },
+                {
+                    "cluster": 3,
+                    "size": 207975
+                },
+                {
+                    "cluster": 4,
+                    "size": 395100
+                }
+            ]
+        },
+        {
+            "requested_k": 6,
+            "actual_clusters": 6,
+            "training_rows": 1552701,
+            "silhouette": 0.1311147542045413,
+            "davies_bouldin": 2.5271882470937297,
+            "wcss": 9350204.582768176,
+            "fit_seconds": 209.318178783,
+            "evaluation_seconds": 15.125293105999958,
+            "smallest_cluster_pct": 10.71983595038581,
+            "largest_cluster_pct": 25.01344431413389,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 373326
+                },
+                {
+                    "cluster": 1,
+                    "size": 388384
+                },
+                {
+                    "cluster": 2,
+                    "size": 187916
+                },
+                {
+                    "cluster": 3,
+                    "size": 207975
+                },
+                {
+                    "cluster": 4,
+                    "size": 166447
+                },
+                {
+                    "cluster": 5,
+                    "size": 228653
+                }
+            ]
+        },
+        {
+            "requested_k": 7,
+            "actual_clusters": 7,
+            "training_rows": 1552701,
+            "silhouette": 0.15046376612019957,
+            "davies_bouldin": 2.386142283217041,
+            "wcss": 8883646.007853141,
+            "fit_seconds": 291.887881687,
+            "evaluation_seconds": 19.923072207000132,
+            "smallest_cluster_pct": 4.748885973539014,
+            "largest_cluster_pct": 24.043650387292853,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 373326
+                },
+                {
+                    "cluster": 1,
+                    "size": 73736
+                },
+                {
+                    "cluster": 2,
+                    "size": 314648
+                },
+                {
+                    "cluster": 3,
+                    "size": 187916
+                },
+                {
+                    "cluster": 4,
+                    "size": 207975
+                },
+                {
+                    "cluster": 5,
+                    "size": 166447
+                },
+                {
+                    "cluster": 6,
+                    "size": 228653
+                }
+            ]
+        },
+        {
+            "requested_k": 8,
+            "actual_clusters": 8,
+            "training_rows": 1552701,
+            "silhouette": 0.15481121730525818,
+            "davies_bouldin": 2.227974942690068,
+            "wcss": 8464427.813004026,
+            "fit_seconds": 268.4562440310001,
+            "evaluation_seconds": 15.430435579000005,
+            "smallest_cluster_pct": 4.748885973539014,
+            "largest_cluster_pct": 20.264558340594874,
+            "cluster_sizes": [
+                {
+                    "cluster": 0,
+                    "size": 181535
+                },
+                {
+                    "cluster": 1,
+                    "size": 191791
+                },
+                {
+                    "cluster": 2,
+                    "size": 73736
+                },
+                {
+                    "cluster": 3,
+                    "size": 314648
+                },
+                {
+                    "cluster": 4,
+                    "size": 189030
+                },
+                {
+                    "cluster": 5,
+                    "size": 206861
+                },
+                {
+                    "cluster": 6,
+                    "size": 157899
+                },
+                {
+                    "cluster": 7,
+                    "size": 237201
+                }
+            ]
+        }
+    ]
+}

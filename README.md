@@ -45,7 +45,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] Configuración inicial.
 - [x] Ingesta y exploración de datos.
 - [x] Clustering espacial.
-- [ ] Clustering escalable.
+- [x] Clustering escalable.
 - [ ] ACM y AFM.
 - [ ] Interpretación de negocio.
 - [ ] Lakehouse Medallion.
@@ -156,3 +156,52 @@ docker compose run --rm analytics python -m pytest tests/ -v
 
 Docker instala las dependencias directas y las versiones
 registradas en requirements.lock.txt.
+
+
+## Clustering escalable con Spark MLlib
+
+Se implementó Bisecting K-Means sobre los 1.552.701
+viajes originales, conservando todos los registros.
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes entrenados por modelo | 1.552.701 |
+| Características | 12 |
+| Configuraciones evaluadas | 7 |
+| Modelo seleccionado | K=3 |
+| Versión | bkm_v1 |
+| Mediciones de escalabilidad | 15 |
+| Tiempo mediano con todos los datos | 66,38 s |
+| Discrepancias de asignación | 0 |
+| Gráficos generados | 7 |
+| Pruebas acumuladas aprobadas | 34 |
+
+### Reproducción
+
+Ejecutar desde la raíz del repositorio:
+
+```bash
+docker compose build
+docker compose run --rm analytics python src/segmentation/build_scalable_notebook.py
+docker compose run --rm analytics jupyter nbconvert --to notebook --execute notebooks/03_scalable_clustering.ipynb --output 03_scalable_clustering.executed.ipynb --output-dir artifacts/scalable --ExecutePreprocessor.timeout=-1
+docker compose run --rm analytics jupyter nbconvert --to html artifacts/scalable/03_scalable_clustering.executed.ipynb
+docker compose run --rm analytics python -m pytest tests/test_scalable_artifacts.py -v
+```
+
+El notebook reutiliza los resultados existentes y genera
+los experimentos cuando estos no están disponibles.
+
+Se puede forzar su reconstrucción mediante la variable
+de entorno VELOSIPED_REBUILD_SCALABLE=1.
+
+### Evidencias
+
+- [Metodología](docs/evidence/scalable/README.md)
+- [Notebook ejecutado](docs/evidence/scalable/03_scalable_clustering.executed.ipynb)
+- [Comparación de modelos](docs/evidence/scalable/model_comparison.csv)
+- [Perfiles de comportamiento](docs/evidence/scalable/business_behavior_profiles.csv)
+- [Escalabilidad](docs/evidence/scalable/scalability_summary.csv)
+- [Validación independiente](docs/evidence/scalable/scalable_validation.json)
+- [Modelo versionado](docs/evidence/scalable/bkm_v1.tar.gz)
+- [Gráficos](docs/evidence/scalable/figures/)
+- [Pruebas automatizadas](docs/evidence/scalable/test_results.txt)
