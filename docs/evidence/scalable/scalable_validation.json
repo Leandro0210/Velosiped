@@ -1,0 +1,22 @@
+{
+    "status": "passed",
+    "assignment_statistics": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "clusters": 3,
+        "null_labels": 0
+    },
+    "model_prediction_mismatches": 0,
+    "selected_k": 3,
+    "model_version": "bkm_v1",
+    "reference_metrics": {
+        "sample_rows": 2000,
+        "sample_clusters": 3,
+        "davies_bouldin_spark": 2.42717578654027,
+        "davies_bouldin_sklearn": 2.4271757865402703,
+        "davies_bouldin_absolute_error": 4.440892098500626e-16,
+        "silhouette_spark": 0.16566906813198057,
+        "silhouette_sklearn": 0.16566906813198068,
+        "silhouette_absolute_error": 1.1102230246251565e-16
+    }
+}

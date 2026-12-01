@@ -1,0 +1,38 @@
+{
+    "random_seed": 42,
+    "spark_master": "local[2]",
+    "shuffle_partitions": 16,
+    "timezone": "America/Chicago",
+    "earth_radius_km": 6371.0088,
+    "outlier_quantile": 0.99,
+    "quantile_relative_error": 0.001,
+    "k_values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "max_iterations": 20,
+    "scalability_fractions": [
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+    ],
+    "scalability_repetitions": 3,
+    "training_partitions": 16,
+    "selected_k": 3,
+    "profile_k_values": [
+        2,
+        3,
+        8
+    ],
+    "driver_memory": "3g",
+    "storage_level": "DISK_ONLY",
+    "benchmark_warmup_fraction": 0.02,
+    "feature_shuffle_partitions": 8
+}

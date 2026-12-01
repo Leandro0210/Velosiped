@@ -1,0 +1,177 @@
+{
+    "spark_version": "3.5.5",
+    "source_trips": 1552701,
+    "feature_rows": 1552701,
+    "feature_dimensions": 12,
+    "continuous_features": [
+        "log_duration",
+        "log_distance",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "start_lat_num",
+        "start_lng_num"
+    ],
+    "binary_features": [
+        "is_member",
+        "is_electric",
+        "duration_missing",
+        "distance_missing"
+    ],
+    "quality": {
+        "unique_rides": 1552701,
+        "missing_ride_id": 0,
+        "missing_start_timestamp": 0,
+        "invalid_start_coordinates": 0,
+        "unknown_customer_type": 0,
+        "unknown_bicycle_type": 0,
+        "duration_imputed": 0.0,
+        "distance_imputed": 1828.0,
+        "missing_start_station": 325460,
+        "missing_end_station": 337843
+    },
+    "clipping": {
+        "duration_capped": 15931,
+        "distance_capped": 15749
+    },
+    "imputation": {
+        "duration_median": 9.764566667874654,
+        "distance_median": 1.6522234450518065
+    },
+    "caps": {
+        "duration_p99": 91.3628666639328,
+        "distance_p99": 9.644913627467014
+    },
+    "scaler_mean": [
+        2.3924277877397317,
+        1.0199283996231656,
+        -0.3463046229045682,
+        -0.2694805736256278,
+        -0.027807539036039185,
+        -0.026700435022686687,
+        41.90398445286833,
+        -87.64649366295794
+    ],
+    "scaler_std": [
+        0.8051781009106467,
+        0.5389049028556874,
+        0.669142464044769,
+        0.599751791524797,
+        0.7041197106776657,
+        0.7090344869326353,
+        0.044842639578180514,
+        0.027757123230802185
+    ],
+    "verification": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "invalid_dimensions": 0,
+        "invalid_vectors": 0
+    },
+    "configuration": {
+        "random_seed": 42,
+        "spark_master": "local[2]",
+        "shuffle_partitions": 8,
+        "timezone": "America/Chicago",
+        "earth_radius_km": 6371.0088,
+        "outlier_quantile": 0.99,
+        "quantile_relative_error": 0.001,
+        "k_values": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "max_iterations": 20,
+        "scalability_fractions": [
+            0.1,
+            0.25,
+            0.5,
+            0.75,
+            1.0
+        ],
+        "scalability_repetitions": 3
+    },
+    "source_files": [
+        {
+            "month": "202504",
+            "source_url": "https://divvy-tripdata.s3.amazonaws.com/202504-divvy-tripdata.zip",
+            "zip_file": "202504-divvy-tripdata.zip",
+            "csv_file": "202504-divvy-tripdata.csv",
+            "zip_bytes": 15067543,
+            "csv_bytes": 75649187,
+            "zip_sha256": "bb81bde4a5629a70605f5aa76aefe9a0d37dd38fc8bda5f998d98a63de3095ac",
+            "csv_sha256": "c5094bf7e705888e8ca09b93aa28e52c3f202a9bc5e85bb15e1b6668f954ca3b",
+            "columns": [
+                "ride_id",
+                "rideable_type",
+                "started_at",
+                "ended_at",
+                "start_station_name",
+                "start_station_id",
+                "end_station_name",
+                "end_station_id",
+                "start_lat",
+                "start_lng",
+                "end_lat",
+                "end_lng",
+                "member_casual"
+            ]
+        },
+        {
+            "month": "202505",
+            "source_url": "https://divvy-tripdata.s3.amazonaws.com/202505-divvy-tripdata.zip",
+            "zip_file": "202505-divvy-tripdata.zip",
+            "csv_file": "202505-divvy-tripdata.csv",
+            "zip_bytes": 20193533,
+            "csv_bytes": 101555514,
+            "zip_sha256": "1fa953e6b8b14a5bc7ff2b248468485f69d32e272ebee3e1851e6cab4ac87020",
+            "csv_sha256": "b7938f9470ac4bcd359711e78b1e362781a8bca8611483640c82a0b74c49d045",
+            "columns": [
+                "ride_id",
+                "rideable_type",
+                "started_at",
+                "ended_at",
+                "start_station_name",
+                "start_station_id",
+                "end_station_name",
+                "end_station_id",
+                "start_lat",
+                "start_lng",
+                "end_lat",
+                "end_lng",
+                "member_casual"
+            ]
+        },
+        {
+            "month": "202506",
+            "source_url": "https://divvy-tripdata.s3.amazonaws.com/202506-divvy-tripdata.zip",
+            "zip_file": "202506-divvy-tripdata.zip",
+            "csv_file": "202506-divvy-tripdata.csv",
+            "zip_bytes": 26783328,
+            "csv_bytes": 135955630,
+            "zip_sha256": "b9edc5df22f92c46c9a7db24e0dffb78aaac4d62fbadbf62bc2ad63d95978d08",
+            "csv_sha256": "50861453d04ddf7aff5db264699ddb9a9ded309585ecaebe9f5e51073b552878",
+            "columns": [
+                "ride_id",
+                "rideable_type",
+                "started_at",
+                "ended_at",
+                "start_station_name",
+                "start_station_id",
+                "end_station_name",
+                "end_station_id",
+                "start_lat",
+                "start_lng",
+                "end_lat",
+                "end_lng",
+                "member_casual"
+            ]
+        }
+    ],
+    "elapsed_seconds": 102.130563674
+}
