@@ -1,0 +1,31 @@
+{
+    "provider": "Divvy",
+    "city": "Chicago",
+    "timezone": "America/Chicago",
+    "spark_master": "local[2]",
+    "driver_memory": "3g",
+    "shuffle_partitions": 16,
+    "delta_snapshot_partitions": 4,
+    "expected_trips": 1552701,
+    "expected_monthly_trips": {
+        "202504": 371341,
+        "202505": 502456,
+        "202506": 678904
+    },
+    "behavior_model_version": "bkm_v1",
+    "spatial_model_version": "optics_v1",
+    "tables": {
+        "bronze": "data/lakehouse/bronze/trips_raw",
+        "silver": "data/lakehouse/silver/trips_clean",
+        "gold_segment": "data/lakehouse/gold/demand_by_segment",
+        "gold_station": "data/lakehouse/gold/demand_by_station",
+        "gold_kpis": "data/lakehouse/gold/business_kpis",
+        "gold_quality": "data/lakehouse/gold/data_quality"
+    },
+    "quality": {
+        "maximum_regular_duration_minutes": 1440,
+        "preserve_incomplete_records": true,
+        "fail_on_duplicate_ride_id": true,
+        "fail_on_missing_segment": true
+    }
+}

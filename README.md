@@ -48,7 +48,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] Clustering escalable.
 - [x] ACM y AFM.
 - [x] Interpretación de negocio.
-- [ ] Lakehouse Medallion.
+- [x] Lakehouse Medallion.
 - [ ] Modelo dimensional.
 - [ ] Consultas OLAP.
 - [ ] Dashboard gerencial.
@@ -306,3 +306,38 @@ docker compose run --rm analytics python -m pytest tests/test_business_artifacts
 - [KPIs](docs/evidence/business/business_kpis.csv)
 - [Gráficos](docs/evidence/business/figures/)
 - [Pruebas automatizadas](docs/evidence/business/test_results.txt)
+
+
+## Lakehouse Medallion con Delta Lake
+
+Se implementaron las tres capas de la arquitectura
+Medallion utilizando Apache Spark y Delta Lake.
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes conservados | 1.552.701 |
+| Tablas Delta oficiales | 6 |
+| Reglas de calidad | 10 |
+| Perfiles factoriales reconciliados | 23.252 |
+| Filas agregadas Gold | 68.742 |
+| KPIs reconciliados | 36 |
+| Archivos Silver antes de OPTIMIZE | 48 |
+| Archivos Silver después de OPTIMIZE | 3 |
+| Reducción de archivos activos | 93,75% |
+| Discrepancias después de compactar | 0 |
+| Versiones históricas experimentales | 2 |
+| Registros transaccionales preservados | 9 |
+| Pruebas acumuladas aprobadas | 79 |
+
+### Evidencias y reproducción
+
+- [Documentación y reproducción](docs/evidence/lakehouse/README.md)
+- [Inventario de tablas](docs/evidence/lakehouse/lakehouse_inventory.csv)
+- [Notebook ejecutado](docs/evidence/lakehouse/06_lakehouse_medallion.executed.ipynb)
+- [Reporte Bronze](docs/evidence/lakehouse/bronze_report.json)
+- [Reporte Silver](docs/evidence/lakehouse/silver_report.json)
+- [Reporte Gold](docs/evidence/lakehouse/gold_report.json)
+- [Compactación](docs/evidence/lakehouse/compaction_report.json)
+- [Time Travel](docs/evidence/lakehouse/time_travel_report.json)
+- [Registros transaccionales](docs/evidence/lakehouse/transactions/)
+- [Pruebas automatizadas](docs/evidence/lakehouse/test_results.txt)

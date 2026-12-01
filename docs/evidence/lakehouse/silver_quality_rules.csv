@@ -1,0 +1,11 @@
+rule_id,name,severity,action,affected_rows,affected_pct,expected_for_historical_batch,reconciled
+DQ01,Integridad del identificador,critical,block_publication,0,0.0,0,True
+DQ02,Validez temporal,high,preserve_and_flag,0,0.0,0,True
+DQ03,Duracion positiva,high,preserve_and_flag,0,0.0,0,True
+DQ04,Duracion atipica,medium,preserve_and_flag,1846,0.11888959947858602,1846,True
+DQ05,Estacion de origen faltante,medium,preserve_and_flag,325460,20.960893307855148,325460,True
+DQ06,Estacion de destino faltante,medium,preserve_and_flag,337843,21.758406802082305,337843,True
+DQ07,Coordenadas de origen invalidas,high,preserve_and_flag,0,0.0,0,True
+DQ08,Coordenadas de destino invalidas,medium,preserve_and_flag,1828,0.11773032927781975,1828,True
+DQ09,Integridad de segmentacion,critical,block_publication,0,0.0,0,True
+DQ10,Validez de categorias,critical,block_publication,0,0.0,0,True

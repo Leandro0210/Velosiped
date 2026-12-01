@@ -1,0 +1,125 @@
+{
+    "status": "passed",
+    "action": "compacted",
+    "table_path": "data/lakehouse/silver/trips_clean",
+    "version_before": 0,
+    "version_after": 1,
+    "active_files_before": 48,
+    "active_files_after": 3,
+    "files_reduced": 45,
+    "file_reduction_pct": 93.75,
+    "active_bytes_before": 109207539,
+    "active_bytes_after": 98300133,
+    "average_file_bytes_before": 2275157.0625,
+    "average_file_bytes_after": 32766711.0,
+    "target_file_size_bytes": 134217728,
+    "trips_before": 1552701,
+    "trips_after": 1552701,
+    "quality_statistics_preserved": true,
+    "row_comparison": {
+        "compared_rows": 1552701,
+        "mismatched_rows": 0
+    },
+    "monthly_trips": [
+        {
+            "source_month": "202504",
+            "trips": 371341
+        },
+        {
+            "source_month": "202505",
+            "trips": 502456
+        },
+        {
+            "source_month": "202506",
+            "trips": 678904
+        }
+    ],
+    "partition_columns": [
+        "source_month"
+    ],
+    "optimization_metrics": [
+        {
+            "path": "file:/workspace/data/lakehouse/silver/trips_clean",
+            "metrics": {
+                "numFilesAdded": 3,
+                "numFilesRemoved": 48,
+                "filesAdded": {
+                    "min": 23733140,
+                    "max": 42741612,
+                    "avg": 32766711.0,
+                    "totalFiles": 3,
+                    "totalSize": 98300133
+                },
+                "filesRemoved": {
+                    "min": 1643984,
+                    "max": 2974793,
+                    "avg": 2275157.0625,
+                    "totalFiles": 48,
+                    "totalSize": 109207539
+                },
+                "partitionsOptimized": 3,
+                "zOrderStats": null,
+                "clusteringStats": null,
+                "numBins": 3,
+                "numBatches": 1,
+                "totalConsideredFiles": 48,
+                "totalFilesSkipped": 0,
+                "preserveInsertionOrder": false,
+                "numFilesSkippedToReduceWriteAmplification": 0,
+                "numBytesSkippedToReduceWriteAmplification": 0,
+                "startTimeMs": 1796151994779,
+                "endTimeMs": 0,
+                "totalClusterParallelism": 2,
+                "totalScheduledTasks": 0,
+                "autoCompactParallelismStats": null,
+                "deletionVectorStats": null,
+                "numTableColumns": 55,
+                "numTableColumnsWithStats": 32
+            }
+        }
+    ],
+    "optimization_seconds": 99.28716654499999,
+    "history": [
+        {
+            "version": 0,
+            "timestamp": "2026-12-01 18:37:29.842000",
+            "operation": "WRITE",
+            "operation_parameters": {
+                "mode": "ErrorIfExists",
+                "partitionBy": "[\"source_month\"]"
+            },
+            "operation_metrics": {
+                "numOutputRows": "1552701",
+                "numOutputBytes": "109207539",
+                "numFiles": "48"
+            }
+        },
+        {
+            "version": 1,
+            "timestamp": "2026-12-01 19:06:29.993000",
+            "operation": "OPTIMIZE",
+            "operation_parameters": {
+                "predicate": "[]",
+                "auto": "false",
+                "zOrderBy": "[]",
+                "clusterBy": "[]"
+            },
+            "operation_metrics": {
+                "numRemovedBytes": "109207539",
+                "p50FileSize": "31825381",
+                "p25FileSize": "23733140",
+                "numAddedFiles": "3",
+                "minFileSize": "23733140",
+                "p75FileSize": "42741612",
+                "numDeletionVectorsRemoved": "0",
+                "numAddedBytes": "98300133",
+                "maxFileSize": "42741612",
+                "numRemovedFiles": "48"
+            }
+        }
+    ],
+    "historical_snapshot_readable": true,
+    "gold_source_version": 0,
+    "vacuum_executed": false,
+    "elapsed_seconds": 282.374321304
+}

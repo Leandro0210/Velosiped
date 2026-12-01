@@ -1,0 +1,19 @@
+kpi_id,numerator,denominator,metric_type,name,unit,value,delta_version
+KPI01,371341,371341,count,Viajes registrados,viajes,371341.0,0
+KPI02,232709,371341,pct,Participacion electrica,%,62.667198074007445,0
+KPI03,262125,371341,pct,Participacion de miembros,%,70.58875804179986,0
+KPI04,263739,371341,pct,Demanda en zona C3,%,71.02339897829758,0
+KPI05,84442,371341,pct,Movilidad dispersa,%,22.739745947794614,0
+KPI06,107649,371341,pct,Demanda vespertina,%,28.989257851947404,0
+KPI07,289,371341,pct,Distancia desconocida,%,0.07782604129358191,0
+KPI08,258856,371341,pct,Registro completo de estaciones,%,69.70843510412263,0
+KPI09,27168,371341,pct,Viajes de 30 minutos o mas,%,7.316186470117763,0
+KPI01,1552701,1552701,count,Viajes registrados,viajes,1552701.0,1
+KPI02,973858,1552701,pct,Participacion electrica,%,62.72025328765809,1
+KPI03,968755,1552701,pct,Participacion de miembros,%,62.39160018574085,1
+KPI04,1128557,1552701,pct,Demanda en zona C3,%,72.68347222034377,1
+KPI05,356055,1552701,pct,Movilidad dispersa,%,22.93133062965761,1
+KPI06,439115,1552701,pct,Demanda vespertina,%,28.280718567193553,1
+KPI07,1828,1552701,pct,Distancia desconocida,%,0.11773032927781975,1
+KPI08,1045853,1552701,pct,Registro completo de estaciones,%,67.35701207122298,1
+KPI09,148363,1552701,pct,Viajes de 30 minutos o mas,%,9.555155822015958,1

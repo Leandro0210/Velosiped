@@ -1,0 +1,7 @@
+layer,table,rows,version,active_files,active_bytes
+Bronze,data/lakehouse/bronze/trips_raw,1552701,0,6,78740582
+Silver,data/lakehouse/silver/trips_clean,1552701,1,3,98300133
+Gold,data/lakehouse/gold/demand_by_segment,60570,0,4,1631766
+Gold,data/lakehouse/gold/demand_by_station,8103,0,4,144961
+Gold,data/lakehouse/gold/business_kpis,36,0,3,11585
+Gold,data/lakehouse/gold/data_quality,33,0,1,3961

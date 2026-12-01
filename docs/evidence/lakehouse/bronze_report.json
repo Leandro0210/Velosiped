@@ -1,0 +1,102 @@
+{
+    "status": "passed",
+    "action": "created",
+    "layer": "bronze",
+    "provider": "Divvy",
+    "city": "Chicago",
+    "spark_version": "3.5.5",
+    "delta_version": "3.3.2",
+    "table_path": "data/lakehouse/bronze/trips_raw",
+    "format": "delta",
+    "original_columns": [
+        "ride_id",
+        "rideable_type",
+        "started_at",
+        "ended_at",
+        "start_station_name",
+        "start_station_id",
+        "end_station_name",
+        "end_station_id",
+        "start_lat",
+        "start_lng",
+        "end_lat",
+        "end_lng",
+        "member_casual"
+    ],
+    "metadata_columns": [
+        "source_month",
+        "source_file",
+        "source_sha256",
+        "ingested_at"
+    ],
+    "partition_columns": [
+        "source_month"
+    ],
+    "source_statistics": {
+        "rows": 1552701,
+        "unique_ride_ids": 1552701,
+        "missing_ride_ids": 0,
+        "monthly_trips": {
+            "202504": 371341,
+            "202505": 502456,
+            "202506": 678904
+        }
+    },
+    "bronze_statistics": {
+        "rows": 1552701,
+        "unique_ride_ids": 1552701,
+        "missing_ride_ids": 0,
+        "monthly_trips": {
+            "202506": 678904,
+            "202505": 502456,
+            "202504": 371341
+        }
+    },
+    "source_files": [
+        {
+            "month": "202504",
+            "file": "202504-divvy-tripdata.csv",
+            "bytes": 75649187,
+            "sha256": "c5094bf7e705888e8ca09b93aa28e52c3f202a9bc5e85bb15e1b6668f954ca3b",
+            "hash_verified": true
+        },
+        {
+            "month": "202505",
+            "file": "202505-divvy-tripdata.csv",
+            "bytes": 101555514,
+            "sha256": "b7938f9470ac4bcd359711e78b1e362781a8bca8611483640c82a0b74c49d045",
+            "hash_verified": true
+        },
+        {
+            "month": "202506",
+            "file": "202506-divvy-tripdata.csv",
+            "bytes": 135955630,
+            "sha256": "50861453d04ddf7aff5db264699ddb9a9ded309585ecaebe9f5e51073b552878",
+            "hash_verified": true
+        }
+    ],
+    "original_values_comparison": {
+        "compared_rows": 1552701,
+        "mismatched_rows": 0
+    },
+    "active_data_files": 6,
+    "active_data_bytes": 78740582,
+    "latest_delta_version": 0,
+    "history": [
+        {
+            "version": 0,
+            "timestamp": "2026-12-01 18:18:03.898000",
+            "operation": "WRITE",
+            "operation_parameters": {
+                "mode": "ErrorIfExists",
+                "partitionBy": "[\"source_month\"]"
+            },
+            "operation_metrics": {
+                "numOutputRows": "1552701",
+                "numOutputBytes": "78740582",
+                "numFiles": "6"
+            }
+        }
+    ],
+    "elapsed_seconds": 184.891116015
+}
