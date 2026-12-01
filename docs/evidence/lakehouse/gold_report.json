@@ -1,0 +1,119 @@
+{
+    "status": "passed",
+    "layer": "gold",
+    "source_silver_version": 0,
+    "represented_trips": 1552701,
+    "tables_created_or_validated": 4,
+    "tables": {
+        "gold_segment": {
+            "action": "created",
+            "table_path": "data/lakehouse/gold/demand_by_segment",
+            "format": "delta",
+            "rows": 60570,
+            "grain": [
+                "source_month",
+                "start_date",
+                "start_hour",
+                "horario",
+                "tipo_dia",
+                "zona",
+                "segmento_comportamiento",
+                "cliente",
+                "bicicleta",
+                "behavior_model_version",
+                "spatial_model_version"
+            ],
+            "missing_rows": 0,
+            "unexpected_rows": 0,
+            "source_silver_version": 0,
+            "latest_delta_version": 0,
+            "active_data_files": 4,
+            "active_data_bytes": 1631766
+        },
+        "gold_station": {
+            "action": "created",
+            "table_path": "data/lakehouse/gold/demand_by_station",
+            "format": "delta",
+            "rows": 8103,
+            "grain": [
+                "source_month",
+                "role",
+                "station_id"
+            ],
+            "missing_rows": 0,
+            "unexpected_rows": 0,
+            "source_silver_version": 0,
+            "latest_delta_version": 0,
+            "active_data_files": 4,
+            "active_data_bytes": 144961
+        },
+        "gold_kpis": {
+            "action": "created",
+            "table_path": "data/lakehouse/gold/business_kpis",
+            "format": "delta",
+            "rows": 36,
+            "grain": [
+                "source_month",
+                "period_level",
+                "kpi_id"
+            ],
+            "missing_rows": 0,
+            "unexpected_rows": 0,
+            "source_silver_version": 0,
+            "latest_delta_version": 0,
+            "active_data_files": 3,
+            "active_data_bytes": 11585
+        },
+        "gold_quality": {
+            "action": "created",
+            "table_path": "data/lakehouse/gold/data_quality",
+            "format": "delta",
+            "rows": 33,
+            "grain": [
+                "source_month",
+                "rule_id"
+            ],
+            "missing_rows": 0,
+            "unexpected_rows": 0,
+            "source_silver_version": 0,
+            "latest_delta_version": 0,
+            "active_data_files": 1,
+            "active_data_bytes": 3961
+        }
+    },
+    "segment_validation": {
+        "represented_trips": 1552701,
+        "integrated_demand_rows": 457,
+        "integrated_demand_reconciled": true,
+        "zone_behavior_matrix_reconciled": true
+    },
+    "station_validation": {
+        "total_station_events": 3105402,
+        "origin_events": 1552701,
+        "destination_events": 1552701,
+        "missing_origin_events": 325460,
+        "missing_destination_events": 337843,
+        "monthly_roles_reconciled": true
+    },
+    "kpi_validation": {
+        "global_kpis_validated": 9,
+        "monthly_kpis_validated": 27,
+        "total_kpi_values_validated": 36,
+        "mismatched_kpis": 0
+    },
+    "quality_validation": {
+        "quality_rules_validated": 10,
+        "monthly_rule_rows": 30,
+        "monthly_distinct_issue_summaries": 3,
+        "rows_with_quality_issues": 506884,
+        "mismatched_quality_counts": 0
+    },
+    "station_roles": [
+        "origin",
+        "destination"
+    ],
+    "station_missing_policy": "Preserve null station ID as a separate analytical group",
+    "station_name_policy": "Minimum observed non-null name per station ID, month and role; name variants retained as a count",
+    "measure_precision": "Duration and observed distance rounded to six decimal places per valid trip before decimal summation",
+    "elapsed_seconds": 162.21881095999998
+}

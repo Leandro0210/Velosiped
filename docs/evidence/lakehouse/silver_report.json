@@ -1,0 +1,538 @@
+{
+    "status": "passed",
+    "action": "created",
+    "layer": "silver",
+    "source_bronze_version": 0,
+    "latest_delta_version": 0,
+    "table_path": "data/lakehouse/silver/trips_clean",
+    "format": "delta",
+    "partition_columns": [
+        "source_month"
+    ],
+    "source_trips": 1552701,
+    "silver_trips": 1552701,
+    "discarded_trips": 0,
+    "unique_rides": 1552701,
+    "quality_rules_version": "dq_v1",
+    "quality_statistics": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "distance_missing": 1828,
+        "duration_missing": 0,
+        "both_stations_missing": 156455,
+        "either_station_missing": 506848,
+        "rows_with_quality_issues": 506884,
+        "dq01_identifier": 0,
+        "dq02_timestamp": 0,
+        "dq03_duration": 0,
+        "dq04_duration_outlier": 1846,
+        "dq05_start_station": 325460,
+        "dq06_end_station": 337843,
+        "dq07_start_coordinates": 0,
+        "dq08_end_coordinates": 1828,
+        "dq09_segmentation": 0,
+        "dq10_categories": 0
+    },
+    "quality_rules": [
+        {
+            "rule_id": "DQ01",
+            "name": "Integridad del identificador",
+            "severity": "critical",
+            "action": "block_publication",
+            "affected_rows": 0,
+            "affected_pct": 0.0,
+            "expected_for_historical_batch": 0,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ02",
+            "name": "Validez temporal",
+            "severity": "high",
+            "action": "preserve_and_flag",
+            "affected_rows": 0,
+            "affected_pct": 0.0,
+            "expected_for_historical_batch": 0,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ03",
+            "name": "Duracion positiva",
+            "severity": "high",
+            "action": "preserve_and_flag",
+            "affected_rows": 0,
+            "affected_pct": 0.0,
+            "expected_for_historical_batch": 0,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ04",
+            "name": "Duracion atipica",
+            "severity": "medium",
+            "action": "preserve_and_flag",
+            "affected_rows": 1846,
+            "affected_pct": 0.11888959947858602,
+            "expected_for_historical_batch": 1846,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ05",
+            "name": "Estacion de origen faltante",
+            "severity": "medium",
+            "action": "preserve_and_flag",
+            "affected_rows": 325460,
+            "affected_pct": 20.960893307855148,
+            "expected_for_historical_batch": 325460,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ06",
+            "name": "Estacion de destino faltante",
+            "severity": "medium",
+            "action": "preserve_and_flag",
+            "affected_rows": 337843,
+            "affected_pct": 21.758406802082305,
+            "expected_for_historical_batch": 337843,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ07",
+            "name": "Coordenadas de origen invalidas",
+            "severity": "high",
+            "action": "preserve_and_flag",
+            "affected_rows": 0,
+            "affected_pct": 0.0,
+            "expected_for_historical_batch": 0,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ08",
+            "name": "Coordenadas de destino invalidas",
+            "severity": "medium",
+            "action": "preserve_and_flag",
+            "affected_rows": 1828,
+            "affected_pct": 0.11773032927781975,
+            "expected_for_historical_batch": 1828,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ09",
+            "name": "Integridad de segmentacion",
+            "severity": "critical",
+            "action": "block_publication",
+            "affected_rows": 0,
+            "affected_pct": 0.0,
+            "expected_for_historical_batch": 0,
+            "reconciled": true
+        },
+        {
+            "rule_id": "DQ10",
+            "name": "Validez de categorias",
+            "severity": "critical",
+            "action": "block_publication",
+            "affected_rows": 0,
+            "affected_pct": 0.0,
+            "expected_for_historical_batch": 0,
+            "reconciled": true
+        }
+    ],
+    "monthly_trips": {
+        "202506": 678904,
+        "202505": 502456,
+        "202504": 371341
+    },
+    "monthly_quality": [
+        {
+            "source_month": "202504",
+            "trips": 371341,
+            "distance_missing": 289,
+            "start_station_missing": 71196,
+            "end_station_missing": 73635,
+            "rows_with_quality_issues": 112490,
+            "duration_outliers": 300,
+            "distance_missing_pct": 0.07782604129358191
+        },
+        {
+            "source_month": "202505",
+            "trips": 502456,
+            "distance_missing": 551,
+            "start_station_missing": 103360,
+            "end_station_missing": 107436,
+            "rows_with_quality_issues": 161835,
+            "duration_outliers": 563,
+            "distance_missing_pct": 0.1096613434808222
+        },
+        {
+            "source_month": "202506",
+            "trips": 678904,
+            "distance_missing": 988,
+            "start_station_missing": 150904,
+            "end_station_missing": 156772,
+            "rows_with_quality_issues": 232559,
+            "duration_outliers": 983,
+            "distance_missing_pct": 0.14552867563013328
+        }
+    ],
+    "behavior_model_version": "bkm_v1",
+    "spatial_model_version": "optics_v1",
+    "spatial_grid_sha256": "c3279de20562a8fba2861afe6800a7cd6377f62b6a4e6b673c6a246d337a0b3e",
+    "assignment_statistics": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "invalid_assignments": 0
+    },
+    "factorial_reconciliation": {
+        "reference_profiles": 23252,
+        "silver_profiles": 23252,
+        "represented_trips": 1552701,
+        "mismatched_profiles": 0,
+        "reference_sha256": "6b097abf6ad7ba425c9ed2c3efe99b4cb65bbf08e965899058c472e60c662bbd"
+    },
+    "stored_values_comparison": {
+        "compared_rows": 1552701,
+        "mismatched_rows": 0
+    },
+    "active_data_files": 48,
+    "active_data_bytes": 109207539,
+    "schema": {
+        "fields": [
+            {
+                "metadata": {},
+                "name": "grid_lat",
+                "nullable": true,
+                "type": "long"
+            },
+            {
+                "metadata": {},
+                "name": "grid_lng",
+                "nullable": true,
+                "type": "long"
+            },
+            {
+                "metadata": {},
+                "name": "ride_id",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "rideable_type",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "start_station_name",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "start_station_id",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "end_station_name",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "end_station_id",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "member_casual",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "source_month",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "source_file",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "source_sha256",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "ingested_at",
+                "nullable": true,
+                "type": "timestamp"
+            },
+            {
+                "metadata": {},
+                "name": "start_ts",
+                "nullable": true,
+                "type": "timestamp"
+            },
+            {
+                "metadata": {},
+                "name": "end_ts",
+                "nullable": true,
+                "type": "timestamp"
+            },
+            {
+                "metadata": {},
+                "name": "start_lat_num",
+                "nullable": true,
+                "type": "double"
+            },
+            {
+                "metadata": {},
+                "name": "start_lng_num",
+                "nullable": true,
+                "type": "double"
+            },
+            {
+                "metadata": {},
+                "name": "end_lat_num",
+                "nullable": true,
+                "type": "double"
+            },
+            {
+                "metadata": {},
+                "name": "end_lng_num",
+                "nullable": true,
+                "type": "double"
+            },
+            {
+                "metadata": {},
+                "name": "duration_min",
+                "nullable": true,
+                "type": "double"
+            },
+            {
+                "metadata": {},
+                "name": "distance_km",
+                "nullable": true,
+                "type": "double"
+            },
+            {
+                "metadata": {},
+                "name": "start_date",
+                "nullable": true,
+                "type": "date"
+            },
+            {
+                "metadata": {},
+                "name": "start_hour",
+                "nullable": true,
+                "type": "integer"
+            },
+            {
+                "metadata": {},
+                "name": "weekday",
+                "nullable": true,
+                "type": "integer"
+            },
+            {
+                "metadata": {},
+                "name": "is_weekend",
+                "nullable": true,
+                "type": "integer"
+            },
+            {
+                "metadata": {},
+                "name": "bronze_version",
+                "nullable": true,
+                "type": "long"
+            },
+            {
+                "metadata": {},
+                "name": "quality_rules_version",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "dq01_identifier",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq02_timestamp",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq03_duration",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq04_duration_outlier",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq05_start_station",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq06_end_station",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq07_start_coordinates",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq08_end_coordinates",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "dq10_categories",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {
+                    "ml_attr": {
+                        "num_vals": 3,
+                        "type": "nominal"
+                    }
+                },
+                "name": "behavior_cluster",
+                "nullable": true,
+                "type": "integer"
+            },
+            {
+                "metadata": {},
+                "name": "behavior_model_version",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "spatial_cluster",
+                "nullable": true,
+                "type": "integer"
+            },
+            {
+                "metadata": {},
+                "name": "spatial_model_version",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "dq09_segmentation",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "cliente",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "bicicleta",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "duracion",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "distancia",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "horario",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "tipo_dia",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "mes",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "zona",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "segmento_comportamiento",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "estaciones",
+                "nullable": true,
+                "type": "string"
+            },
+            {
+                "metadata": {},
+                "name": "distance_missing",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "duration_missing",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "has_quality_issue",
+                "nullable": true,
+                "type": "boolean"
+            },
+            {
+                "metadata": {},
+                "name": "quality_issue_count",
+                "nullable": true,
+                "type": "integer"
+            }
+        ],
+        "type": "struct"
+    },
+    "observed_distance_imputed": false,
+    "elapsed_seconds": 372.808116834
+}

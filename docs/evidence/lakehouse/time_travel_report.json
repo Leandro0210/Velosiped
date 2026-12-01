@@ -1,0 +1,57 @@
+{
+    "status": "passed",
+    "experimental_table": "artifacts/lakehouse/time_travel_demo",
+    "source_gold_version": 0,
+    "source_data": "Real monthly Gold KPI records",
+    "experiment_type": "Progressive historical publication",
+    "version_0": {
+        "rows": 9,
+        "represented_trips": 371341,
+        "months": 1
+    },
+    "version_1": {
+        "rows": 27,
+        "represented_trips": 1552701,
+        "months": 3
+    },
+    "additional_trips_represented": 1181360,
+    "sql_version_0_trips": 371341,
+    "sql_version_1_trips": 1552701,
+    "historical_snapshot_verified": true,
+    "latest_snapshot_verified": true,
+    "kpi_comparison_rows": 18,
+    "production_gold_modified": false,
+    "synthetic_records_added": false,
+    "vacuum_executed": false,
+    "history": [
+        {
+            "version": 0,
+            "timestamp": "2026-12-01 19:10:41",
+            "operation": "WRITE",
+            "operation_parameters": {
+                "mode": "ErrorIfExists",
+                "partitionBy": "[]"
+            },
+            "operation_metrics": {
+                "numOutputRows": "9",
+                "numOutputBytes": "3785",
+                "numFiles": "1"
+            }
+        },
+        {
+            "version": 1,
+            "timestamp": "2026-12-01 19:10:55.395000",
+            "operation": "WRITE",
+            "operation_parameters": {
+                "mode": "Append",
+                "partitionBy": "[]"
+            },
+            "operation_metrics": {
+                "numOutputRows": "18",
+                "numOutputBytes": "4012",
+                "numFiles": "1"
+            }
+        }
+    ],
+    "elapsed_seconds": 69.62871251599995
+}

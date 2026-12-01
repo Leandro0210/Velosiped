@@ -1,0 +1,85 @@
+{
+    "version": "dq_v1",
+    "rules": [
+        {
+            "id": "DQ01",
+            "name": "Integridad del identificador",
+            "severity": "critical",
+            "condition": "ride_id faltante o duplicado",
+            "action": "block_publication",
+            "expected_affected": 0
+        },
+        {
+            "id": "DQ02",
+            "name": "Validez temporal",
+            "severity": "high",
+            "condition": "Fecha de inicio o fin invalida",
+            "action": "preserve_and_flag",
+            "expected_affected": 0
+        },
+        {
+            "id": "DQ03",
+            "name": "Duracion positiva",
+            "severity": "high",
+            "condition": "Duracion menor o igual a cero",
+            "action": "preserve_and_flag",
+            "expected_affected": 0
+        },
+        {
+            "id": "DQ04",
+            "name": "Duracion atipica",
+            "severity": "medium",
+            "condition": "Duracion superior a 1440 minutos",
+            "action": "preserve_and_flag",
+            "expected_affected": 1846
+        },
+        {
+            "id": "DQ05",
+            "name": "Estacion de origen faltante",
+            "severity": "medium",
+            "condition": "Identificador de estacion de origen ausente",
+            "action": "preserve_and_flag",
+            "expected_affected": 325460
+        },
+        {
+            "id": "DQ06",
+            "name": "Estacion de destino faltante",
+            "severity": "medium",
+            "condition": "Identificador de estacion de destino ausente",
+            "action": "preserve_and_flag",
+            "expected_affected": 337843
+        },
+        {
+            "id": "DQ07",
+            "name": "Coordenadas de origen invalidas",
+            "severity": "high",
+            "condition": "Latitud o longitud de origen ausente o fuera de rango",
+            "action": "preserve_and_flag",
+            "expected_affected": 0
+        },
+        {
+            "id": "DQ08",
+            "name": "Coordenadas de destino invalidas",
+            "severity": "medium",
+            "condition": "Latitud o longitud de destino ausente o fuera de rango",
+            "action": "preserve_and_flag",
+            "expected_affected": 1828
+        },
+        {
+            "id": "DQ09",
+            "name": "Integridad de segmentacion",
+            "severity": "critical",
+            "condition": "Segmento espacial o de comportamiento ausente o invalido",
+            "action": "block_publication",
+            "expected_affected": 0
+        },
+        {
+            "id": "DQ10",
+            "name": "Validez de categorias",
+            "severity": "critical",
+            "condition": "Tipo de cliente o bicicleta desconocido",
+            "action": "block_publication",
+            "expected_affected": 0
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+[
+    {
+        "table": "bronze",
+        "version": 0,
+        "source": "data\\lakehouse\\bronze\\trips_raw\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\bronze\\00000000000000000000.json",
+        "sha256": "28c9efdf86b20998d2b8df47b571419f6734279cc1c878bd8baf61e9699ef61d"
+    },
+    {
+        "table": "silver",
+        "version": 0,
+        "source": "data\\lakehouse\\silver\\trips_clean\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\silver\\00000000000000000000.json",
+        "sha256": "9fce1bfde87d821855e866494e8663bc17ef18cb8dd43d55137521dcf2b9b7b8"
+    },
+    {
+        "table": "silver",
+        "version": 1,
+        "source": "data\\lakehouse\\silver\\trips_clean\\_delta_log\\00000000000000000001.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\silver\\00000000000000000001.json",
+        "sha256": "edada3788e947c73632cc37adc571988908046bd19879ed22d86b28e7a61f2ad"
+    },
+    {
+        "table": "gold_segment",
+        "version": 0,
+        "source": "data\\lakehouse\\gold\\demand_by_segment\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\gold_segment\\00000000000000000000.json",
+        "sha256": "cee7e81cdd98d199740c6fda1f7907877660146ed47419b4eac466b9292445cb"
+    },
+    {
+        "table": "gold_station",
+        "version": 0,
+        "source": "data\\lakehouse\\gold\\demand_by_station\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\gold_station\\00000000000000000000.json",
+        "sha256": "7c5da810b2960bcf964042f44903536e870452aab92247b14fcb2b1a20478784"
+    },
+    {
+        "table": "gold_kpis",
+        "version": 0,
+        "source": "data\\lakehouse\\gold\\business_kpis\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\gold_kpis\\00000000000000000000.json",
+        "sha256": "e0fd8d13b1adae5608ae4698a93732d44065b321e039e4ee1861806fc5083b52"
+    },
+    {
+        "table": "gold_quality",
+        "version": 0,
+        "source": "data\\lakehouse\\gold\\data_quality\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\gold_quality\\00000000000000000000.json",
+        "sha256": "95a666e457bdc0bc059cdc25017bdc976587dcbff52cbd9b7c403f9df4987ef3"
+    },
+    {
+        "table": "time_travel",
+        "version": 0,
+        "source": "artifacts\\lakehouse\\time_travel_demo\\_delta_log\\00000000000000000000.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\time_travel\\00000000000000000000.json",
+        "sha256": "2221b33152af67b3533870c9b02e2b4e14728b60c623e5a8a219d0156c769e8f"
+    },
+    {
+        "table": "time_travel",
+        "version": 1,
+        "source": "artifacts\\lakehouse\\time_travel_demo\\_delta_log\\00000000000000000001.json",
+        "evidence": "docs\\evidence\\lakehouse\\transactions\\time_travel\\00000000000000000001.json",
+        "sha256": "c86498f89f46b8ae5017664b083136f2bb3063938d0db64f038cd2c21eb7a660"
+    }
+]

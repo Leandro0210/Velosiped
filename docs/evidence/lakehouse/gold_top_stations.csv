@@ -1,0 +1,21 @@
+role,station_id,station_name,station_events
+destination,CHI01747,Streeter Dr & Grand Ave,9997
+destination,13022,Streeter Dr & Grand Ave,8149
+destination,KA1503000043,Kingsbury St & Kinzie St,6934
+destination,CHI00525,DuSable Lake Shore Dr & North Blvd,6194
+destination,CHI00374,DuSable Lake Shore Dr & Monroe St,5932
+destination,13300,DuSable Lake Shore Dr & Monroe St,5847
+destination,CHI00252,Michigan Ave & Oak St,5679
+destination,WL-012,Clinton St & Washington Blvd,5281
+destination,KA1503000071,University Ave & 57th St,5276
+destination,TA1305000032,Clinton St & Madison St,5109
+origin,CHI01747,Streeter Dr & Grand Ave,10070
+origin,13022,Streeter Dr & Grand Ave,8158
+origin,KA1503000043,Kingsbury St & Kinzie St,7052
+origin,13300,DuSable Lake Shore Dr & Monroe St,6099
+origin,CHI00374,DuSable Lake Shore Dr & Monroe St,6096
+origin,CHI00525,DuSable Lake Shore Dr & North Blvd,5975
+origin,CHI00252,Michigan Ave & Oak St,5747
+origin,KA1503000071,University Ave & 57th St,5286
+origin,WL-012,Clinton St & Washington Blvd,5243
+origin,TA1305000032,Clinton St & Madison St,4995

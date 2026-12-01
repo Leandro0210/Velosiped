@@ -1,0 +1,7 @@
+source_month,role,events,missing_station_events,known_stations
+202504,destination,371341,73635,1352
+202504,origin,371341,71196,1358
+202505,destination,502456,107436,1332
+202505,origin,502456,103360,1316
+202506,destination,678904,156772,1363
+202506,origin,678904,150904,1376
