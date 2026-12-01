@@ -15,9 +15,9 @@ ENV PYTHONDONTWRITEBYTECODE=1
 
 WORKDIR /workspace
 
-COPY requirements.txt .
+COPY requirements.txt requirements.lock.txt .
 
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.lock.txt -r requirements.txt
 
 COPY . .
 

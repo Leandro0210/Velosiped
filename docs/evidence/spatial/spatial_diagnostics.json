@@ -1,0 +1,286 @@
+{
+    "total_cells": 1498,
+    "represented_trips": 1552701,
+    "additional_dbscan_experiments": 30,
+    "selection_criteria": {
+        "minimum_clusters": 2,
+        "maximum_noise_trips_pct": 30,
+        "maximum_largest_cluster_trips_pct": 95,
+        "ranking": [
+            "silhouette_desc",
+            "noise_trips_pct_asc",
+            "davies_bouldin_asc"
+        ]
+    },
+    "eligible_configurations": 7,
+    "dbscan_candidate": {
+        "clusters": 31.0,
+        "cells": 1498.0,
+        "noise_cells": 895.0,
+        "noise_trips": 215881.0,
+        "noise_cells_pct": 59.74632843791722,
+        "noise_trips_pct": 13.903578345090265,
+        "silhouette": 0.14446853132885787,
+        "davies_bouldin": 0.7866107671881151,
+        "min_samples": 8.0,
+        "epsilon_km": 0.75,
+        "fit_seconds": 0.013505733000002351,
+        "largest_cluster_trips_pct": 72.44723871498763
+    },
+    "candidate_profiles": [
+        {
+            "cluster": -1,
+            "cells": 895,
+            "trips": 215881,
+            "trips_pct": 13.903578345090265
+        },
+        {
+            "cluster": 0,
+            "cells": 8,
+            "trips": 178,
+            "trips_pct": 0.011463894207577634
+        },
+        {
+            "cluster": 1,
+            "cells": 10,
+            "trips": 172,
+            "trips_pct": 0.011077470807322208
+        },
+        {
+            "cluster": 2,
+            "cells": 8,
+            "trips": 83,
+            "trips_pct": 0.005345523703533391
+        },
+        {
+            "cluster": 3,
+            "cells": 34,
+            "trips": 814,
+            "trips_pct": 0.05242477463465278
+        },
+        {
+            "cluster": 4,
+            "cells": 29,
+            "trips": 62498,
+            "trips_pct": 4.025114944860601
+        },
+        {
+            "cluster": 5,
+            "cells": 8,
+            "trips": 118,
+            "trips_pct": 0.007599660205023376
+        },
+        {
+            "cluster": 6,
+            "cells": 8,
+            "trips": 425,
+            "trips_pct": 0.027371657518092667
+        },
+        {
+            "cluster": 7,
+            "cells": 8,
+            "trips": 310,
+            "trips_pct": 0.019965209013197004
+        },
+        {
+            "cluster": 8,
+            "cells": 7,
+            "trips": 426,
+            "trips_pct": 0.02743606141813524
+        },
+        {
+            "cluster": 9,
+            "cells": 16,
+            "trips": 665,
+            "trips_pct": 0.0428285935283097
+        },
+        {
+            "cluster": 10,
+            "cells": 8,
+            "trips": 799,
+            "trips_pct": 0.05145871613401422
+        },
+        {
+            "cluster": 11,
+            "cells": 32,
+            "trips": 2639,
+            "trips_pct": 0.1699618922123448
+        },
+        {
+            "cluster": 12,
+            "cells": 8,
+            "trips": 6626,
+            "trips_pct": 0.4267402416820753
+        },
+        {
+            "cluster": 13,
+            "cells": 222,
+            "trips": 1124889,
+            "trips_pct": 72.44723871498763
+        },
+        {
+            "cluster": 14,
+            "cells": 8,
+            "trips": 2068,
+            "trips_pct": 0.1331872652880368
+        },
+        {
+            "cluster": 15,
+            "cells": 8,
+            "trips": 455,
+            "trips_pct": 0.029303774519369795
+        },
+        {
+            "cluster": 16,
+            "cells": 32,
+            "trips": 92193,
+            "trips_pct": 5.937588756624746
+        },
+        {
+            "cluster": 17,
+            "cells": 8,
+            "trips": 137,
+            "trips_pct": 0.008823334305832223
+        },
+        {
+            "cluster": 18,
+            "cells": 8,
+            "trips": 462,
+            "trips_pct": 0.029754601819667794
+        },
+        {
+            "cluster": 19,
+            "cells": 5,
+            "trips": 10297,
+            "trips_pct": 0.6631669587383534
+        },
+        {
+            "cluster": 20,
+            "cells": 10,
+            "trips": 324,
+            "trips_pct": 0.020866863613793
+        },
+        {
+            "cluster": 21,
+            "cells": 15,
+            "trips": 982,
+            "trips_pct": 0.0632446298418047
+        },
+        {
+            "cluster": 22,
+            "cells": 8,
+            "trips": 6609,
+            "trips_pct": 0.4256453753813516
+        },
+        {
+            "cluster": 23,
+            "cells": 6,
+            "trips": 191,
+            "trips_pct": 0.012301144908131056
+        },
+        {
+            "cluster": 24,
+            "cells": 12,
+            "trips": 2863,
+            "trips_pct": 0.1843883658218807
+        },
+        {
+            "cluster": 25,
+            "cells": 7,
+            "trips": 4178,
+            "trips_pct": 0.26907949437786155
+        },
+        {
+            "cluster": 26,
+            "cells": 23,
+            "trips": 2370,
+            "trips_pct": 0.15263724310089322
+        },
+        {
+            "cluster": 27,
+            "cells": 5,
+            "trips": 989,
+            "trips_pct": 0.06369545714210269
+        },
+        {
+            "cluster": 28,
+            "cells": 16,
+            "trips": 441,
+            "trips_pct": 0.0284021199187738
+        },
+        {
+            "cluster": 29,
+            "cells": 10,
+            "trips": 464,
+            "trips_pct": 0.029883409619752933
+        },
+        {
+            "cluster": 30,
+            "cells": 16,
+            "trips": 11155,
+            "trips_pct": 0.7184255049748792
+        }
+    ],
+    "optics_density_profiles": [
+        {
+            "optics_cluster": -1,
+            "cells": 1122,
+            "trips": 356055,
+            "median_reachability_km": 0.8278969858,
+            "median_core_distance_km": 0.9972572716,
+            "median_trips_per_cell": 29.0,
+            "mean_trips_per_cell": 317.3395721925,
+            "trips_pct": 22.9313306297
+        },
+        {
+            "optics_cluster": 0,
+            "cells": 33,
+            "trips": 1012,
+            "median_reachability_km": 0.8278969858,
+            "median_core_distance_km": 0.9972572716,
+            "median_trips_per_cell": 20.0,
+            "mean_trips_per_cell": 30.6666666667,
+            "trips_pct": 0.0651767468
+        },
+        {
+            "optics_cluster": 1,
+            "cells": 51,
+            "trips": 1216,
+            "median_reachability_km": 0.6931536637,
+            "median_core_distance_km": 0.8278969858,
+            "median_trips_per_cell": 16.0,
+            "mean_trips_per_cell": 23.8431372549,
+            "trips_pct": 0.0783151425
+        },
+        {
+            "optics_cluster": 2,
+            "cells": 33,
+            "trips": 62830,
+            "median_reachability_km": 0.6931536637,
+            "median_core_distance_km": 0.8278969858,
+            "median_trips_per_cell": 821.0,
+            "mean_trips_per_cell": 1903.9393939394,
+            "trips_pct": 4.0464970397
+        },
+        {
+            "optics_cluster": 3,
+            "cells": 226,
+            "trips": 1128557,
+            "median_reachability_km": 0.6931536637,
+            "median_core_distance_km": 0.6931536637,
+            "median_trips_per_cell": 3121.0,
+            "mean_trips_per_cell": 4993.6150442478,
+            "trips_pct": 72.6834722203
+        },
+        {
+            "optics_cluster": 4,
+            "cells": 33,
+            "trips": 3031,
+            "median_reachability_km": 0.6931536637,
+            "median_core_distance_km": 0.8278969858,
+            "median_trips_per_cell": 42.0,
+            "mean_trips_per_cell": 91.8484848485,
+            "trips_pct": 0.195208221
+        }
+    ]
+}

@@ -44,7 +44,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 
 - [x] Configuración inicial.
 - [x] Ingesta y exploración de datos.
-- [ ] Clustering espacial.
+- [x] Clustering espacial.
 - [ ] Clustering escalable.
 - [ ] ACM y AFM.
 - [ ] Interpretación de negocio.
@@ -106,3 +106,53 @@ docker compose run --rm analytics python -m pytest tests/test_eda_artifacts.py -
 - Investigar las duraciones extremas antes de aplicar filtros.
 - No confundir viajes con usuarios individuales.
 - No interpretar asociaciones como relaciones causales.
+
+
+## Clustering espacial
+
+Se compararon K-Means, DBSCAN y OPTICS mediante
+59 experimentos reproducibles.
+
+| Indicador | Resultado |
+|---|---:|
+| Celdas geográficas | 1.498 |
+| Viajes representados | 1.552.701 |
+| Experimentos K-Means | 11 |
+| Experimentos DBSCAN | 39 |
+| Experimentos OPTICS | 9 |
+| Gráficos generados | 9 |
+| Pruebas acumuladas aprobadas | 24 |
+
+### Segmentación espacial
+
+OPTICS se seleccionó como herramienta exploratoria
+para identificar cinco núcleos espaciales y una
+categoría de movilidad dispersa.
+
+### Reproducción
+
+Ejecutar desde la raíz del repositorio, después
+de completar el análisis exploratorio:
+
+```bash
+docker compose build
+docker compose run --rm analytics python src/segmentation/build_spatial_notebook.py
+docker compose run --rm analytics jupyter nbconvert --to notebook --execute notebooks/02_spatial_clustering.ipynb --output 02_spatial_clustering.executed.ipynb --output-dir artifacts/spatial --ExecutePreprocessor.timeout=600
+docker compose run --rm analytics jupyter nbconvert --to html artifacts/spatial/02_spatial_clustering.executed.ipynb
+docker compose run --rm analytics python -m pytest tests/ -v
+```
+
+### Evidencias
+
+- [Metodología espacial](docs/evidence/spatial/README.md)
+- [Notebook ejecutado](docs/evidence/spatial/02_spatial_clustering.executed.ipynb)
+- [Resultados de clustering](docs/evidence/spatial/spatial_report.json)
+- [Diagnósticos adicionales](docs/evidence/spatial/spatial_diagnostics.json)
+- [Perfiles de negocio](docs/evidence/spatial/business_spatial_profiles.csv)
+- [Gráficos](docs/evidence/spatial/figures/)
+- [Pruebas automatizadas](docs/evidence/spatial/test_results.txt)
+
+### Reproducibilidad del entorno
+
+Docker instala las dependencias directas y las versiones
+registradas en requirements.lock.txt.
