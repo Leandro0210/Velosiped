@@ -1,0 +1,67 @@
+{
+    "status": "passed",
+    "source_versions": {
+        "dim_estacion": 0,
+        "dim_tiempo": 1,
+        "dim_usuario": 0,
+        "dim_segmento": 2,
+        "fact_viajes": 0
+    },
+    "cohort_trips": 91985,
+    "cohort_events": 183970,
+    "cohort_statistics": {
+        "station_rows": 651,
+        "known_stations": 650,
+        "departures": 91985,
+        "arrivals": 91985,
+        "unknown_departures": 16091,
+        "unknown_arrivals": 19732,
+        "known_departures": 75894,
+        "known_arrivals": 72253
+    },
+    "network_statistics": {
+        "station_rows": 1151,
+        "known_stations": 1150,
+        "departures": 140906,
+        "arrivals": 138475,
+        "unknown_departures": 28261,
+        "unknown_arrivals": 32387,
+        "known_departures": 112645,
+        "known_arrivals": 106088
+    },
+    "cohort_silver_validation": {
+        "rows_compared": 651,
+        "mismatched_rows": 0
+    },
+    "network_silver_validation": {
+        "rows_compared": 1151,
+        "mismatched_rows": 0
+    },
+    "priority_candidates": 10,
+    "candidate_departures": 10696,
+    "top_outflow_stations": 10,
+    "top_inflow_stations": 10,
+    "queries_executed": 2,
+    "ranking_method": "Observed Dice departures",
+    "network_event_time_basis": "Actual departure and arrival timestamps",
+    "inventory_available": false,
+    "confirmed_stockout": false,
+    "redistribution_benefit_verified": false,
+    "delta_tables_modified": false,
+    "executions": [
+        {
+            "query": "06_dice_stations.sql",
+            "rows": 651,
+            "elapsed_seconds": 3.2876072639999734,
+            "sql_sha256": "e4a7a47e50454a5d4216e20161b7967c7b5d3320bd3a9911351e5c76a3f0eb30",
+            "output": "06_dice_stations.csv"
+        },
+        {
+            "query": "07_station_temporal_balance.sql",
+            "rows": 1151,
+            "elapsed_seconds": 5.913829874000015,
+            "sql_sha256": "c374839919d03beeeddce57c394c0d288f59f561b5e784c7afdb473e43b88b97",
+            "output": "07_station_temporal_balance.csv"
+        }
+    ]
+}

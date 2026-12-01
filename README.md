@@ -50,7 +50,7 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] Interpretación de negocio.
 - [x] Lakehouse Medallion.
 - [x] Modelo dimensional.
-- [ ] Consultas OLAP.
+- [x] Consultas OLAP.
 - [ ] Dashboard gerencial.
 - [ ] Arquitectura de referencia.
 - [ ] Gobierno de datos.
@@ -378,3 +378,47 @@ y Delta Lake, con cuatro dimensiones y una tabla de hechos.
 - [Reconciliacion Gold](docs/evidence/warehouse/gold_reconciliation_report.json)
 - [Transacciones Delta](docs/evidence/warehouse/transactions/)
 - [Pruebas automatizadas](docs/evidence/warehouse/test_results.txt)
+
+
+## Analisis multidimensional OLAP
+
+Se implementaron operaciones Roll-up, Drill-down,
+Slice y Dice sobre el esquema estrella de Velosiped.
+
+El analisis permite identificar periodos de alta demanda,
+zonas prioritarias y estaciones candidatas para evaluar
+la redistribucion de bicicletas.
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes analizados | 1.552.701 |
+| Operaciones OLAP | 4 |
+| Consultas SQL ejecutadas | 7 |
+| Viajes iniciados en junio | 678.699 |
+| Dia de mayor demanda | 28/06/2025 |
+| Viajes del dia maximo | 31.913 |
+| Hora de mayor demanda acumulada | 17:00 |
+| Viajes acumulados a las 17:00 | 69.573 |
+| Viajes Slice C3 | 502.105 |
+| Viajes Dice | 91.985 |
+| Combinaciones Dice | 24 |
+| Estaciones candidatas | 10 |
+| Filas reconciliadas | 2.639 |
+| Discrepancias en validacion | 0 |
+| Pruebas acumuladas aprobadas | 109 |
+
+### Evidencias OLAP
+
+- [Documentacion y reproduccion](docs/evidence/olap/README.md)
+- [Consultas SQL](sql/olap/)
+- [Notebook ejecutado](docs/evidence/olap/08_olap_analysis.executed.ipynb)
+- [Reporte OLAP](docs/evidence/olap/olap_report.json)
+- [Validacion independiente](docs/evidence/olap/olap_independent_validation.json)
+- [Analisis de estaciones](docs/evidence/olap/station_analysis_report.json)
+- [Estaciones prioritarias](docs/evidence/olap/station_priority_candidates.csv)
+- [Visualizaciones](docs/evidence/olap/figures/)
+- [Manifiesto de evidencias](docs/evidence/olap/manifest.json)
+- [Pruebas automatizadas](docs/evidence/olap/test_results.txt)
+
+Las recomendaciones operativas requieren validacion
+adicional de inventario y capacidad de estaciones.

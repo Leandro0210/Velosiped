@@ -1,0 +1,652 @@
+estacion_sk,station_id,station_name,station_missing,departures,arrivals,total_events,cohort_net_flow
+0,,Estacion desconocida,True,16091,19732,35823,3641
+2283,CHI01747,Streeter Dr & Grand Ave,False,1675,1411,3086,-264
+1271,CHI00299,Kingsbury St & Kinzie St,False,1237,871,2108,-366
+1480,CHI00509,Clinton St & Washington Blvd,False,1151,879,2030,-272
+1469,CHI00498,Canal St & Madison St,False,1061,832,1893,-229
+1224,CHI00252,Michigan Ave & Oak St,False,1015,836,1851,-179
+1420,CHI00449,Franklin St & Monroe St,False,957,95,1052,-862
+1345,CHI00374,DuSable Lake Shore Dr & Monroe St,False,940,860,1800,-80
+1205,CHI00233,Clinton St & Madison St,False,927,630,1557,-297
+2279,CHI01743,Canal St & Adams St,False,874,615,1489,-259
+1958,CHI01091,Clinton St & Jackson Blvd,False,859,562,1421,-297
+1225,CHI00253,Daley Center Plaza,False,856,272,1128,-584
+1496,CHI00525,DuSable Lake Shore Dr & North Blvd,False,853,999,1852,146
+2278,CHI01742,Millennium Park,False,825,555,1380,-270
+1391,CHI00420,Theater on the Lake,False,791,600,1391,-191
+1253,CHI00281,Clark St & Elm St,False,782,934,1716,152
+2246,CHI01677,Michigan Ave & Washington St,False,775,477,1252,-298
+1217,CHI00245,Larrabee St & Kingsbury St,False,743,239,982,-504
+1303,CHI00332,Wells St & Hubbard St,False,697,418,1115,-279
+1511,CHI00540,Wells St & Elm St,False,691,752,1443,61
+1502,CHI00531,Dusable Harbor,False,683,608,1291,-75
+2416,CHI01880,Halsted St & Fulton St,False,674,488,1162,-186
+1329,CHI00358,LaSalle St & Illinois St,False,655,407,1062,-248
+1266,CHI00294,Wells St & Huron St,False,648,452,1100,-196
+1524,CHI00553,Michigan Ave & Lake St,False,644,292,936,-352
+2581,CHI02050,Franklin St & Jackson Blvd,False,638,183,821,-455
+1338,CHI00367,Orleans St & Merchandise Mart Plaza,False,637,237,874,-400
+1376,CHI00405,Dearborn St & Monroe St,False,625,151,776,-474
+1712,CHI00761,Clark St & Lake St,False,615,269,884,-346
+1367,CHI00396,Wells St & Concord Ln,False,613,543,1156,-70
+1285,CHI00313,Wabash Ave & Grand Ave,False,607,496,1103,-111
+1488,CHI00517,Desplaines St & Kinzie St,False,600,438,1038,-162
+1301,CHI00330,McClurg Ct & Ohio St,False,599,595,1194,-4
+1267,CHI00295,Dearborn St & Erie St,False,586,552,1138,-34
+1464,CHI00493,DuSable Lake Shore Dr & Diversey Pkwy,False,579,527,1106,-52
+2308,CHI01772,State St & Chicago Ave,False,572,526,1098,-46
+2561,CHI02028,Kingsbury St & Erie St,False,570,518,1088,-52
+1445,CHI00474,Clark St & Armitage Ave,False,563,603,1166,40
+1347,CHI00376,Franklin St & Lake St,False,558,188,746,-370
+2280,CHI01744,St. Clair St & Erie St,False,557,214,771,-343
+1384,CHI00413,Clark St & Lincoln Ave,False,549,567,1116,18
+1278,CHI00306,Dearborn Pkwy & Delaware Pl,False,544,536,1080,-8
+2282,CHI01746,Clinton St & Lake St,False,542,302,844,-240
+1421,CHI00450,Indiana Ave & Roosevelt Rd,False,529,568,1097,39
+1238,CHI00266,Wells St & Randolph St,False,509,167,676,-342
+1451,CHI00480,DuSable Lake Shore Dr & Belmont Ave,False,502,466,968,-36
+1251,CHI00279,New St & Illinois St,False,493,525,1018,32
+1318,CHI00347,Green St & Madison St,False,490,471,961,-19
+1492,CHI00521,Canal St & Jackson Blvd,False,486,201,687,-285
+1316,CHI00345,Columbus Dr & Randolph St,False,483,360,843,-123
+1223,CHI00251,State St & Randolph St,False,480,258,738,-222
+1440,CHI00469,Lakeview Ave & Fullerton Pkwy,False,475,436,911,-39
+1227,CHI00255,DuSable Lake Shore Dr & Wellington Ave,False,465,408,873,-57
+1260,CHI00288,State St & Kinzie St,False,456,210,666,-246
+1197,CHI00225,Sheffield Ave & Fullerton Ave,False,436,282,718,-154
+1495,CHI00524,Wabash Ave & Roosevelt Rd,False,427,432,859,5
+1993,CHI01161,Halsted St & Clybourn Ave,False,406,407,813,1
+1354,CHI00383,Field Blvd & South Water St,False,405,326,731,-79
+1619,CHI00648,Franklin St & Illinois St,False,405,307,712,-98
+1339,CHI00368,Rush St & Superior St,False,400,305,705,-95
+1389,CHI00418,Mies van der Rohe Way & Chestnut St,False,398,316,714,-82
+1576,CHI00605,Fairbanks Ct & Grand Ave,False,396,368,764,-28
+1418,CHI00447,LaSalle St & Jackson Blvd,False,391,151,542,-240
+2311,CHI01775,Federal St & Polk St,False,389,386,775,-3
+1390,CHI00419,McClurg Ct & Erie St,False,386,211,597,-175
+1433,CHI00462,Clark St & Schiller St,False,386,520,906,134
+1813,CHI00878,Morgan St & Lake St*,False,384,239,623,-145
+2286,CHI01750,Milwaukee Ave & Grand Ave,False,384,308,692,-76
+1361,CHI00390,Broadway & Barry Ave,False,373,410,783,37
+1324,CHI00353,Wilton Ave & Belmont Ave,False,366,352,718,-14
+1259,CHI00287,Clark St & Wrightwood Ave,False,363,335,698,-28
+1214,CHI00242,Sangamon St & Lake St,False,356,214,570,-142
+1504,CHI00533,Shedd Aquarium,False,354,331,685,-23
+1508,CHI00537,Rush St & Cedar St,False,354,336,690,-18
+1213,CHI00241,Sedgwick St & Huron St,False,350,224,574,-126
+1373,CHI00402,Peoria St & Jackson Blvd,False,347,271,618,-76
+1409,CHI00438,Dearborn St & Adams St,False,345,139,484,-206
+2281,CHI01745,Franklin St & Chicago Ave,False,341,264,605,-77
+1489,CHI00518,Desplaines St & Jackson Blvd,False,336,182,518,-154
+1994,CHI01163,Michigan Ave & 8th St,False,336,394,730,58
+1727,CHI00786,Wabash Ave & Adams St,False,335,155,490,-180
+1369,CHI00398,Canal St & Monroe St,False,326,151,477,-175
+1232,CHI00260,Wells St & Walton St,False,324,387,711,63
+1526,CHI00555,Rush St & Hubbard St,False,319,144,463,-175
+1423,CHI00452,Michigan Ave & Jackson Blvd,False,316,235,551,-81
+1387,CHI00416,Wabash Ave & Wacker Pl,False,314,169,483,-145
+1425,CHI00454,Larrabee St & Webster Ave,False,310,383,693,73
+2451,CHI01915,Michigan Ave & Madison St,False,309,130,439,-179
+1465,CHI00494,Lincoln Ave & Fullerton Ave,False,307,337,644,30
+1704,CHI00750,Orleans St & Hubbard St,False,307,190,497,-117
+1493,CHI00522,Stockton Dr & Wrightwood Ave,False,305,282,587,-23
+1791,CHI00855,N Green St & W Lake St,False,303,160,463,-143
+1611,CHI00640,LaSalle Dr & Huron St,False,301,242,543,-59
+1364,CHI00393,Wells St & Evergreen Ave,False,298,380,678,82
+1356,CHI00385,Clark St & Drummond Pl,False,293,284,577,-9
+2558,CHI02025,Buckingham Fountain,False,293,288,581,-5
+1247,CHI00275,Ogden Ave & Chicago Ave,False,291,289,580,-2
+1377,CHI00406,Aberdeen St & Jackson Blvd,False,290,265,555,-25
+1454,CHI00483,Cityfront Plaza Dr & Pioneer Ct,False,290,221,511,-69
+1401,CHI00430,Broadway & Cornelia Ave,False,289,379,668,90
+1515,CHI00544,Ritchie Ct & Banks St,False,289,329,618,40
+1229,CHI00257,Sedgwick St & North Ave,False,288,319,607,31
+1419,CHI00448,Wabash Ave & 9th St,False,282,324,606,42
+1322,CHI00351,Clark St & Chicago Ave,False,281,281,562,0
+1424,CHI00453,Franklin St & Adams St,False,274,170,444,-104
+1403,CHI00432,Stetson Ave & South Water St,False,272,162,434,-110
+1675,CHI00715,Aberdeen St & Randolph St,False,271,159,430,-112
+1188,CHI00216,Clark St & Ida B Wells Dr,False,264,178,442,-86
+1252,CHI00280,Elizabeth St & Fulton St,False,264,93,357,-171
+1458,CHI00487,Sedgwick St & Webster Ave,False,258,269,527,11
+1724,CHI00781,Financial Pl & Ida B Wells Dr,False,258,193,451,-65
+2323,CHI01787,Wacker Dr & Washington St,False,255,90,345,-165
+1313,CHI00342,Michigan Ave & 14th St,False,248,298,546,50
+1441,CHI00470,Mies van der Rohe Way & Chicago Ave,False,248,210,458,-38
+2556,CHI02023,Sheffield Ave & Kingsbury St,False,245,202,447,-43
+1546,CHI00575,Larrabee St & Division St,False,244,187,431,-57
+2524,CHI01988,Green St & Randolph St*,False,243,201,444,-42
+2158,CHI01542,Clinton St & Tilden St,False,241,84,325,-157
+2287,CHI01751,Michigan Ave & Pearson St,False,241,145,386,-96
+1325,CHI00354,Pine Grove Ave & Waveland Ave,False,240,322,562,82
+2555,CHI02022,Bissell St & Armitage Ave*,False,240,273,513,33
+2439,CHI01903,Elizabeth St & Randolph St,False,239,175,414,-64
+1597,CHI00626,Lincoln Park Conservatory,False,236,286,522,50
+1211,CHI00239,Broadway & Belmont Ave,False,231,226,457,-5
+1218,CHI00246,State St & Van Buren St,False,231,117,348,-114
+1348,CHI00377,Clark St & Wellington Ave,False,230,254,484,24
+1475,CHI00504,Halsted St & Wrightwood Ave,False,229,282,511,53
+2285,CHI01749,Field Museum,False,229,174,403,-55
+1246,CHI00274,Sheffield Ave & Wellington Ave,False,222,230,452,8
+1410,CHI00439,Sangamon St & Washington Blvd,False,222,184,406,-38
+2237,CHI01666,LaSalle St & Washington St,False,222,62,284,-160
+1350,CHI00379,Green St & Washington Blvd,False,216,170,386,-46
+1330,CHI00359,Halsted St & Polk St,False,214,108,322,-106
+2351,CHI01815,Wacker Dr & Washington St Corral,False,214,14,228,-200
+1341,CHI00370,Desplaines St & Randolph St,False,213,118,331,-95
+1478,CHI00507,Sheffield Ave & Webster Ave,False,212,285,497,73
+1663,CHI00701,Larrabee St & Oak St,False,211,126,337,-85
+1212,CHI00240,Dayton St & North Ave,False,208,216,424,8
+1343,CHI00372,Morgan St & Polk St,False,207,101,308,-106
+1577,CHI00606,Wells St & Polk St,False,207,267,474,60
+1444,CHI00473,Halsted St & Roscoe St,False,206,275,481,69
+1263,CHI00291,Halsted St & Dickens Ave,False,202,221,423,19
+1467,CHI00496,Broadway & Waveland Ave,False,202,267,469,65
+2040,CHI01251,Orleans St & Chestnut St (NEXT Apts),False,202,203,405,1
+1258,CHI00286,Carpenter St & Huron St,False,201,208,409,7
+2464,CHI01928,Wells St & Institute Pl,False,201,175,376,-26
+1415,CHI00444,Clark St & North Ave,False,194,312,506,118
+1215,CHI00243,Michigan Ave & 18th St,False,191,219,410,28
+1298,CHI00327,Burling St & Diversey Pkwy,False,189,248,437,59
+1422,CHI00451,LaSalle St & Adams St,False,189,52,241,-137
+1660,CHI00697,Fairbanks St & Superior St,False,183,108,291,-75
+1201,CHI00229,Ogden Ave & Race Ave,False,181,210,391,29
+1222,CHI00250,Michigan Ave & Ida B Wells Dr,False,180,140,320,-40
+1641,CHI00674,Clark St & Newport St,False,179,274,453,95
+1198,CHI00226,Wilton Ave & Diversey Pkwy,False,178,209,387,31
+1479,CHI00508,Ravenswood Ave & Lawrence Ave,False,177,103,280,-74
+1484,CHI00513,Jefferson St & Monroe St,False,177,87,264,-90
+1269,CHI00297,Larrabee St & North Ave,False,172,210,382,38
+1412,CHI00441,Larrabee St & Armitage Ave,False,172,220,392,48
+1378,CHI00407,Halsted St & Willow St,False,167,245,412,78
+1408,CHI00437,Halsted St & Maxwell St,False,167,160,327,-7
+2284,CHI01748,900 W Harrison St,False,167,52,219,-115
+1276,CHI00304,Sheridan Rd & Irving Park Rd,False,166,133,299,-33
+1293,CHI00321,Aberdeen St & Monroe St,False,166,181,347,15
+1453,CHI00482,Pine Grove Ave & Irving Park Rd,False,166,229,395,63
+2570,CHI02039,Calumet Ave & 18th St,False,166,175,341,9
+1436,CHI00465,Sheffield Ave & Wrightwood Ave,False,165,340,505,175
+1559,CHI00588,Streeter Dr/Grand Ave,False,165,144,309,-21
+2156,CHI01540,Wells St & Randolph St Corral,False,165,11,176,-154
+1245,CHI00273,Racine Ave & Fullerton Ave,False,162,187,349,25
+1282,CHI00310,Sheffield Ave & Waveland Ave,False,161,182,343,21
+2292,CHI01756,LaSalle St & Washington St Corral N,False,159,24,183,-135
+1294,CHI00322,May St & Taylor St,False,158,156,314,-2
+1426,CHI00455,Clarendon Ave & Gordon Ter,False,158,189,347,31
+2310,CHI01774,State St & Harrison St,False,158,153,311,-5
+1392,CHI00421,Clifton Ave & Armitage Ave,False,157,235,392,78
+1953,CHI01076,Dearborn St & Van Buren St,False,152,100,252,-52
+1243,CHI00271,State St & Pearson St,False,150,180,330,30
+1236,CHI00264,Sheffield Ave & Willow St,False,139,223,362,84
+1578,CHI00607,McCormick Place,False,139,53,192,-86
+1583,CHI00612,Delano Ct & Roosevelt Rd,False,135,109,244,-26
+1747,CHI00808,N Carpenter St & W Lake St,False,128,36,164,-92
+1366,CHI00395,Clarendon Ave & Junior Ter,False,125,186,311,61
+1732,CHI00791,Racine Ave & Washington Blvd,False,125,111,236,-14
+2159,CHI01543,Franklin St & Adams St Corral,False,119,8,127,-111
+1234,CHI00262,Larrabee St & Menomonee St,False,117,187,304,70
+1244,CHI00272,Broadway & Wilson Ave,False,117,92,209,-25
+1315,CHI00344,Clybourn Ave & Division St,False,116,115,231,-1
+1395,CHI00424,Halsted St & 18th St,False,115,92,207,-23
+1447,CHI00476,Broadway & Sheridan Rd,False,115,217,332,102
+1235,CHI00263,Orleans St & Elm St,False,112,161,273,49
+1335,CHI00364,Halsted St & Roosevelt Rd,False,111,39,150,-72
+1307,CHI00336,Southport Ave & Waveland Ave,False,110,250,360,140
+1468,CHI00497,Clinton St & Roosevelt Rd,False,107,119,226,12
+1531,CHI00560,Calumet Ave & 21st St,False,106,107,213,1
+1575,CHI00604,Wabash Ave & 16th St,False,104,202,306,98
+1292,CHI00320,Racine Ave & Randolph St,False,103,84,187,-19
+1892,CHI00964,Dearborn St & Adams St Corral,False,103,10,113,-93
+1206,CHI00234,Southport Ave & Roscoe St,False,102,180,282,78
+1382,CHI00411,Racine Ave & Belmont Ave,False,102,182,284,80
+1677,CHI00718,Cherry Ave & Blackhawk St,False,102,24,126,-78
+1237,CHI00265,Racine Ave & Congress Pkwy,False,97,58,155,-39
+1360,CHI00389,Throop St & Taylor St,False,95,96,191,1
+1249,CHI00277,Racine Ave & 18th St,False,94,76,170,-18
+2582,CHI02052,Wilton Ave & Diversey Pkwy*,False,94,77,171,-17
+1207,CHI00235,Clinton St & 18th St,False,92,49,141,-43
+1460,CHI00489,Canal St & Harrison St,False,91,31,122,-60
+2543,CHI02007,Hampden Ct & Diversey Ave,False,91,95,186,4
+1208,CHI00236,Southport Ave & Wellington Ave,False,90,170,260,80
+1262,CHI00290,Sheridan Rd & Montrose Ave,False,90,123,213,33
+1450,CHI00479,Morgan St & 18th St,False,89,119,208,30
+2312,CHI01776,Clark St & 9th St (AMLI),False,86,95,181,9
+1275,CHI00303,Sedgwick St & Schiller St,False,85,166,251,81
+1503,CHI00532,Canal St & Taylor St,False,85,79,164,-6
+1233,CHI00261,Morgan Ave & 14th Pl,False,80,124,204,44
+1286,CHI00314,Cannon Dr & Fullerton Ave,False,79,79,158,0
+1774,CHI00836,W Armitage Ave & N Sheffield Ave,False,79,93,172,14
+1891,CHI00963,LaSalle St & Adams St Corral,False,79,10,89,-69
+1257,CHI00285,Lincoln Ave & Diversey Pkwy,False,78,175,253,97
+1588,CHI00617,Marine Dr & Ainslie St,False,76,73,149,-3
+1439,CHI00468,Sheridan Rd & Buena Ave,False,72,99,171,27
+1889,CHI00961,LaSalle St & Jackson Blvd Corral,False,72,7,79,-65
+1310,CHI00339,Southport Ave & Wrightwood Ave,False,71,236,307,165
+1603,CHI00632,Halsted St & North Branch St,False,70,24,94,-46
+1256,CHI00284,May St & Cullerton St,False,59,32,91,-27
+1306,CHI00335,Southport Ave & Belmont Ave,False,59,161,220,102
+1466,CHI00495,Clark St & Winnemac Ave,False,59,155,214,96
+1592,CHI00621,Wabash Ave & Cermak Rd,False,58,40,98,-18
+1725,CHI00782,Wells St & 19th St,False,58,49,107,-9
+1295,CHI00323,Halsted St & 21st St,False,57,27,84,-30
+2373,CHI01837,Lincoln Ave & Roscoe St*,False,57,130,187,73
+1336,CHI00365,Clarendon Ave & Leland Ave,False,56,84,140,28
+1353,CHI00382,Greenview Ave & Diversey Pkwy,False,55,132,187,77
+1448,CHI00477,Lincoln Ave & Melrose St,False,54,117,171,63
+2414,CHI01878,Clark/Eddy,False,53,72,125,19
+2584,CHI02054,Sheffield Ave & Addison St,False,53,54,107,1
+1477,CHI00506,Racine Ave & Wrightwood Ave,False,52,151,203,99
+2586,CHI02056,Aberdeen St & Carroll Ave,False,51,42,93,-9
+1273,CHI00301,Clark St & Grace St,False,48,113,161,65
+1642,CHI00676,State St & 19th St,False,48,70,118,22
+1352,CHI00381,Damen Ave & Leland Ave,False,47,39,86,-8
+1452,CHI00481,Southport Ave & Irving Park Rd,False,45,97,142,52
+1379,CHI00408,Ashland Ave & Wellington Ave,False,43,89,132,46
+1745,CHI00806,W Washington Blvd & N Peoria St,False,42,22,64,-20
+2585,CHI02055,Wilton Ave & Addison St,False,42,26,68,-16
+1242,CHI00270,Sheridan Rd & Argyle St,False,40,55,95,15
+1405,CHI00434,Racine Ave & 15th St,False,40,80,120,40
+1209,CHI00237,Indiana Ave & 26th St,False,39,41,80,2
+1283,CHI00311,Broadway & Argyle St,False,39,49,88,10
+1432,CHI00461,Clark St & Leland Ave,False,38,81,119,43
+1474,CHI00503,Ashland Ave & Grace St,False,37,96,133,59
+1434,CHI00463,Paulina St & Montrose Ave,False,36,54,90,18
+1888,CHI00960,Addison Red Line,False,34,48,82,14
+1281,CHI00309,Ravenswood Ave & Irving Park Rd,False,30,40,70,10
+1362,CHI00391,Winthrop Ave & Lawrence Ave,False,30,28,58,-2
+1417,CHI00446,Lincoln Ave & Waveland Ave,False,29,67,96,38
+1435,CHI00464,Lincoln Ave & Belle Plaine Ave,False,29,51,80,22
+1533,CHI00562,Clark St & Montrose Ave,False,29,70,99,41
+1328,CHI00357,Wolcott (Ravenswood) Ave & Montrose Ave,False,28,49,77,21
+1893,CHI00965,Daley Center Plaza Corral,False,26,3,29,-23
+2157,CHI01541,Franklin St & Monroe St Corral,False,26,4,30,-22
+1429,CHI00458,Clinton St & Polk St,False,24,43,67,19
+1463,CHI00492,Sheridan Rd & Lawrence Ave,False,23,58,81,35
+1430,CHI00459,Damen Ave & Sunnyside Ave,False,22,34,56,12
+1319,CHI00348,Damen Ave & Clybourn Ave,False,21,36,57,15
+1404,CHI00433,Southport Ave & Clark St,False,21,52,73,31
+1455,CHI00484,Damen Ave & Wellington Ave,False,20,68,88,48
+1200,CHI00228,Racine Ave & 13th St,False,19,13,32,-6
+1476,CHI00505,Burling St & Diversey Pkwy,False,19,26,45,7
+2350,CHI01814,Clark/Newport,False,19,52,71,33
+1442,CHI00471,Ravenswood Ave & Berteau Ave,False,18,41,59,23
+1446,CHI00475,Seeley Ave & Roscoe St,False,18,75,93,57
+1552,CHI00581,Rockwell St & Eastwood Ave,False,18,13,31,-5
+2305,CHI01769,Waveland/Racine,False,18,18,36,0
+1772,CHI00834,N Southport Ave & W Newport Ave,False,17,31,48,14
+1351,CHI00380,Ashland Ave & Belle Plaine Ave,False,15,21,36,6
+1396,CHI00425,Lincoln Ave & Sunnyside Ave,False,15,69,84,54
+2415,CHI01879,Lincoln Ave & Byron St,False,15,43,58,28
+1443,CHI00472,Leavitt St & Lawrence Ave,False,14,25,39,11
+2369,CHI01833,Addison/Racine,False,13,15,28,2
+1771,CHI00833,N Paulina St & Lincoln Ave,False,12,20,32,8
+1760,CHI00822,Ping Tom Park (East),False,11,6,17,-5
+1487,CHI00516,Damen Ave & Melrose Ave,False,10,67,77,57
+1406,CHI00435,Western Ave & Leland Ave,False,9,24,33,15
+1604,CHI00633,Manor Ave & Leland Ave,False,9,11,20,2
+1449,CHI00478,Lincoln Ave & Addison St,False,8,52,60,44
+1586,CHI00615,Leavitt St & Belmont Ave,False,8,44,52,36
+2567,CHI02035,Grace/Sheffield,False,8,13,21,5
+1186,CHI00214,Campbell Ave & Montrose Ave,False,7,18,25,11
+1189,CHI00217,Washtenaw Ave & Lawrence Ave,False,7,16,23,9
+1199,CHI00227,Drake Ave & Montrose Ave,False,6,17,23,11
+1272,CHI00300,California Ave & Montrose Ave,False,6,35,41,29
+1274,CHI00302,Christiana Ave & Lawrence Ave,False,6,3,9,-3
+2304,CHI01768,Albany Ave & Montrose Ave,False,6,12,18,6
+1500,CHI00529,Leavitt St & Addison St,False,5,14,19,9
+1880,CHI00951,Francisco Ave & Montrose Ave,False,5,4,9,-1
+2568,CHI02036,Clark/Racine,False,5,7,12,2
+1861,CHI00927,Western Ave & Berteau Ave,False,4,10,14,6
+1863,CHI00929,Virginia Ave & Catalpa Ave,False,4,2,6,-2
+1866,CHI00932,N Shore Channel Trail & Argyle St,False,4,5,9,1
+1321,CHI00350,Budlong Woods Library,False,3,1,4,-2
+1630,CHI00659,St. Louis Ave & Balmoral Ave,False,3,2,5,-1
+1894,CHI00966,Public Rack - Kedzie Ave & Argyle St,False,3,5,8,2
+1519,CHI00548,Lincoln Ave & Winona St,False,2,15,17,13
+1610,CHI00639,Kedzie Ave & Leland Ave,False,2,5,7,3
+1617,CHI00646,Kedzie Ave & Bryn Mawr Ave,False,2,6,8,4
+1865,CHI00931,California Ave & Winona St,False,2,1,3,-1
+1867,CHI00933,Western Ave & Gunnison St,False,2,2,4,0
+2404,CHI01868,Lincoln Ave & Peterson Ave,False,2,1,3,-1
+2428,CHI01892,Bernard St & Peterson Ave,False,2,2,4,0
+1300,CHI00329,Wood St & Milwaukee Ave,False,1,163,164,162
+1609,CHI00638,Francisco Ave & Foster Ave,False,1,3,4,2
+1614,CHI00643,Keystone Ave & Montrose Ave,False,1,13,14,12
+1622,CHI00651,Kedzie Ave & Foster Ave,False,1,3,4,2
+1864,CHI00930,Lincoln Ave & Balmoral Ave,False,1,1,2,0
+1883,CHI00955,Public Rack - Kimball Ave & Carmen Ave,False,1,1,2,0
+2099,CHI01398,Public Rack - Jensen Park,False,1,0,1,-1
+2196,CHI01594,Public Rack - Kimball Ave & Lawrence Ave,False,1,1,2,0
+2250,CHI01689,Public Rack - Christiana & Lincoln,False,1,3,4,2
+2401,CHI01865,Richmond St & Lincoln Ave,False,1,1,2,0
+1187,CHI00215,Avondale Ave & Irving Park Rd,False,0,6,6,6
+1191,CHI00219,St. Louis Ave & Fullerton Ave,False,0,40,40,40
+1194,CHI00222,Fort Dearborn Dr & 31st St,False,0,4,4,4
+1195,CHI00223,State St & 33rd St,False,0,10,10,10
+1196,CHI00224,Calumet Ave & 33rd St,False,0,11,11,11
+1202,CHI00230,Loomis St & Jackson Blvd,False,0,87,87,87
+1203,CHI00231,State St & 29th St,False,0,1,1,1
+1204,CHI00232,Greenview Ave & Fullerton Ave,False,0,183,183,183
+1210,CHI00238,Loomis St & Lexington St,False,0,193,193,193
+1216,CHI00244,Ashland Ave & Division St,False,0,283,283,283
+1219,CHI00247,South Shore Dr & 67th St,False,0,5,5,5
+1226,CHI00254,Damen Ave & Pierce Ave,False,0,169,169,169
+1230,CHI00258,Paulina Ave & North Ave,False,0,132,132,132
+1231,CHI00259,Elston Ave & Cortland St,False,0,232,232,232
+1239,CHI00267,Damen Ave & Cullerton St,False,0,33,33,33
+1240,CHI00268,California Ave & North Ave,False,0,34,34,34
+1241,CHI00269,Honore St & Division St,False,0,169,169,169
+1248,CHI00276,Ashland Ave & Wrightwood Ave,False,0,120,120,120
+1250,CHI00278,Ada St & Washington Blvd,False,0,124,124,124
+1254,CHI00282,Western Ave & Winnebago Ave,False,0,68,68,68
+1255,CHI00283,Hermitage Ave & Polk St,False,0,27,27,27
+1261,CHI00289,Milwaukee Ave & Rockwell St,False,0,51,51,51
+1264,CHI00292,Loomis St & Archer Ave,False,0,10,10,10
+1268,CHI00296,Damen Ave & Thomas St (Augusta Blvd),False,0,126,126,126
+1270,CHI00298,Lakefront Trail & Bryn Mawr Ave,False,0,150,150,150
+1277,CHI00305,Ogden Ave & Congress Pkwy,False,0,47,47,47
+1279,CHI00307,California Ave & Milwaukee Ave,False,0,58,58,58
+1280,CHI00308,Western Ave & 21st St,False,0,10,10,10
+1284,CHI00312,Paulina St & 18th St,False,0,41,41,41
+1287,CHI00315,63rd St Beach,False,0,2,2,2
+1288,CHI00316,Damen Ave & Chicago Ave,False,0,171,171,171
+1289,CHI00317,Damen Ave & Madison St,False,0,21,21,21
+1290,CHI00318,Damen Ave & Division St,False,0,123,123,123
+1291,CHI00319,Leavitt St & Archer Ave,False,0,1,1,1
+1296,CHI00325,Western Ave & 24th St,False,0,12,12,12
+1297,CHI00326,Wood St & 35th St,False,0,1,1,1
+1299,CHI00328,Rhodes Ave & 32nd St,False,0,21,21,21
+1302,CHI00331,Wood St & Webster Ave,False,0,41,41,41
+1304,CHI00333,Ashland Ave & Blackhawk St,False,0,190,190,190
+1305,CHI00334,Woodlawn Ave & Lake Park Ave,False,0,5,5,5
+1308,CHI00337,Broadway & Ridge Ave,False,0,16,16,16
+1309,CHI00338,Ashland Ave & Chicago Ave,False,0,167,167,167
+1311,CHI00340,California Ave & Division St,False,0,13,13,13
+1312,CHI00341,Campbell Ave & North Ave,False,0,73,73,73
+1314,CHI00343,State St & 35th St,False,0,14,14,14
+1320,CHI00349,Eckhart Park,False,0,172,172,172
+1323,CHI00352,Laflin St & Cullerton St,False,0,28,28,28
+1326,CHI00355,Calumet Ave & 35th St,False,0,5,5,5
+1327,CHI00356,Springfield Ave & 47th St,False,0,1,1,1
+1331,CHI00360,Adler Planetarium,False,0,275,275,275
+1332,CHI00361,Clark St & Schreiber Ave,False,0,6,6,6
+1333,CHI00362,Ashland Ave & Grand Ave,False,0,112,112,112
+1334,CHI00363,Ashland Ave & Archer Ave,False,0,5,5,5
+1337,CHI00366,Lake Park Ave & 47th St,False,0,10,10,10
+1340,CHI00369,Oakley Ave & Irving Park Rd,False,0,28,28,28
+1342,CHI00371,Sheridan Rd & Greenleaf Ave,False,0,5,5,5
+1344,CHI00373,Emerald Ave & 28th St,False,0,23,23,23
+1346,CHI00375,Western Ave & Division St,False,0,41,41,41
+1349,CHI00378,Kedzie Ave & Milwaukee Ave,False,0,37,37,37
+1355,CHI00384,Ashland Ave & Lake St,False,0,64,64,64
+1357,CHI00386,MLK Jr Dr & 29th St,False,0,72,72,72
+1358,CHI00387,Wallace St & 35th St,False,0,11,11,11
+1359,CHI00388,Damen Ave & Cortland St,False,0,148,148,148
+1363,CHI00392,Normal Ave & Archer Ave,False,0,10,10,10
+1365,CHI00394,Shore Dr & 55th St,False,0,30,30,30
+1368,CHI00397,California Ave & 21st St,False,0,10,10,10
+1370,CHI00399,MLK Jr Dr & 47th St,False,0,1,1,1
+1371,CHI00400,Cottage Grove Ave & Oakwood Blvd,False,0,3,3,3
+1372,CHI00401,Halsted St & 35th St,False,0,19,19,19
+1374,CHI00403,Damen Ave & Charleston St,False,0,42,42,42
+1375,CHI00404,Claremont Ave & Hirsch St,False,0,15,15,15
+1380,CHI00409,Wentworth Ave & 24th St,False,0,29,29,29
+1381,CHI00410,Logan Blvd & Elston Ave,False,0,46,46,46
+1383,CHI00412,Stave St & Armitage Ave,False,0,39,39,39
+1385,CHI00414,Broadway & Berwyn Ave,False,0,52,52,52
+1386,CHI00415,Halsted St & 37th St,False,0,11,11,11
+1388,CHI00417,Damen Ave & Grand Ave,False,0,75,75,75
+1393,CHI00422,Greenwood Ave & 47th St,False,0,8,8,8
+1394,CHI00423,Woodlawn Ave & 55th St,False,0,3,3,3
+1397,CHI00426,Halsted St & Archer Ave,False,0,23,23,23
+1398,CHI00427,Montrose Harbor,False,0,386,386,386
+1399,CHI00428,Leavitt St & North Ave,False,0,52,52,52
+1402,CHI00431,Morgan St & 31st St,False,0,54,54,54
+1407,CHI00436,Indiana Ave & 31st St,False,0,13,13,13
+1411,CHI00440,Wood St & Taylor St (Temp),False,0,50,50,50
+1413,CHI00442,Kedzie Ave & Palmer Ct,False,0,25,25,25
+1414,CHI00443,Blue Island Ave & 18th St,False,0,59,59,59
+1416,CHI00445,Cottage Grove Ave & 43rd St,False,0,5,5,5
+1427,CHI00456,Racine Ave & 35th St,False,0,13,13,13
+1428,CHI00457,Noble St & Milwaukee Ave,False,0,151,151,151
+1431,CHI00460,Ellis Ave & 58th St,False,0,1,1,1
+1437,CHI00466,Southport Ave & Clybourn Ave,False,0,114,114,114
+1438,CHI00467,Leavitt St & Armitage Ave,False,0,61,61,61
+1457,CHI00486,Emerald Ave & 31st St,False,0,40,40,40
+1459,CHI00488,Cottage Grove Ave & 47th St,False,0,2,2,2
+1461,CHI00490,Kimbark Ave & 53rd St,False,0,5,5,5
+1462,CHI00491,State St & Pershing Rd,False,0,1,1,1
+1470,CHI00499,Wood St & Hubbard St,False,0,63,63,63
+1471,CHI00500,Elston Ave & Wabansia Ave,False,0,70,70,70
+1472,CHI00501,Wolcott Ave & Polk St,False,0,61,61,61
+1481,CHI00510,Central Park & Augusta Blvd,False,0,3,3,3
+1482,CHI00511,Lake Park Ave & 56th St,False,0,5,5,5
+1483,CHI00512,California Ave & Francis Pl,False,0,39,39,39
+1485,CHI00514,Shields Ave & 28th Pl,False,0,29,29,29
+1486,CHI00515,Ashland Ave & 13th St,False,0,36,36,36
+1490,CHI00519,Wentworth Ave & 33rd St,False,0,28,28,28
+1491,CHI00520,Blackstone Ave & Hyde Park Blvd,False,0,8,8,8
+1494,CHI00523,Halsted St & 47th Pl,False,0,3,3,3
+1498,CHI00527,Dorchester Ave & 49th St,False,0,2,2,2
+1499,CHI00528,Kedzie Ave & Lake St,False,0,2,2,2
+1501,CHI00530,Clark St & Berwyn Ave,False,0,56,56,56
+1506,CHI00535,California Ave & Byron St,False,0,20,20,20
+1507,CHI00536,Drake Ave & Addison St,False,0,1,1,1
+1509,CHI00538,Pulaski Rd & Eddy St,False,0,5,5,5
+1516,CHI00545,Prairie Ave & 43rd St,False,0,3,3,3
+1521,CHI00550,Central Park Ave & Elbridge Ave,False,0,12,12,12
+1522,CHI00551,University Ave & 57th St,False,0,6,6,6
+1523,CHI00552,Richmond St & Diversey Ave,False,0,18,18,18
+1527,CHI00556,Shields Ave & 31st St,False,0,41,41,41
+1529,CHI00558,Burnham Harbor,False,0,167,167,167
+1530,CHI00559,Lake Park Ave & 53rd St,False,0,13,13,13
+1532,CHI00561,Stony Island Ave & 67th St,False,0,2,2,2
+1534,CHI00563,Broadway & Granville Ave,False,0,26,26,26
+1537,CHI00566,Dorchester Ave & 63rd St,False,0,1,1,1
+1541,CHI00570,Troy St & Elston Ave,False,0,26,26,26
+1542,CHI00571,Broadway & Thorndale Ave,False,0,44,44,44
+1545,CHI00574,Griffin Museum of Science and Industry,False,0,14,14,14
+1547,CHI00576,Western Ave & Walton St,False,0,109,109,109
+1548,CHI00577,Kimball Ave & Belmont Ave,False,0,12,12,12
+1550,CHI00579,Sawyer Ave & Irving Park Rd,False,0,9,9,9
+1551,CHI00580,Ogden Ave & Roosevelt Rd,False,0,18,18,18
+1554,CHI00583,Ellis Ave & 55th St,False,0,1,1,1
+1555,CHI00584,Harper Ave & 59th St,False,0,1,1,1
+1556,CHI00585,Ellis Ave & 53rd St,False,0,4,4,4
+1557,CHI00586,DuSable Museum,False,0,1,1,1
+1561,CHI00590,Western Ave & Granville Ave,False,0,4,4,4
+1564,CHI00593,Monticello Ave & Irving Park Rd,False,0,17,17,17
+1568,CHI00597,Sacramento Blvd & Franklin Blvd,False,0,1,1,1
+1570,CHI00599,Winchester Ave & Elston Ave,False,0,38,38,38
+1572,CHI00601,Ashland Ave & Pershing Rd,False,0,4,4,4
+1573,CHI00602,Warren Park West,False,0,3,3,3
+1579,CHI00608,Clark St & Bryn Mawr Ave,False,0,28,28,28
+1580,CHI00609,Kildare Ave & Montrose Ave,False,0,1,1,1
+1581,CHI00610,Talman Ave & Addison St,False,0,5,5,5
+1584,CHI00613,Glenwood Ave & Morse Ave,False,0,9,9,9
+1585,CHI00614,Western Ave & Roscoe St,False,0,24,24,24
+1587,CHI00616,California Ave & Fletcher St,False,0,28,28,28
+1589,CHI00618,Western Ave & 28th St,False,0,1,1,1
+1590,CHI00619,Damen Ave & Lake St,False,0,21,21,21
+1593,CHI00622,Milwaukee Ave & The 606,False,0,110,110,110
+1594,CHI00623,Kosciuszko Park,False,0,8,8,8
+1595,CHI00624,Damen Ave/Coulter St,False,0,3,3,3
+1596,CHI00625,Damen Ave & Foster Ave,False,0,41,41,41
+1598,CHI00627,Paulina St & Flournoy St,False,0,34,34,34
+1599,CHI00628,California Ave & Altgeld St,False,0,27,27,27
+1600,CHI00629,Washtenaw Ave & Ogden Ave,False,0,9,9,9
+1601,CHI00630,Winchester (Ravenswood) Ave & Balmoral Ave,False,0,7,7,7
+1602,CHI00631,Clark St & Elmdale Ave,False,0,17,17,17
+1605,CHI00634,Campbell Ave & Fullerton Ave,False,0,31,31,31
+1606,CHI00635,Spaulding Ave & Armitage Ave,False,0,34,34,34
+1607,CHI00636,Humboldt Blvd & Armitage Ave,False,0,29,29,29
+1608,CHI00637,Central Park Ave & North Ave,False,0,9,9,9
+1612,CHI00641,Troy St & North Ave,False,0,9,9,9
+1613,CHI00642,Clark St & Lunt Ave,False,0,7,7,7
+1615,CHI00644,Spaulding Ave & Division St,False,0,6,6,6
+1616,CHI00645,Albany Ave & Bloomingdale Ave,False,0,22,22,22
+1618,CHI00647,Artesian Ave & Hubbard St,False,0,69,69,69
+1620,CHI00649,Leavitt St/North Ave,False,0,42,42,42
+1621,CHI00650,California Ave & Lake St,False,0,5,5,5
+1623,CHI00652,Western Ave & Monroe St,False,0,10,10,10
+1624,CHI00653,Western Ave & Congress Pkwy,False,0,20,20,20
+1627,CHI00656,Kedzie Ave & 21st St,False,0,1,1,1
+1628,CHI00657,Kedzie Ave & Chicago Ave,False,0,6,6,6
+1634,CHI00663,Keystone Ave & Fullerton Ave,False,0,2,2,2
+1635,CHI00664,Bosworth Ave & Howard St,False,0,1,1,1
+1638,CHI00669,Western Ave & Howard St,False,0,1,1,1
+1656,CHI00692,Milwaukee Ave & Cuyler Ave,False,0,4,4,4
+1658,CHI00694,Kilbourn Ave & Milwaukee Ave,False,0,1,1,1
+1661,CHI00698,Bernard St & Elston Ave,False,0,3,3,3
+1662,CHI00700,California Ave & Cortez St,False,0,54,54,54
+1664,CHI00702,Central Park Ave & Bloomingdale Ave,False,0,3,3,3
+1667,CHI00705,Archer (Damen) Ave & 37th St,False,0,4,4,4
+1674,CHI00713,Leavitt St & Chicago Ave,False,0,81,81,81
+1676,CHI00716,Walsh Park,False,0,49,49,49
+1693,CHI00737,Benson Ave & Church St,False,0,4,4,4
+1695,CHI00739,Elmwood Ave & Austin St,False,0,3,3,3
+1697,CHI00741,Dodge Ave & Church St,False,0,3,3,3
+1700,CHI00746,Malcolm X College,False,0,9,9,9
+1702,CHI00748,State St & 95th St,False,0,1,1,1
+1706,CHI00752,Sheridan Rd & Loyola Ave,False,0,16,16,16
+1708,CHI00754,Clark St & Columbia Ave,False,0,2,2,2
+1709,CHI00756,Halsted St & 51st St,False,0,2,2,2
+1711,CHI00760,Halsted St & 56th St,False,0,1,1,1
+1714,CHI00765,Ellis Ave & 60th St,False,0,1,1,1
+1716,CHI00768,Western Ave & Fillmore St,False,0,20,20,20
+1719,CHI00773,Hoyne Ave & Balmoral Ave,False,0,7,7,7
+1723,CHI00780,Jeffery Blvd & 71st St,False,0,1,1,1
+1728,CHI00787,Leavitt St & Division St,False,0,28,28,28
+1729,CHI00788,Wood St & Augusta Blvd,False,0,153,153,153
+1733,CHI00793,Ridge Blvd & Touhy Ave,False,0,3,3,3
+1737,CHI00798,Dodge Ave & Mulford St,False,0,1,1,1
+1738,CHI00799,Michigan Ave & 71st St,False,0,1,1,1
+1740,CHI00801,Western Ave & Lunt Ave,False,0,3,3,3
+1762,CHI00824,Kildare Ave & Division St,False,0,1,1,1
+1784,CHI00847,Lavergne Ave & Division St,False,0,1,1,1
+1793,CHI00857,Halsted St & 78th St,False,0,1,1,1
+1817,CHI00882,N Damen Ave & W Chicago Ave,False,0,8,8,8
+1822,CHI00888,Campbell Ave & Augusta Blvd,False,0,23,23,23
+1826,CHI00892,Kilpatrick Ave & Parker Ave,False,0,1,1,1
+1830,CHI00896,Rockwell St & Cermak Rd,False,0,1,1,1
+1835,CHI00901,Francisco Ave & Chicago Ave,False,0,22,22,22
+1838,CHI00904,Troy St & Jackson Blvd,False,0,1,1,1
+1840,CHI00906,Washtenaw Ave & Polk St,False,0,4,4,4
+1841,CHI00907,Albany Ave & 16th St,False,0,3,3,3
+1843,CHI00909,Maplewood Ave & 59th St,False,0,1,1,1
+1846,CHI00912,Pershing Rd & Sacramento Ave,False,0,1,1,1
+1848,CHI00914,Francisco Ave & Bloomingdale Ave,False,0,5,5,5
+1852,CHI00918,Milwaukee Ave & Fullerton Ave,False,0,13,13,13
+1854,CHI00920,Troy St & Grace St,False,0,3,3,3
+1855,CHI00921,Western Ave & Grace St,False,0,18,18,18
+1856,CHI00922,Sacramento Blvd & Addison St,False,0,4,4,4
+1857,CHI00923,Elston Ave & Henderson St,False,0,9,9,9
+1858,CHI00924,Albany Ave & Belmont Ave,False,0,1,1,1
+1859,CHI00925,Rockwell St & Fletcher St,False,0,9,9,9
+1860,CHI00926,Kedzie Ave & George St,False,0,5,5,5
+1862,CHI00928,Campbell Ave & Irving Park Rd,False,0,8,8,8
+1868,CHI00934,Washtenaw Ave & Peterson Ave,False,0,1,1,1
+1870,CHI00936,Western Ave & Ardmore Ave,False,0,2,2,2
+1874,CHI00940,Elston Ave & George St,False,0,17,17,17
+1877,CHI00943,Whipple/Irving Park,False,0,2,2,2
+1886,CHI00958,Damen Ave & Wabansia Ave,False,0,23,23,23
+1887,CHI00959,Keeler Ave & Carmen Ave,False,0,1,1,1
+1890,CHI00962,Avers Ave & Belmont Ave,False,0,9,9,9
+1895,CHI00967,Public Rack - Hamlin Ave & Montrose Ave,False,0,1,1,1
+1904,CHI00984,Public Rack - Sawyer Ave & Bryn Mawr Ave - SE,False,0,1,1,1
+1927,CHI01021,Public Rack - Menard Ave & Agusta Blvd,False,0,1,1,1
+1938,CHI01041,Ridge Blvd & Howard St,False,0,1,1,1
+1943,CHI01050,Sheridan Rd & Columbia Ave,False,0,14,14,14
+1944,CHI01051,Public Rack - Milwaukee Ave & Waveland Ave,False,0,1,1,1
+1949,CHI01061,Public Rack - Washtenaw Ave & Superior St,False,0,15,15,15
+1951,CHI01073,Public Rack - Harold Washington Park,False,0,1,1,1
+1954,CHI01078,State St & 54th St,False,0,1,1,1
+1966,CHI01108,Public Rack - Ashland Ave & 76th St,False,0,1,1,1
+1982,CHI01139,Damen Ave & Pershing Rd,False,0,1,1,1
+1985,CHI01143,Glenwood Ave & Touhy Ave,False,0,1,1,1
+1999,CHI01170,Conservatory Dr & Lake St,False,0,2,2,2
+2002,CHI01180,Public Rack - Melvina Ave & Belmont Ave,False,0,1,1,1
+2005,CHI01183,Wood St & Chicago Ave,False,0,168,168,168
+2008,CHI01190,Public Rack - Sacramento Blvd & Washington Blvd,False,0,1,1,1
+2017,CHI01208,University Library (NU),False,0,1,1,1
+2018,CHI01209,Lakefront Trail & Wilson Ave,False,0,127,127,127
+2020,CHI01212,Clark St & Jarvis Ave,False,0,4,4,4
+2022,CHI01214,Paulina St & Howard St,False,0,1,1,1
+2035,CHI01237,Smith Park,False,0,38,38,38
+2050,CHI01266,Wolcott Ave & Fargo Ave,False,0,1,1,1
+2058,CHI01278,Public Rack - Christiana Ave & Belmont Ave,False,0,1,1,1
+2062,CHI01285,Public Rack - Jonathan Y Scammon Public School,False,0,1,1,1
+2064,CHI01287,Greenview Ave & Jarvis Ave,False,0,6,6,6
+2066,CHI01290,Public Rack - Hamlin Ave & Fullerton Ave,False,0,1,1,1
+2097,CHI01396,Public Rack - Washtenaw Ave & Devon Ave,False,0,1,1,1
+2098,CHI01397,Public Rack - Western Ave & Devon Ave,False,0,8,8,8
+2100,CHI01399,Public Rack - Drake Ave & Leland Ave,False,0,3,3,3
+2137,CHI01504,Public Rack - Rockwell & Division,False,0,9,9,9
+2155,CHI01539,St Louis Ave & Foster Ave,False,0,4,4,4
+2166,CHI01563,Public Rack - Irving Park Rd & Menard Ave,False,0,1,1,1
+2182,CHI01579,Public Rack - Central Ave & Lawrence Ave,False,0,1,1,1
+2186,CHI01583,Public Rack - Milwaukee Ave & Lawrence Ave,False,0,1,1,1
+2239,CHI01669,Public Rack - Avers & Lawrence,False,0,1,1,1
+2241,CHI01672,Public Rack - Mango & Higgins,False,0,3,3,3
+2299,CHI01763,Cicero Ave & Wrightwood Ave,False,0,1,1,1
+2301,CHI01765,Kostner Ave & Belmont Ave,False,0,1,1,1
+2313,CHI01777,Monticello Ave & Lawrence Ave,False,0,2,2,2
+2316,CHI01780,Fairfield Ave & Pratt Blvd,False,0,1,1,1
+2321,CHI01785,Kedzie Ave & 66th Pl,False,0,1,1,1
+2335,CHI01799,Grace St & Central Ave,False,0,1,1,1
+2336,CHI01800,Karlov Ave & Lawrence Ave,False,0,5,5,5
+2337,CHI01801,Cicero Ave & Roscoe Ave,False,0,2,2,2
+2344,CHI01808,Central Park Ave & Washington Blvd,False,0,1,1,1
+2346,CHI01810,Avers Ave & Foster Ave,False,0,1,1,1
+2352,CHI01816,Kostner Ave & Wrightwood Ave,False,0,2,2,2
+2354,CHI01818,Kostner Ave & Bryn Mawr Ave,False,0,1,1,1
+2361,CHI01825,Karlov Ave & Armitage Ave,False,0,7,7,7
+2362,CHI01826,Springfield Ave & North Ave,False,0,1,1,1
+2364,CHI01828,Lexington St & California Ave,False,0,1,1,1
+2372,CHI01836,California Ave & Madison St,False,0,2,2,2
+2378,CHI01842,Wood St & 33rd St,False,0,2,2,2
+2380,CHI01844,Western Ave & 43rd St,False,0,3,3,3
+2384,CHI01848,Western Ave & Lake St,False,0,1,1,1
+2394,CHI01858,Kenosha Ave & Wellington Ave,False,0,1,1,1
+2399,CHI01863,Central Park Ave & Ardmore Ave,False,0,1,1,1
+2400,CHI01864,Cicero Ave & Wellington Ave,False,0,1,1,1
+2417,CHI01881,McCormick Blvd & Devon Ave,False,0,2,2,2
+2420,CHI01884,Pulaski Rd & 60th Pl,False,0,1,1,1
+2422,CHI01886,Long Ave & North Ave,False,0,2,2,2
+2433,CHI01897,Lamon Ave & Armitage Ave,False,0,3,3,3
+2434,CHI01898,Hoyne Ave & 34th St,False,0,1,1,1
+2437,CHI01901,Midway Orange Line,False,0,1,1,1
+2438,CHI01902,Drexel Ave & 60th St,False,0,4,4,4
+2442,CHI01906,Laramie Ave & Bloomingdale Ave,False,0,2,2,2
+2449,CHI01913,University Ave & 59th St,False,0,1,1,1
+2459,CHI01923,Artesian Ave & 55th St,False,0,1,1,1
+2471,CHI01935,Wallace St & Pershing Rd,False,0,1,1,1
+2474,CHI01938,Milwaukee Ave & Agatite Ave,False,0,2,2,2
+2478,CHI01942,Milwaukee Ave & Ainslie St,False,0,1,1,1
+2479,CHI01943,Lavergne Ave & Diversey Ave,False,0,1,1,1
+2488,CHI01952,Portage Park,False,0,1,1,1
+2491,CHI01955,California Ave & Granville Ave,False,0,3,3,3
+2516,CHI01980,Tripp Ave & 15th St,False,0,2,2,2
+2519,CHI01983,Peterson/Ridge Metra,False,0,2,2,2
+2521,CHI01985,Cumberland Ave & Catherine Ave,False,0,2,2,2
+2529,CHI01993,Kilbourn Ave & Diversey Ave,False,0,1,1,1
+2532,CHI01996,Woodlawn Ave & 58th St,False,0,1,1,1
+2537,CHI02001,Wabash Ave & 59th St,False,0,1,1,1
+2542,CHI02006,Archer & Wentworth,False,0,51,51,51
+2547,CHI02012,Ashland Ave & Augusta Blvd,False,0,164,164,164
+2549,CHI02014,Hyacinth Ave & Milwaukee Ave,False,0,1,1,1
+2554,CHI02021,Wentworth Ave & Cermak Rd*,False,0,97,97,97
+2559,CHI02026,Fort Dearborn Dr & 31st St*,False,0,41,41,41
+2560,CHI02027,Edgebrook Metra,False,0,1,1,1
+2563,CHI02031,Stony Island Ave & 63rd St,False,0,1,1,1
+2564,CHI02032,Lake Park Ave & 35th St,False,0,7,7,7
+2565,CHI02033,Wentworth Ave & 35th St,False,0,23,23,23
+2566,CHI02034,Cornell Ave & Hyde Park Blvd,False,0,23,23,23
+2569,CHI02038,Chicago Ave & Washington St,False,0,1,1,1
+2571,CHI02040,MLK Jr Dr & Pershing Rd,False,0,2,2,2
+2572,CHI02041,Central St Metra,False,0,1,1,1
+2573,CHI02042,Central St & Girard Ave,False,0,1,1,1
+2574,CHI02043,Chicago Ave & Sheridan Rd,False,0,5,5,5
+2575,CHI02044,Dodge Ave & Main St,False,0,2,2,2
+2578,CHI02047,Shields Ave & 43rd St,False,0,3,3,3
+2579,CHI02048,South Shore Dr & 71st St,False,0,3,3,3

@@ -1,0 +1,6 @@
+query,rows,mismatched_rows,maximum_mean_absolute_error
+01_rollup.csv,8,0,4.388876417849019e-08
+02_drilldown.csv,751,0,1.1126190457844132e-07
+03_hourly_demand.csv,24,0,0.0
+04_slice.csv,30,0,2.1811191630582982e-08
+05_dice.csv,24,0,2.5666072933638873e-08

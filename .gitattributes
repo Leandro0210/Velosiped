@@ -2,3 +2,8 @@
 docs/evidence/lakehouse/transactions/** -text
 docs/evidence/warehouse/transactions/** -text
 docs/evidence/warehouse/scd_history_*.csv -text
+docs/evidence/warehouse/transactions/manifest.json text eol=lf
+docs/evidence/olap/** -text
+docs/evidence/olap/manifest.json text eol=lf
+docs/evidence/olap/README.md text eol=lf
+sql/olap/*.sql text eol=lf

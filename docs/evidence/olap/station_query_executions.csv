@@ -1,0 +1,3 @@
+query,rows,elapsed_seconds,sql_sha256,output
+06_dice_stations.sql,651,3.2876072639999734,e4a7a47e50454a5d4216e20161b7967c7b5d3320bd3a9911351e5c76a3f0eb30,06_dice_stations.csv
+07_station_temporal_balance.sql,1151,5.913829874000015,c374839919d03beeeddce57c394c0d288f59f561b5e784c7afdb473e43b88b97,07_station_temporal_balance.csv
