@@ -1,0 +1,5 @@
+table,rows,surrogate_key,initial_delta_version,current_rows
+dim_estacion,2911,estacion_sk,0,2911
+dim_tiempo,2208,tiempo_sk,1,2208
+dim_usuario,2,usuario_sk,0,2
+dim_segmento,9,segmento_sk,1,10

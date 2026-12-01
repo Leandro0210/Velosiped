@@ -1,0 +1,253 @@
+{
+    "status": "passed",
+    "action": "created",
+    "table_path": "data/lakehouse/gold/star_schema/fact_viajes",
+    "format": "delta",
+    "grain": "One row per original Divvy ride",
+    "source_silver_version": 1,
+    "dimension_versions": {
+        "dim_estacion": 0,
+        "dim_tiempo": 1,
+        "dim_usuario": 0,
+        "dim_segmento": 1
+    },
+    "fact_delta_version": 0,
+    "primary_key": "viaje_sk",
+    "natural_key": "ride_id",
+    "surrogate_key_method": "Deterministic signed 64-bit xxhash",
+    "foreign_keys": {
+        "estacion_origen_sk": {
+            "dimension": "dim_estacion",
+            "referenced_key": "estacion_sk"
+        },
+        "estacion_destino_sk": {
+            "dimension": "dim_estacion",
+            "referenced_key": "estacion_sk"
+        },
+        "tiempo_sk": {
+            "dimension": "dim_tiempo",
+            "referenced_key": "tiempo_sk"
+        },
+        "usuario_sk": {
+            "dimension": "dim_usuario",
+            "referenced_key": "usuario_sk"
+        },
+        "segmento_espacial_sk": {
+            "dimension": "dim_segmento",
+            "referenced_key": "segmento_sk"
+        },
+        "segmento_comportamiento_sk": {
+            "dimension": "dim_segmento",
+            "referenced_key": "segmento_sk"
+        }
+    },
+    "statistics": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "unique_surrogate_keys": 1552701,
+        "null_ride_ids": 0,
+        "null_surrogate_keys": 0,
+        "represented_trips": 1552701,
+        "invalid_trip_counts": 0,
+        "unknown_origin": 325460,
+        "unknown_destination": 337843,
+        "missing_distance": 1828,
+        "quality_affected_trips": 506884,
+        "null_estacion_origen_sk": 0,
+        "null_estacion_destino_sk": 0,
+        "null_tiempo_sk": 0,
+        "null_usuario_sk": 0,
+        "null_segmento_espacial_sk": 0,
+        "null_segmento_comportamiento_sk": 0
+    },
+    "foreign_key_violations": {
+        "estacion_origen_sk": 0,
+        "estacion_destino_sk": 0,
+        "tiempo_sk": 0,
+        "usuario_sk": 0,
+        "segmento_espacial_sk": 0,
+        "segmento_comportamiento_sk": 0
+    },
+    "storage_comparison": {
+        "compared_rows": 1552701,
+        "mismatched_rows": 0
+    },
+    "source_comparison": {
+        "compared_rows": 1552701,
+        "mismatched_rows": 0
+    },
+    "aggregations": {
+        "source_months": 3,
+        "calendar_months": 4,
+        "march_trips": 11,
+        "observed_segment_combinations": 16,
+        "station_roles": [
+            {
+                "role": "origin",
+                "events": 1552701,
+                "unknown_events": 325460
+            },
+            {
+                "role": "destination",
+                "events": 1552701,
+                "unknown_events": 337843
+            }
+        ]
+    },
+    "active_files": 24,
+    "active_bytes": 109498279,
+    "partition_columns": [
+        "source_month"
+    ],
+    "schema": [
+        {
+            "name": "viaje_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "estacion_origen_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "estacion_destino_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "tiempo_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "usuario_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "segmento_espacial_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "segmento_comportamiento_sk",
+            "type": "bigint"
+        },
+        {
+            "name": "trip_count",
+            "type": "bigint"
+        },
+        {
+            "name": "source_silver_version",
+            "type": "bigint"
+        },
+        {
+            "name": "ride_id",
+            "type": "string"
+        },
+        {
+            "name": "source_month",
+            "type": "string"
+        },
+        {
+            "name": "source_file",
+            "type": "string"
+        },
+        {
+            "name": "source_sha256",
+            "type": "string"
+        },
+        {
+            "name": "start_ts",
+            "type": "timestamp"
+        },
+        {
+            "name": "end_ts",
+            "type": "timestamp"
+        },
+        {
+            "name": "start_lat_num",
+            "type": "double"
+        },
+        {
+            "name": "start_lng_num",
+            "type": "double"
+        },
+        {
+            "name": "end_lat_num",
+            "type": "double"
+        },
+        {
+            "name": "end_lng_num",
+            "type": "double"
+        },
+        {
+            "name": "rideable_type",
+            "type": "string"
+        },
+        {
+            "name": "duration_min",
+            "type": "double"
+        },
+        {
+            "name": "distance_km",
+            "type": "double"
+        },
+        {
+            "name": "duration_missing",
+            "type": "boolean"
+        },
+        {
+            "name": "distance_missing",
+            "type": "boolean"
+        },
+        {
+            "name": "has_quality_issue",
+            "type": "boolean"
+        },
+        {
+            "name": "quality_issue_count",
+            "type": "int"
+        },
+        {
+            "name": "quality_rules_version",
+            "type": "string"
+        },
+        {
+            "name": "dq01_identifier",
+            "type": "boolean"
+        },
+        {
+            "name": "dq02_timestamp",
+            "type": "boolean"
+        },
+        {
+            "name": "dq03_duration",
+            "type": "boolean"
+        },
+        {
+            "name": "dq04_duration_outlier",
+            "type": "boolean"
+        },
+        {
+            "name": "dq05_start_station",
+            "type": "boolean"
+        },
+        {
+            "name": "dq06_end_station",
+            "type": "boolean"
+        },
+        {
+            "name": "dq07_start_coordinates",
+            "type": "boolean"
+        },
+        {
+            "name": "dq08_end_coordinates",
+            "type": "boolean"
+        },
+        {
+            "name": "dq09_segmentation",
+            "type": "boolean"
+        },
+        {
+            "name": "dq10_categories",
+            "type": "boolean"
+        }
+    ],
+    "elapsed_seconds": 602.946298124
+}

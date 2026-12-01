@@ -1,0 +1,37 @@
+kpi_id,source_month,period_level,denominator,numerator,formula,metric_type,name,unit,value
+KPI01,202504,month,371341,371341,numerator,count,Viajes registrados,viajes,371341.0
+KPI02,202504,month,371341,232709,100 * numerator / denominator,pct,Participacion electrica,%,62.667198074007445
+KPI03,202504,month,371341,262125,100 * numerator / denominator,pct,Participacion de miembros,%,70.58875804179986
+KPI04,202504,month,371341,263739,100 * numerator / denominator,pct,Demanda en zona C3,%,71.02339897829758
+KPI05,202504,month,371341,84442,100 * numerator / denominator,pct,Movilidad dispersa,%,22.739745947794614
+KPI06,202504,month,371341,107649,100 * numerator / denominator,pct,Demanda vespertina,%,28.989257851947404
+KPI07,202504,month,371341,289,100 * numerator / denominator,pct,Distancia desconocida,%,0.07782604129358191
+KPI08,202504,month,371341,258856,100 * numerator / denominator,pct,Registro completo de estaciones,%,69.70843510412263
+KPI09,202504,month,371341,27168,100 * numerator / denominator,pct,Viajes de 30 minutos o mas,%,7.316186470117763
+KPI01,202505,month,502456,502456,numerator,count,Viajes registrados,viajes,502456.0
+KPI02,202505,month,502456,316360,100 * numerator / denominator,pct,Participacion electrica,%,62.96272708456064
+KPI03,202505,month,502456,319819,100 * numerator / denominator,pct,Participacion de miembros,%,63.65114557294569
+KPI04,202505,month,502456,362551,100 * numerator / denominator,pct,Demanda en zona C3,%,72.15577085356728
+KPI05,202505,month,502456,113878,100 * numerator / denominator,pct,Movilidad dispersa,%,22.664273090579076
+KPI06,202505,month,502456,144042,100 * numerator / denominator,pct,Demanda vespertina,%,28.667584823347713
+KPI07,202505,month,502456,551,100 * numerator / denominator,pct,Distancia desconocida,%,0.1096613434808222
+KPI08,202505,month,502456,340634,100 * numerator / denominator,pct,Registro completo de estaciones,%,67.79379686977566
+KPI09,202505,month,502456,46937,100 * numerator / denominator,pct,Viajes de 30 minutos o mas,%,9.341514480869966
+KPI01,202506,month,678904,678904,numerator,count,Viajes registrados,viajes,678904.0
+KPI02,202506,month,678904,424789,100 * numerator / denominator,pct,Participacion electrica,%,62.569818413207166
+KPI03,202506,month,678904,386811,100 * numerator / denominator,pct,Participacion de miembros,%,56.97580217527073
+KPI04,202506,month,678904,502267,100 * numerator / denominator,pct,Demanda en zona C3,%,73.98203575174104
+KPI05,202506,month,678904,157735,100 * numerator / denominator,pct,Movilidad dispersa,%,23.23377090133509
+KPI06,202506,month,678904,187424,100 * numerator / denominator,pct,Demanda vespertina,%,27.60684868552844
+KPI07,202506,month,678904,988,100 * numerator / denominator,pct,Distancia desconocida,%,0.14552867563013328
+KPI08,202506,month,678904,446363,100 * numerator / denominator,pct,Registro completo de estaciones,%,65.74758728774613
+KPI09,202506,month,678904,74258,100 * numerator / denominator,pct,Viajes de 30 minutos o mas,%,10.937923476662386
+KPI01,ALL,quarter,1552701,1552701,numerator,count,Viajes registrados,viajes,1552701.0
+KPI02,ALL,quarter,1552701,973858,100 * numerator / denominator,pct,Participacion electrica,%,62.72025328765809
+KPI03,ALL,quarter,1552701,968755,100 * numerator / denominator,pct,Participacion de miembros,%,62.39160018574085
+KPI04,ALL,quarter,1552701,1128557,100 * numerator / denominator,pct,Demanda en zona C3,%,72.68347222034377
+KPI05,ALL,quarter,1552701,356055,100 * numerator / denominator,pct,Movilidad dispersa,%,22.93133062965761
+KPI06,ALL,quarter,1552701,439115,100 * numerator / denominator,pct,Demanda vespertina,%,28.280718567193553
+KPI07,ALL,quarter,1552701,1828,100 * numerator / denominator,pct,Distancia desconocida,%,0.11773032927781975
+KPI08,ALL,quarter,1552701,1045853,100 * numerator / denominator,pct,Registro completo de estaciones,%,67.35701207122298
+KPI09,ALL,quarter,1552701,148363,100 * numerator / denominator,pct,Viajes de 30 minutos o mas,%,9.555155822015958

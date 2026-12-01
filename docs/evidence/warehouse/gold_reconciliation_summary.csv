@@ -1,0 +1,5 @@
+table,expected_rows,actual_rows,compared_columns,missing_rows,unexpected_rows
+gold_segment,60570,60570,25,0,0
+gold_station,8103,8103,5,0,0
+gold_kpis,36,36,10,0,0
+gold_quality,33,33,9,0,0

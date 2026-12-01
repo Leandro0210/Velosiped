@@ -1,0 +1,4 @@
+test_case,segmento_comportamiento,behavior_model_version,start_date,segmento_comportamiento_sk
+before,B1,bkm_v1,2025-06-30,8
+boundary,B1,bkm_v1,2025-07-01,10
+after,B1,bkm_v1,2025-07-02,10
