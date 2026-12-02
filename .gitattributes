@@ -11,3 +11,8 @@ docs/evidence/dashboard/data/** -text whitespace=cr-at-eol
 docs/evidence/dashboard/*.txt text eol=lf
 docs/evidence/dashboard/manifest.json text eol=lf
 docs/evidence/dashboard/screenshots/** -text
+docs/architecture/*.md text eol=lf
+docs/architecture/*.csv text eol=lf
+docs/evidence/architecture/*.json text eol=lf
+docs/evidence/architecture/*.csv text eol=lf
+docs/evidence/architecture/*.txt text eol=lf

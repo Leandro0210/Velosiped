@@ -1,0 +1,17 @@
+[
+    {
+        "path": "docs/evidence/architecture/architecture_report.json",
+        "bytes": 1621,
+        "sha256": "b08257664385069f29fdcef10e503dd86a2026cecfedb032fe9b342f44a7b55a"
+    },
+    {
+        "path": "docs/evidence/architecture/capacity_scenarios.csv",
+        "bytes": 364,
+        "sha256": "bd44095eed30ecdaef2b705442d76205198b3fe21d6d3bab360994d8c07d08ba"
+    },
+    {
+        "path": "docs/evidence/architecture/validation_results.txt",
+        "bytes": 2974,
+        "sha256": "302e0370fb70f788a7f104b1edd6652ff2288e6e56e140d924965b4ef16debca"
+    }
+]

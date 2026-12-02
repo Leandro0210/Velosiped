@@ -466,3 +466,40 @@ Abrir http://localhost:8501.
 - [Pruebas del dashboard](docs/evidence/dashboard/dashboard_test_results.txt)
 - [Pruebas de regresion](docs/evidence/dashboard/regression_test_results.txt)
 - [Manifiesto de integridad](docs/evidence/dashboard/manifest.json)
+
+## Arquitectura de referencia
+
+Velosiped dispone de una arquitectura batch implementada
+y una propuesta de evolucion hacia procesamiento streaming.
+
+### Arquitectura actual
+
+Divvy CSV, Python, Spark, Delta Lake, segmentacion,
+esquema estrella, OLAP, Parquet y Streamlit.
+
+### Arquitectura objetivo
+
+Se propone incorporar telemetria GPS autorizada,
+GBFS, Kafka, Structured Streaming, almacenamiento
+de objetos y servicios de alta disponibilidad.
+
+Los componentes productivos propuestos no fueron desplegados.
+
+| Indicador | Resultado |
+|---|---:|
+| Componentes documentados | 27 |
+| Componentes implementados | 14 |
+| Componentes propuestos | 13 |
+| Decisiones arquitectonicas | 9 |
+| Escenarios de capacidad | 3 |
+| Documentos validados | 5 |
+| Referencias inexistentes | 0 |
+
+### Documentacion
+
+- [Arquitectura actual](docs/architecture/current_architecture.md)
+- [Arquitectura objetivo](docs/architecture/target_architecture.md)
+- [Escalabilidad y resiliencia](docs/architecture/scalability_resilience.md)
+- [Decisiones arquitectonicas](docs/architecture/decisions.md)
+- [Inventario de componentes](docs/architecture/component_inventory.csv)
+- [Evidencias de arquitectura](docs/evidence/architecture/)
