@@ -4,6 +4,92 @@
 
 Proyecto integrador de Ingeniería de Datos a Gran Escala.
 
+
+## Resumen ejecutivo
+
+Velosiped es una plataforma de inteligencia de movilidad
+urbana basada en datos reales del sistema Divvy de Chicago.
+
+### Resultados finales
+
+| Indicador | Resultado |
+|---|---:|
+| Viajes analizados | 1.552.701 |
+| Experimentos espaciales | 59 |
+| Configuraciones Spark evaluadas | 7 |
+| Segmentos de comportamiento | 3 |
+| Categorías espaciales | 6 |
+| Tablas Delta oficiales | 11 |
+| Consultas SQL OLAP | 7 |
+| Indicadores gerenciales | 9 |
+| Módulos interactivos | 5 |
+| Notebooks ejecutados | 8 |
+| Gráficos analíticos | 67 |
+| Pruebas originales aprobadas | 127 |
+| Activos catalogados | 19 |
+| Campos documentados | 78 |
+
+## Inicio rápido
+
+### Ejecutar el dashboard
+
+Desde la raíz del repositorio:
+
+~~~bash
+mkdir -p artifacts/dashboard
+cp docs/evidence/dashboard/data/* artifacts/dashboard/
+docker compose -f compose.dashboard.yaml up --build -d
+~~~
+
+Abrir http://localhost:8501.
+
+No requiere descargar el dataset ni entrenar modelos.
+
+### Validar los resultados históricos
+
+Desde una copia limpia del repositorio:
+
+~~~bash
+docker compose -p velosiped-verification build analytics
+bash src/validation/verify_historical.sh
+~~~
+
+Resultado observado: 101 pruebas aprobadas y 8 excluidas
+por dependencias físicas del entorno completo.
+
+### Verificar la integridad
+
+~~~bash
+python src/validation/verify_release.py
+python src/validation/verify_final_manifest.py
+~~~
+
+### Documentación de entrega
+
+- [Reproducibilidad](docs/final/reproducibility.md)
+- [Trazabilidad de la rúbrica](docs/final/rubric_traceability.md)
+- [Evidencias finales](docs/evidence/final/)
+- [Capturas del dashboard](docs/evidence/final/screenshots/)
+- [Arquitectura actual](docs/architecture/current_architecture.md)
+- [Arquitectura objetivo](docs/architecture/target_architecture.md)
+- [Catálogo de datos](docs/governance/data_catalog.csv)
+
+### Alcance y limitaciones
+
+El procesamiento batch histórico fue implementado y validado.
+
+La arquitectura GPS, Kafka y streaming constituye
+una propuesta de evolución productiva.
+
+Los escenarios de impacto son hipotéticos.
+
+Las 109 pruebas analíticas fueron aprobadas en el entorno
+completo y las 18 pruebas del dashboard en una copia limpia.
+
+La reproducibilidad histórica fue validada.
+La reconstrucción integral desde cero no fue verificada
+experimentalmente durante la auditoría final.
+
 ## Objetivo
 
 Desarrollar una plataforma analítica Big Data para identificar
@@ -51,10 +137,10 @@ Periodo inicial: abril, mayo y junio de 2025.
 - [x] Lakehouse Medallion.
 - [x] Modelo dimensional.
 - [x] Consultas OLAP.
-- [ ] Dashboard gerencial.
-- [ ] Arquitectura de referencia.
-- [ ] Gobierno de datos.
-- [ ] Validación y entrega final.
+- [x] Dashboard gerencial.
+- [x] Arquitectura de referencia.
+- [x] Gobierno de datos.
+- [x] Validación y entrega final.
 
 
 ## Dataset y resultados exploratorios
