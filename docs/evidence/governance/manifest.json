@@ -1,0 +1,27 @@
+[
+    {
+        "path": "docs/evidence/governance/governance_report.json",
+        "bytes": 2330,
+        "sha256": "09c0151eb80c58ba0a32f35aa9288552e1e89a9168548f66bd0f863a074594ba"
+    },
+    {
+        "path": "docs/evidence/governance/kpi_lineage_validation.csv",
+        "bytes": 637,
+        "sha256": "c00f8d6044159ec20c315fdbcca6195b428be652dbb74f5e8e27e1b687a3cb1c"
+    },
+    {
+        "path": "docs/evidence/governance/quality_governance_results.csv",
+        "bytes": 1181,
+        "sha256": "85380e5ecabb485aca8d049c85c5c11561b633a56854d7fa83668ebaac87f154"
+    },
+    {
+        "path": "docs/evidence/governance/serving_lineage_validation.csv",
+        "bytes": 3067,
+        "sha256": "b14cc002f9433e6d17a3bb56411640b22e342e5e93185df8b0b757d18f8790b1"
+    },
+    {
+        "path": "docs/evidence/governance/validation_results.txt",
+        "bytes": 2527,
+        "sha256": "dceccb0349a59fc9bd0cb23f9f17ceab74e050af5beb2bad172abaeb9b8613e5"
+    }
+]

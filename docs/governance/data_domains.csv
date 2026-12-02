@@ -1,0 +1,7 @@
+domain_id,domain,data_owner,data_steward,data_custodian,assignment_status
+DOM01,Ingestion,Responsable de ingenieria de datos,Analista de ingesta,Ingeniero de datos,proposed_role
+DOM02,Mobility,Gerente de movilidad,Analista de movilidad,Ingeniero de datos,proposed_role
+DOM03,Stations,Gerente de operaciones,Analista de operaciones,Ingeniero de datos,proposed_role
+DOM04,Segmentation,Responsable de ciencia de datos,Analista de modelos,Ingeniero ML,proposed_role
+DOM05,Quality,Responsable de gobierno de datos,Analista de calidad,Ingeniero de datos,proposed_role
+DOM06,Business intelligence,Gerente de planificacion,Analista BI,Administrador BI,proposed_role

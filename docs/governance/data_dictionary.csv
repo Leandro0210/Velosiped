@@ -1,0 +1,79 @@
+asset_id,field,data_type,nullable,description
+D02,ride_id,string,no,Identificador original del viaje
+D02,rideable_type,string,yes,Tipo original de bicicleta
+D02,started_at,string,yes,Fecha y hora original de inicio
+D02,ended_at,string,yes,Fecha y hora original de finalizacion
+D02,start_station_name,string,yes,Nombre de estacion de origen
+D02,start_station_id,string,yes,Identificador de estacion de origen
+D02,end_station_name,string,yes,Nombre de estacion de destino
+D02,end_station_id,string,yes,Identificador de estacion de destino
+D02,start_lat,string,yes,Latitud original de inicio
+D02,start_lng,string,yes,Longitud original de inicio
+D02,end_lat,string,yes,Latitud original de destino
+D02,end_lng,string,yes,Longitud original de destino
+D02,member_casual,string,yes,Categoria original del cliente
+D02,source_month,string,no,Mes del archivo de procedencia
+D02,source_file,string,no,Archivo original
+D02,source_sha256,string,no,Hash del archivo original
+D02,ingested_at,timestamp,no,Fecha de ingestion
+D03,ride_id,string,no,Identificador del viaje
+D03,start_ts,timestamp,yes,Inicio interpretado en America Chicago
+D03,end_ts,timestamp,yes,Finalizacion interpretada en America Chicago
+D03,start_date,date,yes,Fecha local de inicio
+D03,start_hour,integer,yes,Hora local de inicio entre 0 y 23
+D03,duration_min,double,yes,Duracion en minutos
+D03,distance_km,double,yes,Distancia en linea recta
+D03,zona,string,no,Segmento espacial OPTICS
+D03,segmento_comportamiento,string,no,Segmento de comportamiento
+D03,spatial_model_version,string,no,Version del modelo espacial
+D03,behavior_model_version,string,no,Version del modelo de comportamiento
+D03,cliente,string,no,Categoria analitica de cliente
+D03,bicicleta,string,no,Categoria analitica de bicicleta
+D03,horario,string,no,Franja horaria de inicio
+D03,tipo_dia,string,no,Dia laboral o fin de semana
+D03,distance_missing,boolean,no,Indicador de distancia desconocida
+D03,duration_missing,boolean,no,Indicador de duracion desconocida
+D03,has_quality_issue,boolean,no,Incumplimiento de una o mas reglas
+D03,quality_issue_count,integer,no,Cantidad de reglas incumplidas
+D04,trips,long,no,Cantidad de viajes
+D04,electric_trips,long,no,Cantidad de viajes electricos
+D04,member_trips,long,no,Cantidad de viajes de miembros
+D04,c3_trips,long,no,Cantidad de viajes en zona C3
+D04,dispersed_trips,long,no,Cantidad de viajes en movilidad dispersa
+D04,evening_trips,long,no,Cantidad de viajes entre las 16 y 18 horas
+D04,distance_missing_trips,long,no,Cantidad de viajes con distancia desconocida
+D04,complete_station_trips,long,no,Cantidad de viajes con ambas estaciones registradas
+D04,long_trips,long,no,Cantidad de viajes de al menos 30 minutos
+D04,quality_affected_trips,long,no,Cantidad de viajes con incidencias
+D04,duration_sum_min,decimal,no,Suma de duraciones validas
+D04,duration_valid_trips,long,no,Denominador de duracion promedio
+D04,distance_sum_km,decimal,no,Suma de distancias validas
+D04,distance_valid_trips,long,no,Denominador de distancia promedio
+D08,estacion_sk,long,no,Clave sustituta de estacion
+D08,station_id,string,yes,Identificador natural de estacion
+D08,station_name,string,no,Nombre representativo de estacion
+D08,station_missing,boolean,no,Indicador de estacion desconocida
+D09,tiempo_sk,long,no,Clave sustituta de hora calendario
+D09,fecha,date,no,Fecha calendario
+D09,hora,integer,no,Hora calendario
+D10,usuario_sk,long,no,Clave sustituta de categoria de cliente
+D10,cliente,string,no,Categoria de cliente sin identificar personas
+D11,segmento_sk,long,no,Clave sustituta de definicion historica
+D11,codigo_segmento,string,no,Codigo del segmento
+D11,version_definicion,integer,no,Version de la definicion
+D11,vigente_desde,date,no,Inicio inclusivo de vigencia
+D11,vigente_hasta,date,yes,Fin exclusivo de vigencia
+D11,es_actual,boolean,no,Indicador de definicion vigente
+D12,viaje_sk,long,no,Clave sustituta del hecho
+D12,ride_id,string,no,Identificador natural del viaje
+D12,estacion_origen_sk,long,no,Referencia a estacion de origen
+D12,estacion_destino_sk,long,no,Referencia a estacion de destino
+D12,tiempo_sk,long,no,Referencia a dimension tiempo
+D12,usuario_sk,long,no,Referencia a categoria de cliente
+D12,segmento_espacial_sk,long,no,Referencia a segmento espacial
+D12,segmento_comportamiento_sk,long,no,Referencia a segmento de comportamiento
+D12,trip_count,long,no,Medida aditiva de un viaje
+D16,latitude,double,no,Centro de la celda espacial
+D16,longitude,double,no,Centro de la celda espacial
+D16,trips,long,no,Cantidad de viajes de la celda
+D03,estaciones,string,no,Categoria de disponibilidad de identificadores de estaciones

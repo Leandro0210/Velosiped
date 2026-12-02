@@ -1,0 +1,63 @@
+{
+    "status": "passed",
+    "validated_at_utc": "2026-12-02T02:42:29.783451+00:00",
+    "domains": 6,
+    "catalog_assets": 19,
+    "official_delta_tables": 11,
+    "assets_without_owner": 0,
+    "assets_without_steward": 0,
+    "dictionary_fields": 78,
+    "lineage_relationships": 28,
+    "lineage_cycles": 0,
+    "kpis_reconciled": 9,
+    "quality_rules_reconciled": 10,
+    "quality_affected_trips": 506884,
+    "represented_trips": 1552701,
+    "raci_activities": 12,
+    "policies_validated": 3,
+    "historical_report_preserved": true,
+    "role_assignments_are_proposed": true,
+    "central_rbac_deployed": false,
+    "documents": [
+        {
+            "path": "docs/governance/change_management.md",
+            "sha256": "9549cb0e48d4294f21f267d2659dcfd8ad3f71ff5bbe92612bbac476c9f3ed49"
+        },
+        {
+            "path": "docs/governance/data_catalog.csv",
+            "sha256": "2f33bb594b82472cb17283d011b702c51ffca72543b7108ab1cbc3c316bed494"
+        },
+        {
+            "path": "docs/governance/data_dictionary.csv",
+            "sha256": "0f1cd736d8ea4de583abca2e28a34aa680a85cc34c74127b831a011312e83262"
+        },
+        {
+            "path": "docs/governance/data_domains.csv",
+            "sha256": "4ece583d3c1bf2457345486e1421bd0353bd2f5024d9052a739e604b52eb3de3"
+        },
+        {
+            "path": "docs/governance/data_lineage.csv",
+            "sha256": "25b9fede5c2796609e6fd6f2b01b80c8f66918864b6ebb24fda17fc73c9886de"
+        },
+        {
+            "path": "docs/governance/governance_policy.md",
+            "sha256": "302e7cac05588c0aab63199ec4e3333db77a8b054bf8d2fd7c8f875517bd146d"
+        },
+        {
+            "path": "docs/governance/incident_management.md",
+            "sha256": "82396a714386ea8150c68d1e509fdd4900df389fbadd1dbcf827d9a696b1efa3"
+        },
+        {
+            "path": "docs/governance/kpi_lineage.csv",
+            "sha256": "450529211070426dffa5a36b05e64ac0d2660e8e66579da332c79773d64fc966"
+        },
+        {
+            "path": "docs/governance/quality_responsibilities.csv",
+            "sha256": "7339200546c2a968109cfbefd64f2e1249b4c12bbbc729d1852046696c7e6a51"
+        },
+        {
+            "path": "docs/governance/raci.csv",
+            "sha256": "8453a2b95bea072963208c5f281c95b0074dd12cfbe59023a8fe6fc2fc4a2dd6"
+        }
+    ]
+}

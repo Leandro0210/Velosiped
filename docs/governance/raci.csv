@@ -1,0 +1,13 @@
+activity,data_owner,data_steward,data_custodian,governance_lead,consumer
+Approve data definitions,A,R,C,C,I
+Execute ingestion,I,C,R,A,I
+Maintain data catalog,A,R,C,C,I
+Monitor data quality,A,R,C,C,I
+Investigate quality incidents,A,R,R,C,I
+Approve rule changes,A,R,C,C,I
+Execute data recovery,I,C,R,A,I
+Approve model definitions,A,R,C,C,I
+Publish analytical snapshots,A,C,R,C,I
+Review KPI definitions,A,R,C,C,C
+Approve access policies,A,C,R,C,I
+Close governance incidents,A,R,C,C,I

@@ -1,0 +1,10 @@
+kpi_id,raw_fields,silver_fields,gold_numerator,gold_denominator,calculation,serving_asset,consumer
+KPI01,ride_id,ride_id,trips,,SUM,D15,dashboard/data.py
+KPI02,rideable_type,bicicleta,electric_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI03,member_casual,cliente,member_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI04,start_lat|start_lng,zona,c3_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI05,start_lat|start_lng,zona,dispersed_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI06,started_at,start_hour,evening_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI07,start_lat|start_lng|end_lat|end_lng,distance_missing,distance_missing_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI08,start_station_id|end_station_id,estaciones,complete_station_trips,trips,PERCENTAGE,D15,dashboard/data.py
+KPI09,started_at|ended_at,duration_min,long_trips,trips,PERCENTAGE,D15,dashboard/data.py

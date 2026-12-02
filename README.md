@@ -503,3 +503,38 @@ Los componentes productivos propuestos no fueron desplegados.
 - [Decisiones arquitectonicas](docs/architecture/decisions.md)
 - [Inventario de componentes](docs/architecture/component_inventory.csv)
 - [Evidencias de arquitectura](docs/evidence/architecture/)
+
+## Gobierno de datos
+
+Velosiped incorpora un marco documental de gobierno
+de datos con catalogo, diccionario, linaje, calidad,
+responsabilidades y procedimientos de gestion.
+
+| Indicador | Resultado |
+|---|---:|
+| Dominios de datos | 6 |
+| Activos catalogados | 19 |
+| Campos documentados | 78 |
+| Tablas Delta catalogadas | 11 |
+| Relaciones de linaje | 28 |
+| KPIs reconciliados | 9 |
+| Valores de consumo reconciliados | 36 |
+| Reglas de calidad | 10 |
+| Actividades RACI | 12 |
+| Politicas documentadas | 3 |
+
+Los roles organizacionales y las politicas empresariales
+constituyen propuestas para una evolucion productiva.
+
+### Documentacion
+
+- [Catalogo de datos](docs/governance/data_catalog.csv)
+- [Diccionario de datos](docs/governance/data_dictionary.csv)
+- [Dominios y responsables](docs/governance/data_domains.csv)
+- [Linaje de datos](docs/governance/data_lineage.csv)
+- [Linaje de KPIs](docs/governance/kpi_lineage.csv)
+- [Matriz RACI](docs/governance/raci.csv)
+- [Politica de gobierno](docs/governance/governance_policy.md)
+- [Gestion de incidentes](docs/governance/incident_management.md)
+- [Gestion de cambios](docs/governance/change_management.md)
+- [Evidencias](docs/evidence/governance/)

@@ -1,0 +1,11 @@
+rule_id,affected_rows,total_trips,affected_pct,data_owner,data_steward,response
+DQ01,0,1552701,0.0,Responsable de ingenieria de datos,Analista de ingesta,Block publication and investigate identifiers
+DQ02,0,1552701,0.0,Gerente de movilidad,Analista de movilidad,Investigate invalid timestamps
+DQ03,0,1552701,0.0,Gerente de movilidad,Analista de movilidad,Investigate nonpositive durations
+DQ04,1846,1552701,0.11888959947858603,Gerente de movilidad,Analista de movilidad,Flag atypical durations
+DQ05,325460,1552701,20.96089330785515,Gerente de operaciones,Analista de operaciones,Investigate missing origin station
+DQ06,337843,1552701,21.758406802082305,Gerente de operaciones,Analista de operaciones,Investigate missing destination station
+DQ07,0,1552701,0.0,Gerente de movilidad,Analista de movilidad,Investigate invalid origin coordinates
+DQ08,1828,1552701,0.11773032927781975,Gerente de movilidad,Analista de movilidad,Preserve ride and mark unknown distance
+DQ09,0,1552701,0.0,Responsable de ciencia de datos,Analista de modelos,Block publication and reconcile assignments
+DQ10,0,1552701,0.0,Gerente de movilidad,Analista de movilidad,Block publication and validate categories
