@@ -1,0 +1,29 @@
+source_asset,target_asset,transformation,implementation
+D01,D02,Preserve original values and provenance,src/lakehouse/build_bronze.py
+D01,D13,Spatial feature extraction and clustering,src/segmentation/spatial_clustering.py
+D01,D14,Feature preparation and behavior clustering,src/segmentation/profile_behavior.py
+D02,D03,Clean and validate original rides,src/lakehouse/build_silver.py
+D13,D03,Integrate spatial assignments,src/lakehouse/build_silver.py
+D14,D03,Integrate behavior assignments,src/lakehouse/build_silver.py
+D03,D04,Aggregate demand measures,src/lakehouse/build_gold.py
+D03,D05,Aggregate station events,src/lakehouse/build_gold.py
+D04,D06,Calculate historical KPIs,src/lakehouse/build_gold.py
+D03,D07,Aggregate quality flags,src/lakehouse/build_gold.py
+D03,D08,Generate station dimension,src/warehouse/build_dimensions.py
+D03,D09,Generate and validate calendar coverage,src/warehouse/build_dimensions.py
+D03,D10,Define customer categories,src/warehouse/build_dimensions.py
+D03,D11,Define and validate segment categories,src/warehouse/build_dimensions.py
+D03,D12,Create trip facts,src/warehouse/build_facts.py
+D08,D12,Resolve origin and destination keys,src/warehouse/build_facts.py
+D09,D12,Resolve calendar keys,src/warehouse/build_facts.py
+D10,D12,Resolve customer category keys,src/warehouse/build_facts.py
+D11,D12,Resolve historical segment keys,src/warehouse/build_facts.py
+D04,D15,Export demand snapshot,src/dashboard/export_dashboard_data.py
+D03,D16,Aggregate and export spatial cells,src/dashboard/export_spatial_data.py
+D06,D17,Export reference KPIs,src/dashboard/export_dashboard_data.py
+D07,D18,Export quality audit,src/dashboard/export_dashboard_data.py
+D12,D19,Analyze station priority scenario,src/olap/analyze_stations.py
+D08,D19,Resolve station identity,src/olap/analyze_stations.py
+D09,D19,Apply calendar filters,src/olap/analyze_stations.py
+D10,D19,Resolve customer categories,src/olap/analyze_stations.py
+D11,D19,Resolve segment filters,src/olap/analyze_stations.py

@@ -1,0 +1,11 @@
+rule_id,domain_id,threshold_policy,response
+DQ01,DOM01,zero_tolerance,Block publication and investigate identifiers
+DQ02,DOM02,preserve_and_review,Investigate invalid timestamps
+DQ03,DOM02,preserve_and_review,Investigate nonpositive durations
+DQ04,DOM02,preserve_and_review,Flag atypical durations
+DQ05,DOM03,preserve_and_review,Investigate missing origin station
+DQ06,DOM03,preserve_and_review,Investigate missing destination station
+DQ07,DOM02,preserve_and_review,Investigate invalid origin coordinates
+DQ08,DOM02,preserve_and_review,Preserve ride and mark unknown distance
+DQ09,DOM04,zero_tolerance,Block publication and reconcile assignments
+DQ10,DOM02,zero_tolerance,Block publication and validate categories

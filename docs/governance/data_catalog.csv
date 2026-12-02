@@ -1,0 +1,20 @@
+asset_id,asset_name,domain_id,layer,format,grain,location,reference_rows,classification
+D01,Divvy original trips,DOM01,Raw,CSV,One original ride,data/raw,1552701,public_source
+D02,Original trips,DOM01,Bronze,Delta,One original ride,data/lakehouse/bronze/trips_raw,1552701,restricted_analytical
+D03,Clean trips,DOM02,Silver,Delta,One enriched ride,data/lakehouse/silver/trips_clean,1552701,restricted_analytical
+D04,Demand by segment,DOM02,Gold,Delta,Source month date hour time band day type zone behavior segment customer bicycle and model versions,data/lakehouse/gold/demand_by_segment,60570,analytical
+D05,Demand by station,DOM03,Gold,Delta,Source month station and station role,data/lakehouse/gold/demand_by_station,8103,analytical
+D06,Business KPIs,DOM06,Gold,Delta,Period and indicator,data/lakehouse/gold/business_kpis,36,analytical
+D07,Data quality,DOM05,Gold,Delta,Source month and quality rule,data/lakehouse/gold/data_quality,33,analytical
+D08,Station dimension,DOM03,Warehouse,Delta,One station surrogate key,data/lakehouse/gold/star_schema/dim_estacion,2911,analytical
+D09,Time dimension,DOM02,Warehouse,Delta,One calendar hour,data/lakehouse/gold/star_schema/dim_tiempo,2208,analytical
+D10,Customer dimension,DOM02,Warehouse,Delta,One customer category,data/lakehouse/gold/star_schema/dim_usuario,2,analytical
+D11,Segment dimension,DOM04,Warehouse,Delta,One historical segment definition,data/lakehouse/gold/star_schema/dim_segmento,10,analytical
+D12,Trip fact,DOM02,Warehouse,Delta,One ride,data/lakehouse/gold/star_schema/fact_viajes,1552701,restricted_analytical
+D13,Spatial assignments,DOM04,Models,CSV,One occupied spatial cell,artifacts/spatial/spatial_clusters.csv,1498,analytical
+D14,Behavior assignments,DOM04,Models,Parquet,One ride assignment,artifacts/scalable/behavior_assignments.parquet,1552701,restricted_analytical
+D15,Dashboard demand,DOM06,Serving,Parquet,Source month date hour time band day type zone behavior segment customer bicycle and model versions,docs/evidence/dashboard/data/demand.parquet,60570,analytical
+D16,Dashboard spatial demand,DOM06,Serving,Parquet,Date cell zone segment customer and bicycle,docs/evidence/dashboard/data/spatial.parquet,260918,analytical
+D17,Dashboard KPI reference,DOM06,Serving,Parquet,Period and indicator,docs/evidence/dashboard/data/reference_kpis.parquet,36,analytical
+D18,Dashboard quality audit,DOM05,Serving,Parquet,Source month and quality rule,docs/evidence/dashboard/data/quality.parquet,33,analytical
+D19,Priority stations,DOM03,Serving,CSV,One station in historical scenario,docs/evidence/dashboard/data/station_priority_candidates.csv,10,analytical
