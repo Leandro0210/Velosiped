@@ -1,0 +1,15 @@
+{
+    "application": "Velosiped Intelligence",
+    "provider": "Divvy",
+    "city": "Chicago",
+    "timezone": "America/Chicago",
+    "expected_trips": 1552701,
+    "reference_gold_version": 0,
+    "calendar_basis": "trip_start_date",
+    "expected_calendar_start": "2025-03-31",
+    "expected_calendar_end": "2025-06-30",
+    "expected_segment_rows": 60570,
+    "expected_kpi_rows": 36,
+    "expected_quality_rows": 33,
+    "default_top_stations": 10
+}

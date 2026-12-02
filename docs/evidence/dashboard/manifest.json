@@ -1,0 +1,77 @@
+[
+    {
+        "path": "docs/evidence/dashboard/dashboard_test_results.txt",
+        "bytes": 2775,
+        "sha256": "a265cb223ca654939ed6a5d4525323323f14b6702a1db26eb6b4f660947d769f"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/dashboard_data_report.json",
+        "bytes": 1727,
+        "sha256": "631dbd7f2774e1edae8e82637d3daded6789ca5c30a74d13d7c20de989edfa63"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/dashboard_kpi_validation.csv",
+        "bytes": 1875,
+        "sha256": "364fb58f172fff0f0addf22ffecde445807bc68fe878dd473c3bf586b4d5a8b3"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/demand.parquet",
+        "bytes": 1633389,
+        "sha256": "2e621efbc4b56303a3d86c2b1eaaa4a420ebc12e96b0d09437021742689caee9"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/olap_report.json",
+        "bytes": 3228,
+        "sha256": "acc1ebb12c05561dc753aa44c3a4c3a7efcee960580cd4986e9dcbe0ea0aeeae"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/operations_manifest.json",
+        "bytes": 1087,
+        "sha256": "60aef74e547c531428a53cf241980a3ef324fcbc8dde51024b19a9403ecd271c"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/quality.parquet",
+        "bytes": 7817,
+        "sha256": "7f916c48ced3dbf7d868c4b39ac2a90831a2c877a8217a5e408d1551394edfa2"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/reference_kpis.parquet",
+        "bytes": 8490,
+        "sha256": "233060bd93b5c23420848565727fb986e56bd4f302a9553df7b49f4031207d44"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/spatial.parquet",
+        "bytes": 1574107,
+        "sha256": "afe1457955934a46a44cb0461043fba446b4538b1977403eefdbfbf375a76f7f"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/spatial_data_report.json",
+        "bytes": 898,
+        "sha256": "cc351ed5ba8374087d3732ecc5316dd7a228744f92027ccfc5d095c224694dc2"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/station_analysis_report.json",
+        "bytes": 2071,
+        "sha256": "708b4de0e5723de79120e4e08ed7f62116279f60df936c66382f047669147dac"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/station_priority_candidates.csv",
+        "bytes": 1363,
+        "sha256": "08882802f5bf9f313dc5da483a730842de19a517c2bb4d07e72f2df8a0eb5e6e"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/station_top_net_inflow.csv",
+        "bytes": 811,
+        "sha256": "3ad6a576adf9cc2ef873af8087cad4a606dd6482360f3d7a347485720d86c0ed"
+    },
+    {
+        "path": "docs/evidence/dashboard/data/station_top_net_outflow.csv",
+        "bytes": 852,
+        "sha256": "a201a866cebb10b1a662ce00e4837f33d0d48d73acdb459edfdf07c5080a85b8"
+    },
+    {
+        "path": "docs/evidence/dashboard/regression_test_results.txt",
+        "bytes": 9543,
+        "sha256": "d24e92450b8e4c89fb8012e839afe41a7b21ce7a9f3dcdba5af4d21f0370644f"
+    }
+]

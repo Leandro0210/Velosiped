@@ -7,3 +7,7 @@ docs/evidence/olap/** -text
 docs/evidence/olap/manifest.json text eol=lf
 docs/evidence/olap/README.md text eol=lf
 sql/olap/*.sql text eol=lf
+docs/evidence/dashboard/data/** -text whitespace=cr-at-eol
+docs/evidence/dashboard/*.txt text eol=lf
+docs/evidence/dashboard/manifest.json text eol=lf
+docs/evidence/dashboard/screenshots/** -text

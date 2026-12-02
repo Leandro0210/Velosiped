@@ -1,0 +1,11 @@
+estacion_sk,station_id,station_name,station_missing,departures,arrivals,total_events,net_flow,flow_type
+1398,CHI00427,Montrose Harbor,False,494,866,1360,372,Net inflow
+1496,CHI00525,DuSable Lake Shore Dr & North Blvd,False,853,1149,2002,296,Net inflow
+1445,CHI00474,Clark St & Armitage Ave,False,563,810,1373,247,Net inflow
+1253,CHI00281,Clark St & Elm St,False,782,1013,1795,231,Net inflow
+1384,CHI00413,Clark St & Lincoln Ave,False,549,759,1308,210,Net inflow
+1391,CHI00420,Theater on the Lake,False,791,980,1771,189,Net inflow
+1433,CHI00462,Clark St & Schiller St,False,386,556,942,170,Net inflow
+1415,CHI00444,Clark St & North Ave,False,194,357,551,163,Net inflow
+1288,CHI00316,Damen Ave & Chicago Ave,False,199,351,550,152,Net inflow
+1364,CHI00393,Wells St & Evergreen Ave,False,298,449,747,151,Net inflow
