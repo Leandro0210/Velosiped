@@ -1,0 +1,207 @@
+ Container velosiped-verification-analytics-run-407d9a9efd7d Creating
+ Container velosiped-verification-analytics-run-407d9a9efd7d Created
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.3, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace
+plugins: platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 109 items
+
+tests/test_business_artifacts.py::test_business_source_integrity PASSED  [  0%]
+tests/test_business_artifacts.py::test_integrated_segment_matrix PASSED  [  1%]
+tests/test_business_artifacts.py::test_temporal_demand PASSED            [  2%]
+tests/test_business_artifacts.py::test_recommendation_populations PASSED [  3%]
+tests/test_business_artifacts.py::test_recommendation_breakdowns PASSED  [  4%]
+tests/test_business_artifacts.py::test_priority_scores PASSED            [  5%]
+tests/test_business_artifacts.py::test_priority_sensitivity PASSED       [  6%]
+tests/test_business_artifacts.py::test_hypothetical_impact_scenarios PASSED [  7%]
+tests/test_business_artifacts.py::test_population_overlap PASSED         [  8%]
+tests/test_business_artifacts.py::test_business_kpis PASSED              [  9%]
+tests/test_business_artifacts.py::test_action_plan PASSED                [ 10%]
+tests/test_business_artifacts.py::test_business_notebook_and_figures PASSED [ 11%]
+tests/test_eda_artifacts.py::test_dataset_integrity FAILED               [ 11%]
+tests/test_eda_artifacts.py::test_aggregations PASSED                    [ 12%]
+tests/test_eda_artifacts.py::test_ride_identifiers PASSED                [ 13%]
+tests/test_eda_artifacts.py::test_missing_values PASSED                  [ 14%]
+tests/test_eda_artifacts.py::test_duration_distribution PASSED           [ 15%]
+tests/test_eda_artifacts.py::test_spatial_reconciliation PASSED          [ 16%]
+tests/test_eda_artifacts.py::test_notebook_execution PASSED              [ 17%]
+tests/test_eda_artifacts.py::test_generated_figures PASSED               [ 18%]
+tests/test_eda_artifacts.py::test_html_report FAILED                     [ 19%]
+tests/test_factorial_artifacts.py::test_factorial_data_integrity PASSED  [ 20%]
+tests/test_factorial_artifacts.py::test_segment_reconciliation PASSED    [ 21%]
+tests/test_factorial_artifacts.py::test_category_frequencies PASSED      [ 22%]
+tests/test_factorial_artifacts.py::test_mca_eigenvalues PASSED           [ 22%]
+tests/test_factorial_artifacts.py::test_mca_contributions_and_cos2 PASSED [ 23%]
+tests/test_factorial_artifacts.py::test_mfa_group_weights PASSED         [ 24%]
+tests/test_factorial_artifacts.py::test_mfa_eigenvalues_and_contributions PASSED [ 25%]
+tests/test_factorial_artifacts.py::test_rv_matrix PASSED                 [ 26%]
+tests/test_factorial_artifacts.py::test_independent_mathematical_validation PASSED [ 27%]
+tests/test_factorial_artifacts.py::test_rare_category_sensitivity PASSED [ 28%]
+tests/test_factorial_artifacts.py::test_original_association_validation PASSED [ 29%]
+tests/test_factorial_artifacts.py::test_factorial_coordinates PASSED     [ 30%]
+tests/test_factorial_artifacts.py::test_axis_comparison_and_interpretation PASSED [ 31%]
+tests/test_factorial_artifacts.py::test_factorial_business_profiles PASSED [ 32%]
+tests/test_factorial_artifacts.py::test_notebook_figures_and_html PASSED [ 33%]
+tests/test_lakehouse_artifacts.py::test_bronze_source_integrity PASSED   [ 33%]
+tests/test_lakehouse_artifacts.py::test_bronze_transaction_log FAILED    [ 34%]
+tests/test_lakehouse_artifacts.py::test_silver_preserves_all_trips PASSED [ 35%]
+tests/test_lakehouse_artifacts.py::test_silver_quality_rules PASSED      [ 36%]
+tests/test_lakehouse_artifacts.py::test_silver_monthly_quality PASSED    [ 37%]
+tests/test_lakehouse_artifacts.py::test_silver_factorial_reconciliation PASSED [ 38%]
+tests/test_lakehouse_artifacts.py::test_gold_tables_and_grains FAILED    [ 39%]
+tests/test_lakehouse_artifacts.py::test_gold_integrated_demand PASSED    [ 40%]
+tests/test_lakehouse_artifacts.py::test_gold_station_roles PASSED        [ 41%]
+tests/test_lakehouse_artifacts.py::test_gold_kpi_reconciliation PASSED   [ 42%]
+tests/test_lakehouse_artifacts.py::test_gold_quality_reconciliation PASSED [ 43%]
+tests/test_lakehouse_artifacts.py::test_compaction_results PASSED        [ 44%]
+tests/test_lakehouse_artifacts.py::test_compaction_transaction_log FAILED [ 44%]
+tests/test_lakehouse_artifacts.py::test_time_travel_snapshots PASSED     [ 45%]
+tests/test_lakehouse_artifacts.py::test_time_travel_transaction_log FAILED [ 46%]
+tests/test_lakehouse_artifacts.py::test_time_travel_kpis PASSED          [ 47%]
+tests/test_lakehouse_artifacts.py::test_lakehouse_inventory PASSED       [ 48%]
+tests/test_lakehouse_artifacts.py::test_lakehouse_notebook_and_figures PASSED [ 49%]
+tests/test_olap_artifacts.py::test_olap_source_integrity PASSED          [ 50%]
+tests/test_olap_artifacts.py::test_sql_query_integrity PASSED            [ 51%]
+tests/test_olap_artifacts.py::test_rollup_hierarchy PASSED               [ 52%]
+tests/test_olap_artifacts.py::test_drilldown_hierarchy PASSED            [ 53%]
+tests/test_olap_artifacts.py::test_hourly_demand PASSED                  [ 54%]
+tests/test_olap_artifacts.py::test_slice_selection PASSED                [ 55%]
+tests/test_olap_artifacts.py::test_dice_selection PASSED                 [ 55%]
+tests/test_olap_artifacts.py::test_independent_gold_validation PASSED    [ 56%]
+tests/test_olap_artifacts.py::test_station_event_reconciliation PASSED   [ 57%]
+tests/test_olap_artifacts.py::test_station_priority_ranking PASSED       [ 58%]
+tests/test_olap_artifacts.py::test_station_flow_extremes PASSED          [ 59%]
+tests/test_olap_artifacts.py::test_olap_notebook_and_figures PASSED      [ 60%]
+tests/test_scalable_artifacts.py::test_feature_integrity PASSED          [ 61%]
+tests/test_scalable_artifacts.py::test_full_dataset_training FAILED      [ 62%]
+tests/test_scalable_artifacts.py::test_model_selection PASSED            [ 63%]
+tests/test_scalable_artifacts.py::test_behavior_profiles PASSED          [ 64%]
+tests/test_scalable_artifacts.py::test_temporal_reconciliation PASSED    [ 65%]
+tests/test_scalable_artifacts.py::test_benchmark PASSED                  [ 66%]
+tests/test_scalable_artifacts.py::test_behavior_assignments FAILED       [ 66%]
+tests/test_scalable_artifacts.py::test_metric_reference PASSED           [ 67%]
+tests/test_scalable_artifacts.py::test_notebook_execution PASSED         [ 68%]
+tests/test_scalable_artifacts.py::test_figures_and_html PASSED           [ 69%]
+tests/test_spatial_artifacts.py::test_spatial_integrity PASSED           [ 70%]
+tests/test_spatial_artifacts.py::test_trip_reconciliation PASSED         [ 71%]
+tests/test_spatial_artifacts.py::test_experiment_counts PASSED           [ 72%]
+tests/test_spatial_artifacts.py::test_kmeans_selection PASSED            [ 73%]
+tests/test_spatial_artifacts.py::test_dbscan_candidate PASSED            [ 74%]
+tests/test_spatial_artifacts.py::test_dbscan_reproducibility PASSED      [ 75%]
+tests/test_spatial_artifacts.py::test_noise_metrics PASSED               [ 76%]
+tests/test_spatial_artifacts.py::test_optics_reachability PASSED         [ 77%]
+tests/test_spatial_artifacts.py::test_density_profiles PASSED            [ 77%]
+tests/test_spatial_artifacts.py::test_overlap PASSED                     [ 78%]
+tests/test_spatial_artifacts.py::test_business_profiles PASSED           [ 79%]
+tests/test_spatial_artifacts.py::test_geometry PASSED                    [ 80%]
+tests/test_spatial_artifacts.py::test_common_subset_metrics PASSED       [ 81%]
+tests/test_spatial_artifacts.py::test_notebook_execution PASSED          [ 82%]
+tests/test_spatial_artifacts.py::test_spatial_figures_and_html FAILED    [ 83%]
+tests/test_warehouse_artifacts.py::test_dimension_inventory PASSED       [ 84%]
+tests/test_warehouse_artifacts.py::test_dimension_surrogate_keys PASSED  [ 85%]
+tests/test_warehouse_artifacts.py::test_unknown_station_and_original_ids PASSED [ 86%]
+tests/test_warehouse_artifacts.py::test_calendar_coverage PASSED         [ 87%]
+tests/test_warehouse_artifacts.py::test_dimension_source_coverage PASSED [ 88%]
+tests/test_warehouse_artifacts.py::test_fact_grain_and_primary_keys PASSED [ 88%]
+tests/test_warehouse_artifacts.py::test_fact_foreign_keys PASSED         [ 89%]
+tests/test_warehouse_artifacts.py::test_full_fact_reconciliation PASSED  [ 90%]
+tests/test_warehouse_artifacts.py::test_station_role_reconciliation PASSED [ 91%]
+tests/test_warehouse_artifacts.py::test_source_calendar_months PASSED    [ 92%]
+tests/test_warehouse_artifacts.py::test_incomplete_facts_preserved PASSED [ 93%]
+tests/test_warehouse_artifacts.py::test_segment_distribution PASSED      [ 94%]
+tests/test_warehouse_artifacts.py::test_scd2_interval_integrity PASSED   [ 95%]
+tests/test_warehouse_artifacts.py::test_scd2_actual_delta_merge FAILED   [ 96%]
+tests/test_warehouse_artifacts.py::test_scd2_historical_report_preserved PASSED [ 97%]
+tests/test_warehouse_artifacts.py::test_scd2_boundary_resolution PASSED  [ 98%]
+tests/test_warehouse_artifacts.py::test_gold_reconciliation_and_kpis PASSED [ 99%]
+tests/test_warehouse_artifacts.py::test_warehouse_notebook_and_figures PASSED [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_dataset_integrity ____________________________
+tests/test_eda_artifacts.py:42: in test_dataset_integrity
+    assert path.exists()
+E   AssertionError: assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/workspace/data/raw/202504-divvy-tripdata.csv').exists
+_______________________________ test_html_report _______________________________
+tests/test_eda_artifacts.py:168: in test_html_report
+    assert path.exists()
+E   AssertionError: assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/workspace/artifacts/eda/01_eda.executed.html').exists
+_________________________ test_bronze_transaction_log __________________________
+tests/test_lakehouse_artifacts.py:141: in test_bronze_transaction_log
+    actions = delta_actions(path, 0)
+tests/test_lakehouse_artifacts.py:38: in delta_actions
+    assert file.is_file(), file
+E   AssertionError: PosixPath('/workspace/data/lakehouse/bronze/trips_raw/_delta_log/00000000000000000000.json')
+E   assert False
+E    +  where False = is_file()
+E    +    where is_file = PosixPath('/workspace/data/lakehouse/bronze/trips_raw/_delta_log/00000000000000000000.json').is_file
+_________________________ test_gold_tables_and_grains __________________________
+tests/test_lakehouse_artifacts.py:298: in test_gold_tables_and_grains
+    actions = delta_actions(
+tests/test_lakehouse_artifacts.py:38: in delta_actions
+    assert file.is_file(), file
+E   AssertionError: PosixPath('/workspace/data/lakehouse/gold/demand_by_segment/_delta_log/00000000000000000000.json')
+E   assert False
+E    +  where False = is_file()
+E    +    where is_file = PosixPath('/workspace/data/lakehouse/gold/demand_by_segment/_delta_log/00000000000000000000.json').is_file
+_______________________ test_compaction_transaction_log ________________________
+tests/test_lakehouse_artifacts.py:497: in test_compaction_transaction_log
+    initial = delta_actions(path, 0)
+tests/test_lakehouse_artifacts.py:38: in delta_actions
+    assert file.is_file(), file
+E   AssertionError: PosixPath('/workspace/data/lakehouse/silver/trips_clean/_delta_log/00000000000000000000.json')
+E   assert False
+E    +  where False = is_file()
+E    +    where is_file = PosixPath('/workspace/data/lakehouse/silver/trips_clean/_delta_log/00000000000000000000.json').is_file
+_______________________ test_time_travel_transaction_log _______________________
+tests/test_lakehouse_artifacts.py:569: in test_time_travel_transaction_log
+    version_zero = delta_actions(path, 0)
+tests/test_lakehouse_artifacts.py:38: in delta_actions
+    assert file.is_file(), file
+E   AssertionError: PosixPath('/workspace/artifacts/lakehouse/time_travel_demo/_delta_log/00000000000000000000.json')
+E   assert False
+E    +  where False = is_file()
+E    +    where is_file = PosixPath('/workspace/artifacts/lakehouse/time_travel_demo/_delta_log/00000000000000000000.json').is_file
+__________________________ test_full_dataset_training __________________________
+tests/test_scalable_artifacts.py:83: in test_full_dataset_training
+    assert (
+E   AssertionError: assert False
+E    +  where False = is_dir()
+E    +    where is_dir = ((PosixPath('/workspace/artifacts/scalable') / 'models') / 'k_2').is_dir
+__________________________ test_behavior_assignments ___________________________
+tests/test_scalable_artifacts.py:274: in test_behavior_assignments
+    assert (
+E   AssertionError: assert False
+E    +  where False = is_dir()
+E    +    where is_dir = (PosixPath('/workspace/artifacts/scalable') / 'behavior_assignments.parquet').is_dir
+________________________ test_spatial_figures_and_html _________________________
+tests/test_spatial_artifacts.py:328: in test_spatial_figures_and_html
+    assert html.exists()
+E   AssertionError: assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/workspace/artifacts/spatial/02_spatial_clustering.executed.html').exists
+_________________________ test_scd2_actual_delta_merge _________________________
+tests/test_warehouse_artifacts.py:319: in test_scd2_actual_delta_merge
+    actions = transaction(
+tests/test_warehouse_artifacts.py:39: in transaction
+    assert path.exists(), path
+E   AssertionError: PosixPath('/workspace/data/lakehouse/gold/star_schema/dim_segmento/_delta_log/00000000000000000002.json')
+E   assert False
+E    +  where False = exists()
+E    +    where exists = PosixPath('/workspace/data/lakehouse/gold/star_schema/dim_segmento/_delta_log/00000000000000000002.json').exists
+=========================== short test summary info ============================
+FAILED tests/test_eda_artifacts.py::test_dataset_integrity - AssertionError: ...
+FAILED tests/test_eda_artifacts.py::test_html_report - AssertionError: assert...
+FAILED tests/test_lakehouse_artifacts.py::test_bronze_transaction_log - Asser...
+FAILED tests/test_lakehouse_artifacts.py::test_gold_tables_and_grains - Asser...
+FAILED tests/test_lakehouse_artifacts.py::test_compaction_transaction_log - A...
+FAILED tests/test_lakehouse_artifacts.py::test_time_travel_transaction_log - ...
+FAILED tests/test_scalable_artifacts.py::test_full_dataset_training - Asserti...
+FAILED tests/test_scalable_artifacts.py::test_behavior_assignments - Assertio...
+FAILED tests/test_spatial_artifacts.py::test_spatial_figures_and_html - Asser...
+FAILED tests/test_warehouse_artifacts.py::test_scd2_actual_delta_merge - Asse...
+======================== 10 failed, 99 passed in 21.76s ========================

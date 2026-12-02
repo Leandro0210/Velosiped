@@ -1,0 +1,255 @@
+ Image velosiped-verification-dashboard Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 735B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 654B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 5.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 61.21kB 0.0s done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#6 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt requirements.lock.txt ./
+#8 DONE 0.0s
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.lock.txt -r requirements.txt     && pip check
+#9 2.951 Collecting altair==5.5.0 (from -r requirements.lock.txt (line 1))
+#9 3.253   Downloading altair-5.5.0-py3-none-any.whl.metadata (11 kB)
+#9 3.348 Collecting attrs==26.1.0 (from -r requirements.lock.txt (line 2))
+#9 3.411   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#9 3.492 Collecting blinker==1.9.0 (from -r requirements.lock.txt (line 3))
+#9 3.548   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#9 3.651 Collecting cachetools==5.5.2 (from -r requirements.lock.txt (line 4))
+#9 3.709   Downloading cachetools-5.5.2-py3-none-any.whl.metadata (5.4 kB)
+#9 3.811 Collecting certifi==2026.11.20 (from -r requirements.lock.txt (line 5))
+#9 3.873   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#9 4.289 Collecting charset-normalizer==3.5.3 (from -r requirements.lock.txt (line 6))
+#9 4.351   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#9 4.412      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 654.5 kB/s eta 0:00:00
+#9 4.494 Collecting click==8.5.1 (from -r requirements.lock.txt (line 7))
+#9 4.552   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 4.631 Collecting gitdb==4.0.12 (from -r requirements.lock.txt (line 8))
+#9 4.697   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+#9 4.792 Collecting GitPython==3.2.1 (from -r requirements.lock.txt (line 9))
+#9 4.875   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+#9 4.993 Collecting idna==3.20 (from -r requirements.lock.txt (line 10))
+#9 5.069   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 5.159 Collecting Jinja2==3.1.6 (from -r requirements.lock.txt (line 11))
+#9 5.222   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#9 5.309 Collecting jsonschema==4.26.0 (from -r requirements.lock.txt (line 12))
+#9 5.367   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#9 5.453 Collecting jsonschema-specifications==2025.9.1 (from -r requirements.lock.txt (line 13))
+#9 5.508   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#9 5.584 Collecting markdown-it-py==4.3.0 (from -r requirements.lock.txt (line 14))
+#9 5.640   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+#9 5.812 Collecting MarkupSafe==3.0.4 (from -r requirements.lock.txt (line 15))
+#9 5.869   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 5.947 Collecting mdurl==0.1.2 (from -r requirements.lock.txt (line 16))
+#9 6.006   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#9 6.157 Collecting narwhals==2.30.0 (from -r requirements.lock.txt (line 17))
+#9 6.221   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+#9 6.768 Collecting numpy==1.26.4 (from -r requirements.lock.txt (line 18))
+#9 6.836   Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#9 6.991      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.0/61.0 kB 462.3 kB/s eta 0:00:00
+#9 7.080 Collecting packaging==24.2 (from -r requirements.lock.txt (line 19))
+#9 7.137   Downloading packaging-24.2-py3-none-any.whl.metadata (3.2 kB)
+#9 7.681 Collecting pandas==2.2.3 (from -r requirements.lock.txt (line 20))
+#9 7.746   Downloading pandas-2.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+#9 7.836      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.9/89.9 kB 1.1 MB/s eta 0:00:00
+#9 8.427 Collecting pillow==11.3.0 (from -r requirements.lock.txt (line 21))
+#9 8.498   Downloading pillow-11.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.0 kB)
+#9 8.620 Collecting plotly==5.24.1 (from -r requirements.lock.txt (line 22))
+#9 8.684   Downloading plotly-5.24.1-py3-none-any.whl.metadata (7.3 kB)
+#9 9.150 Collecting protobuf==5.29.6 (from -r requirements.lock.txt (line 23))
+#9 9.209   Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl.metadata (592 bytes)
+#9 9.425 Collecting pyarrow==17.0.0 (from -r requirements.lock.txt (line 24))
+#9 9.493   Downloading pyarrow-17.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+#9 9.573 Collecting pydeck==0.9.3 (from -r requirements.lock.txt (line 25))
+#9 9.638   Downloading pydeck-0.9.3-py2.py3-none-any.whl.metadata (4.2 kB)
+#9 9.726 Collecting Pygments==2.21.0 (from -r requirements.lock.txt (line 26))
+#9 9.785   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#9 9.880 Collecting python-dateutil==4.0.0 (from -r requirements.lock.txt (line 27))
+#9 9.934   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#9 10.06 Collecting pytz==2026.6 (from -r requirements.lock.txt (line 28))
+#9 10.12   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+#9 10.23 Collecting referencing==0.37.0 (from -r requirements.lock.txt (line 29))
+#9 10.28   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#9 10.37 Collecting requests==2.34.2 (from -r requirements.lock.txt (line 30))
+#9 10.43   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#9 10.57 Collecting rich==13.9.4 (from -r requirements.lock.txt (line 31))
+#9 10.62   Downloading rich-13.9.4-py3-none-any.whl.metadata (18 kB)
+#9 11.47 Collecting rpds-py==2026.9.1 (from -r requirements.lock.txt (line 32))
+#9 11.53   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#9 11.66 Collecting smmap==5.0.3 (from -r requirements.lock.txt (line 33))
+#9 11.73   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+#9 11.88 Collecting streamlit==1.41.1 (from -r requirements.lock.txt (line 34))
+#9 11.95   Downloading streamlit-1.41.1-py2.py3-none-any.whl.metadata (8.5 kB)
+#9 12.03 Collecting tenacity==9.2.1 (from -r requirements.lock.txt (line 35))
+#9 12.08   Downloading tenacity-9.2.1-py3-none-any.whl.metadata (1.4 kB)
+#9 12.15 Collecting toml==0.10.2 (from -r requirements.lock.txt (line 36))
+#9 12.21   Downloading toml-0.10.2-py2.py3-none-any.whl.metadata (7.1 kB)
+#9 12.34 Collecting tornado==6.6.1 (from -r requirements.lock.txt (line 37))
+#9 12.43   Downloading tornado-6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+#9 12.53 Collecting typing_extensions==4.16.0 (from -r requirements.lock.txt (line 38))
+#9 12.60   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 12.68 Collecting tzdata==2026.6 (from -r requirements.lock.txt (line 39))
+#9 12.74   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 12.87 Collecting urllib3==2.8.0 (from -r requirements.lock.txt (line 40))
+#9 12.94   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#9 13.15 Collecting watchdog==6.0.0 (from -r requirements.lock.txt (line 41))
+#9 13.22   Downloading watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl.metadata (44 kB)
+#9 13.24      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.3/44.3 kB 1.9 MB/s eta 0:00:00
+#9 14.22 Downloading altair-5.5.0-py3-none-any.whl (731 kB)
+#9 15.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 731.2/731.2 kB 804.4 kB/s eta 0:00:00
+#9 15.19 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#9 15.24    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 67.5/67.5 kB 1.4 MB/s eta 0:00:00
+#9 15.30 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#9 15.37 Downloading cachetools-5.5.2-py3-none-any.whl (10 kB)
+#9 15.43 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#9 15.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 1.4 MB/s eta 0:00:00
+#9 15.59 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#9 15.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 1.2 MB/s eta 0:00:00
+#9 15.86 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 15.95    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 1.4 MB/s eta 0:00:00
+#9 16.01 Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+#9 16.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.8/62.8 kB 1.7 MB/s eta 0:00:00
+#9 16.11 Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+#9 16.28    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 231.5/231.5 kB 1.4 MB/s eta 0:00:00
+#9 16.34 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 16.38    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 1.9 MB/s eta 0:00:00
+#9 16.44 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#9 16.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 1.5 MB/s eta 0:00:00
+#9 16.59 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#9 16.65    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.6/90.6 kB 1.5 MB/s eta 0:00:00
+#9 16.71 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#9 16.78 Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+#9 16.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 97.0/97.0 kB 1.5 MB/s eta 0:00:00
+#9 16.90 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 16.97 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#9 17.04 Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+#9 17.40    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.2/510.2 kB 1.4 MB/s eta 0:00:00
+#9 17.46 Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+#9 25.64    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 2.8 MB/s eta 0:00:00
+#9 25.70 Downloading packaging-24.2-py3-none-any.whl (65 kB)
+#9 25.71    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.5/65.5 kB 8.4 MB/s eta 0:00:00
+#9 25.77 Downloading pandas-2.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+#9 27.97    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.1/13.1 MB 6.1 MB/s eta 0:00:00
+#9 28.04 Downloading pillow-11.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.6 MB)
+#9 28.72    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 9.7 MB/s eta 0:00:00
+#9 28.78 Downloading plotly-5.24.1-py3-none-any.whl (19.1 MB)
+#9 30.35    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19.1/19.1 MB 12.5 MB/s eta 0:00:00
+#9 30.41 Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl (320 kB)
+#9 30.44    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 320.5/320.5 kB 13.6 MB/s eta 0:00:00
+#9 30.51 Downloading pyarrow-17.0.0-cp311-cp311-manylinux_2_28_x86_64.whl (39.9 MB)
+#9 33.18    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.9/39.9 MB 15.7 MB/s eta 0:00:00
+#9 33.24 Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)
+#9 33.96    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 16.2 MB/s eta 0:00:00
+#9 34.03 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#9 34.09    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 23.3 MB/s eta 0:00:00
+#9 34.15 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#9 34.16    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.9/92.9 kB 10.3 MB/s eta 0:00:00
+#9 34.22 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#9 34.25    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 506.3/506.3 kB 18.1 MB/s eta 0:00:00
+#9 34.33 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#9 34.39 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#9 34.40    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 22.1 MB/s eta 0:00:00
+#9 34.45 Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+#9 34.47    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 242.4/242.4 kB 21.1 MB/s eta 0:00:00
+#9 34.53 Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+#9 34.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 375.4/375.4 kB 13.5 MB/s eta 0:00:00
+#9 34.62 Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+#9 34.69 Downloading streamlit-1.41.1-py2.py3-none-any.whl (9.1 MB)
+#9 35.27    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.1/9.1 MB 15.9 MB/s eta 0:00:00
+#9 35.34 Downloading tenacity-9.2.1-py3-none-any.whl (32 kB)
+#9 35.40 Downloading toml-0.10.2-py2.py3-none-any.whl (16 kB)
+#9 35.46 Downloading tornado-6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (534 kB)
+#9 35.51    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 534.5/534.5 kB 12.6 MB/s eta 0:00:00
+#9 35.57 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 35.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 12.8 MB/s eta 0:00:00
+#9 35.64 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 35.66    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.2/348.2 kB 18.6 MB/s eta 0:00:00
+#9 35.73 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#9 35.73    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 39.6 MB/s eta 0:00:00
+#9 35.81 Downloading watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl (79 kB)
+#9 35.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.1/79.1 kB 25.1 MB/s eta 0:00:00
+#9 37.05 Installing collected packages: pytz, watchdog, urllib3, tzdata, typing_extensions, tornado, toml, tenacity, smmap, rpds-py, Pygments, protobuf, pillow, packaging, numpy, narwhals, mdurl, MarkupSafe, idna, click, charset-normalizer, certifi, cachetools, blinker, attrs, requests, referencing, python-dateutil, pyarrow, plotly, markdown-it-py, Jinja2, gitdb, rich, pydeck, pandas, jsonschema-specifications, GitPython, jsonschema, altair, streamlit
+#9 40.27   Attempting uninstall: packaging
+#9 40.27     Found existing installation: packaging 26.4
+#9 40.29     Uninstalling packaging-26.4:
+#9 40.32       Successfully uninstalled packaging-26.4
+#9 70.66 Successfully installed GitPython-3.2.1 Jinja2-3.1.6 MarkupSafe-3.0.4 Pygments-2.21.0 altair-5.5.0 attrs-26.1.0 blinker-1.9.0 cachetools-5.5.2 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 gitdb-4.0.12 idna-3.20 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 markdown-it-py-4.3.0 mdurl-0.1.2 narwhals-2.30.0 numpy-1.26.4 packaging-24.2 pandas-2.2.3 pillow-11.3.0 plotly-5.24.1 protobuf-5.29.6 pyarrow-17.0.0 pydeck-0.9.3 python-dateutil-4.0.0 pytz-2026.6 referencing-0.37.0 requests-2.34.2 rich-13.9.4 rpds-py-2026.9.1 smmap-5.0.3 streamlit-1.41.1 tenacity-9.2.1 toml-0.10.2 tornado-6.6.1 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 watchdog-6.0.0
+#9 70.66 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#9 71.05
+#9 71.05 [notice] A new release of pip is available: 24.0 -> 26.3
+#9 71.05 [notice] To update, run: pip install --upgrade pip
+#9 73.88 No broken requirements found.
+#9 DONE 75.9s
+
+#10 [5/5] COPY . .
+#10 DONE 0.8s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 25.7s done
+#11 exporting manifest sha256:e6fac4f94e56ace867a10c678db09be47f04afd77d74426540c2fc3996dcea05 0.0s done
+#11 exporting config sha256:2ccf2dd4d9ebd5876ce671a85e47db8c5dc3bcab0a1f904d6e6639b3495f437c 0.0s done
+#11 exporting attestation manifest sha256:333e963bd656cb566d9506dcb7c2e6e2c34b2c4043820619b6ed30add79a7990
+#11 exporting attestation manifest sha256:333e963bd656cb566d9506dcb7c2e6e2c34b2c4043820619b6ed30add79a7990 0.1s done
+#11 exporting manifest list sha256:aa7186b806f79d2b9a25cf11d68f299338fc061e9095eddf5b381b63e95941e5 0.0s done
+#11 naming to docker.io/library/velosiped-verification-dashboard:latest done
+#11 unpacking to docker.io/library/velosiped-verification-dashboard:latest
+#11 unpacking to docker.io/library/velosiped-verification-dashboard:latest 16.8s done
+#11 DONE 42.8s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.2s
+ Image velosiped-verification-dashboard Built
+ Container velosiped-verification-dashboard-run-044b83c91e47 Creating
+ Container velosiped-verification-dashboard-run-044b83c91e47 Created
+2026-12-02 02:52:02.448 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-02 02:52:02.462 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-02 02:52:02.855 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-02 02:52:03.569 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+test_01_dataset (test_dashboard.DashboardDataTests.test_01_dataset) ... ok
+test_02_reference_kpis (test_dashboard.DashboardDataTests.test_02_reference_kpis) ... ok
+test_03_global_kpis (test_dashboard.DashboardDataTests.test_03_global_kpis) ... ok
+test_04_calendar_filter (test_dashboard.DashboardDataTests.test_04_calendar_filter) ... ok
+test_05_combined_filters (test_dashboard.DashboardDataTests.test_05_combined_filters) ... ok
+test_06_electric_filter (test_dashboard.DashboardDataTests.test_06_electric_filter) ... ok
+test_07_member_filter (test_dashboard.DashboardDataTests.test_07_member_filter) ... ok
+test_08_empty_selection (test_dashboard.DashboardDataTests.test_08_empty_selection) ... ok
+test_09_spatial_integrity (test_dashboard.DashboardDataTests.test_09_spatial_integrity) ... ok
+test_10_behavior_profiles (test_dashboard.DashboardDataTests.test_10_behavior_profiles) ... ok
+test_11_weighted_means (test_dashboard.DashboardDataTests.test_11_weighted_means) ... ok
+test_12_quality (test_dashboard.DashboardDataTests.test_12_quality) ... ok
+test_13_station_candidates (test_dashboard.DashboardDataTests.test_13_station_candidates) ... ok
+test_14_station_balance (test_dashboard.DashboardDataTests.test_14_station_balance) ... ok
+test_15_all_modules (test_dashboard.DashboardInterfaceTests.test_15_all_modules) ... 2026-12-02 02:52:04.375 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_16_global_filters (test_dashboard.DashboardInterfaceTests.test_16_global_filters) ... 2026-12-02 02:52:11.252 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_17_dynamic_dice (test_dashboard.DashboardInterfaceTests.test_17_dynamic_dice) ... 2026-12-02 02:52:13.772 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_18_empty_interface (test_dashboard.DashboardInterfaceTests.test_18_empty_interface) ... 2026-12-02 02:52:17.831 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 16.351s
+
+OK

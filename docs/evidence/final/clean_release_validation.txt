@@ -1,0 +1,30 @@
+[OK] architecture 5 documents
+[OK] governance 10 documents
+[OK] architecture 3 evidence files
+[OK] governance 5 evidence files
+[OK] dashboard 15 evidence files
+[OK] olap 29 evidence files
+[OK] All 17 Delta transactions verified
+[OK] Historical SCD reports preserved
+[OK] Analytical results reconciled
+[OK] Source notebooks: 8
+[OK] Executed notebooks: 8
+[OK] Evidence figures: 67
+{
+  "status": "passed",
+  "git_revision": "26be07e0f850bf6c18be25abecbaddc6cbc7e37c",
+  "manifest_and_document_checks": 84,
+  "delta_transactions_verified": 17,
+  "historical_report_preserved": true,
+  "represented_trips": 1552701,
+  "source_notebooks": 8,
+  "executed_notebooks": 8,
+  "evidence_figures": 67,
+  "dashboard_kpis": 9,
+  "catalog_assets": 19,
+  "quality_rules": 10,
+  "production_streaming_deployed": false,
+  "full_pipeline_rebuilt": false,
+  "validation_scope": "Versioned release evidence"
+}
+[OK] Release evidence validation completed
