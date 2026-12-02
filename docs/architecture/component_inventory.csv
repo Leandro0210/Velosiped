@@ -1,0 +1,28 @@
+id,component,layer,status,reference
+A01,Divvy CSV,Source,implemented,src/ingestion/download_data.py
+A02,Batch ingestion,Ingestion,implemented,src/ingestion/download_data.py
+A03,Exploratory analysis,Processing,implemented,notebooks/01_eda.ipynb
+A04,Spatial clustering,Processing,implemented,notebooks/02_spatial_clustering.ipynb
+A05,Scalable clustering,Processing,implemented,notebooks/03_scalable_clustering.ipynb
+A06,Factorial analysis,Processing,implemented,notebooks/04_factorial_analysis.ipynb
+A07,Business intelligence,Analytics,implemented,notebooks/05_business_intelligence.ipynb
+A08,Delta Medallion,Storage,implemented,notebooks/06_lakehouse_medallion.ipynb
+A09,Star schema and SCD2,Storage,implemented,notebooks/07_dimensional_model.ipynb
+A10,OLAP,Analytics,implemented,notebooks/08_olap_analysis.ipynb
+A11,Parquet consumption,Serving,implemented,src/dashboard/export_dashboard_data.py
+A12,Management dashboard,Serving,implemented,dashboard/app.py
+A13,Data quality,Governance,implemented,config/data_quality_rules.json
+A14,Automated validations,Governance,implemented,dashboard/test_dashboard.py
+P01,GPS telemetry gateway,Ingestion,proposed,docs/architecture/target_architecture.md
+P02,GBFS collector,Ingestion,proposed,docs/architecture/target_architecture.md
+P03,Kafka cluster,Ingestion,proposed,docs/architecture/target_architecture.md
+P04,Structured Streaming,Processing,proposed,docs/architecture/target_architecture.md
+P05,Distributed Spark cluster,Processing,proposed,docs/architecture/scalability_resilience.md
+P06,Cloud object storage,Storage,proposed,docs/architecture/target_architecture.md
+P07,Operational availability tables,Storage,proposed,docs/architecture/target_architecture.md
+P08,Central model registry,Analytics,proposed,docs/architecture/target_architecture.md
+P09,Operational availability dashboard,Serving,proposed,docs/architecture/target_architecture.md
+P10,Workflow orchestration,Processing,proposed,docs/architecture/decisions.md
+P11,High availability deployment,Infrastructure,proposed,docs/architecture/scalability_resilience.md
+P12,Central observability,Governance,proposed,docs/architecture/target_architecture.md
+P13,Central access management,Governance,proposed,docs/architecture/target_architecture.md

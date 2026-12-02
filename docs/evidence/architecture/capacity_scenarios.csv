@@ -1,0 +1,4 @@
+vehicles,event_interval_seconds,event_bytes,events_per_second,events_per_day,daily_gb,retention_days,replication_factor,replicated_retention_gb,scenario_type
+1000,30,500,33.333333333333336,2880000,1.44,7,3,30.24,hypothetical
+10000,30,500,333.3333333333333,28800000,14.4,7,3,302.4,hypothetical
+50000,30,500,1666.6666666666667,144000000,72.0,7,3,1512.0,hypothetical
