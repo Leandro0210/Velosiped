@@ -1,0 +1,28 @@
+{
+    "status": "passed",
+    "generated_at_utc": "2026-12-02T00:45:55.175073+00:00",
+    "source_table": "silver",
+    "source_delta_version": 1,
+    "spatial_model": "OPTICS",
+    "spatial_model_version": "optics_v1",
+    "grid_size_degrees": 0.005,
+    "spatial_cells": 1498,
+    "represented_trips": 1552701,
+    "aggregated_rows": 260918,
+    "validated_filter_combinations": 4567,
+    "filter_combination_mismatches": 0,
+    "zone_totals": {
+        "C0": 1012,
+        "C1": 1216,
+        "C2": 62830,
+        "C3": 1128557,
+        "C4": 3031,
+        "Movilidad dispersa": 356055
+    },
+    "demand_sha256": "2e621efbc4b56303a3d86c2b1eaaa4a420ebc12e96b0d09437021742689caee9",
+    "file": "spatial.parquet",
+    "bytes": 1574107,
+    "sha256": "afe1457955934a46a44cb0461043fba446b4538b1977403eefdbfbf375a76f7f",
+    "delta_tables_modified": false,
+    "elapsed_seconds": 52.54641304699999
+}

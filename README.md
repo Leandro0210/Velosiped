@@ -422,3 +422,47 @@ la redistribucion de bicicletas.
 
 Las recomendaciones operativas requieren validacion
 adicional de inventario y capacidad de estaciones.
+
+## Dashboard gerencial interactivo
+
+Velosiped Intelligence permite explorar los resultados
+del proyecto mediante una aplicacion Streamlit.
+
+### Modulos
+
+- Resumen ejecutivo.
+- Inteligencia espacial.
+- Comportamiento.
+- OLAP y operaciones.
+- Calidad y trazabilidad.
+
+| Indicador tecnico | Resultado |
+|---|---:|
+| Viajes representados | 1552701 |
+| Modulos funcionales | 5 |
+| KPIs dinamicos | 9 |
+| Celdas espaciales | 1498 |
+| Combinaciones espaciales verificadas | 4567 |
+| Discrepancias de reconciliacion | 0 |
+| Nuevas pruebas aprobadas | 18 |
+| Pruebas acumuladas | 127 |
+
+### Ejecutar el dashboard
+
+Desde la raiz del repositorio:
+
+~~~bash
+mkdir -p artifacts/dashboard
+cp docs/evidence/dashboard/data/* artifacts/dashboard/
+docker compose -f compose.dashboard.yaml up --build -d
+~~~
+
+Abrir http://localhost:8501.
+
+### Evidencias
+
+- [Documentacion del dashboard](docs/evidence/dashboard/README.md)
+- [Datos de consumo](docs/evidence/dashboard/data/)
+- [Pruebas del dashboard](docs/evidence/dashboard/dashboard_test_results.txt)
+- [Pruebas de regresion](docs/evidence/dashboard/regression_test_results.txt)
+- [Manifiesto de integridad](docs/evidence/dashboard/manifest.json)

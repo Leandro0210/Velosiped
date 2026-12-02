@@ -1,0 +1,57 @@
+{
+    "status": "passed",
+    "application": "Velosiped Intelligence",
+    "provider": "Divvy",
+    "city": "Chicago",
+    "timezone": "America/Chicago",
+    "generated_at_utc": "2026-12-02T00:30:11.659673+00:00",
+    "source_period": "202504-202506",
+    "calendar_start": "2025-03-31",
+    "calendar_end": "2025-06-30",
+    "represented_trips": 1552701,
+    "aggregated_rows": 60570,
+    "compression_factor": 25.634819217434373,
+    "row_reduction_pct": 96.09905577442147,
+    "source_versions": {
+        "gold_segment": 0,
+        "gold_kpis": 0,
+        "gold_quality": 0
+    },
+    "calendar_months": {
+        "202503": 11,
+        "202504": 371376,
+        "202505": 502615,
+        "202506": 678699
+    },
+    "validated_kpis": 36,
+    "kpi_mismatches": 0,
+    "quality_rows": 33,
+    "delta_tables_modified": false,
+    "files": [
+        {
+            "file": "demand.parquet",
+            "source_table": "gold_segment",
+            "delta_version": 0,
+            "rows": 60570,
+            "bytes": 1633389,
+            "sha256": "2e621efbc4b56303a3d86c2b1eaaa4a420ebc12e96b0d09437021742689caee9"
+        },
+        {
+            "file": "reference_kpis.parquet",
+            "source_table": "gold_kpis",
+            "delta_version": 0,
+            "rows": 36,
+            "bytes": 8490,
+            "sha256": "233060bd93b5c23420848565727fb986e56bd4f302a9553df7b49f4031207d44"
+        },
+        {
+            "file": "quality.parquet",
+            "source_table": "gold_quality",
+            "delta_version": 0,
+            "rows": 33,
+            "bytes": 7817,
+            "sha256": "7f916c48ced3dbf7d868c4b39ac2a90831a2c877a8217a5e408d1551394edfa2"
+        }
+    ],
+    "elapsed_seconds": 63.87520674100001
+}

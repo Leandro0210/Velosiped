@@ -1,0 +1,31 @@
+2026-12-02 01:35:31.551 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-02 01:35:31.558 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-02 01:35:31.874 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-02 01:35:32.181 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+test_01_dataset (test_dashboard.DashboardDataTests.test_01_dataset) ... ok
+test_02_reference_kpis (test_dashboard.DashboardDataTests.test_02_reference_kpis) ... ok
+test_03_global_kpis (test_dashboard.DashboardDataTests.test_03_global_kpis) ... ok
+test_04_calendar_filter (test_dashboard.DashboardDataTests.test_04_calendar_filter) ... ok
+test_05_combined_filters (test_dashboard.DashboardDataTests.test_05_combined_filters) ... ok
+test_06_electric_filter (test_dashboard.DashboardDataTests.test_06_electric_filter) ... ok
+test_07_member_filter (test_dashboard.DashboardDataTests.test_07_member_filter) ... ok
+test_08_empty_selection (test_dashboard.DashboardDataTests.test_08_empty_selection) ... ok
+test_09_spatial_integrity (test_dashboard.DashboardDataTests.test_09_spatial_integrity) ... ok
+test_10_behavior_profiles (test_dashboard.DashboardDataTests.test_10_behavior_profiles) ... ok
+test_11_weighted_means (test_dashboard.DashboardDataTests.test_11_weighted_means) ... ok
+test_12_quality (test_dashboard.DashboardDataTests.test_12_quality) ... ok
+test_13_station_candidates (test_dashboard.DashboardDataTests.test_13_station_candidates) ... ok
+test_14_station_balance (test_dashboard.DashboardDataTests.test_14_station_balance) ... ok
+test_15_all_modules (test_dashboard.DashboardInterfaceTests.test_15_all_modules) ... 2026-12-02 01:35:32.633 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_16_global_filters (test_dashboard.DashboardInterfaceTests.test_16_global_filters) ... 2026-12-02 01:35:40.351 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_17_dynamic_dice (test_dashboard.DashboardInterfaceTests.test_17_dynamic_dice) ... 2026-12-02 01:35:45.757 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_18_empty_interface (test_dashboard.DashboardInterfaceTests.test_18_empty_interface) ... 2026-12-02 01:35:52.341 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 22.836s
+
+OK

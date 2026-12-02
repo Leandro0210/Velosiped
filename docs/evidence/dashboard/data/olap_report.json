@@ -1,0 +1,108 @@
+{
+    "status": "passed",
+    "analysis_scope": {
+        "expected_trips": 1552701,
+        "timezone": "America/Chicago",
+        "calendar_basis": "trip_start_date",
+        "focus_month": "202506",
+        "focus_zone": "C3",
+        "dice_behavior_segments": [
+            "B0",
+            "B2"
+        ],
+        "dice_hours": [
+            16,
+            17,
+            18
+        ],
+        "dice_day_type": "Laboral",
+        "dice_bicycle_types": [
+            "classic_bike",
+            "electric_bike"
+        ],
+        "top_stations": 10
+    },
+    "calendar_basis": "trip_start_date",
+    "source_versions": {
+        "dim_estacion": 0,
+        "dim_tiempo": 1,
+        "dim_usuario": 0,
+        "dim_segmento": 2,
+        "fact_viajes": 0
+    },
+    "source_statistics": {
+        "rows": 1552701,
+        "unique_rides": 1552701,
+        "trips": 1552701
+    },
+    "operations": [
+        "roll-up",
+        "drill-down",
+        "slice",
+        "dice"
+    ],
+    "queries_executed": 5,
+    "executions": [
+        {
+            "query": "01_rollup.sql",
+            "rows": 8,
+            "elapsed_seconds": 6.521045145999992,
+            "sql_sha256": "0951bae165a4eef495b460d898db119eb7c6cfb16a6cad84b29cace208dbc922",
+            "output": "01_rollup.csv"
+        },
+        {
+            "query": "02_drilldown.sql",
+            "rows": 751,
+            "elapsed_seconds": 1.4219372670000041,
+            "sql_sha256": "e86f489082a958bd0d93ed75b835ac21b41b0704b523e12e1bd6d91c8641c690",
+            "output": "02_drilldown.csv"
+        },
+        {
+            "query": "03_hourly_demand.sql",
+            "rows": 24,
+            "elapsed_seconds": 1.237703874999994,
+            "sql_sha256": "c1def5c68ece1444058fed6c5e1adf124805bb40ef4d91bc5329a7c2692e0124",
+            "output": "03_hourly_demand.csv"
+        },
+        {
+            "query": "04_slice.sql",
+            "rows": 30,
+            "elapsed_seconds": 2.170042299000002,
+            "sql_sha256": "6b99a37d5fea8426286d0969cd602430a91580d139e107b2a40001e47bcd178f",
+            "output": "04_slice.csv"
+        },
+        {
+            "query": "05_dice.sql",
+            "rows": 24,
+            "elapsed_seconds": 2.308550632999996,
+            "sql_sha256": "cca7017e0bcd84ffa6059547a3d9d1c5369442e73958b2a4da9092680614a0de",
+            "output": "05_dice.csv"
+        }
+    ],
+    "validation": {
+        "calendar_month_totals": {
+            "202503": 11,
+            "202504": 371376,
+            "202505": 502615,
+            "202506": 678699
+        },
+        "peak_month": "202506",
+        "peak_month_trips": 678699,
+        "peak_day": "2025-06-28",
+        "peak_day_trips": 31913,
+        "peak_hour": 17,
+        "peak_hour_trips": 69573,
+        "slice_trips": 502105,
+        "slice_share_of_focus_month": 73.98051271624092,
+        "dice_trips": 91985,
+        "dice_share_of_slice": 18.319873333266948,
+        "dice_share_of_focus_month": 13.553136220916784,
+        "dice_combinations": 24,
+        "rollup_reconciled": true,
+        "drilldown_reconciled": true,
+        "slice_reconciled": true,
+        "dice_reconciled": true
+    },
+    "delta_tables_modified": false,
+    "elapsed_seconds": 65.018728571
+}
