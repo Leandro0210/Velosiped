@@ -1,0 +1,13 @@
+ Container velosiped-verification-analytics-run-7e8018338c40 Creating
+ Container velosiped-verification-analytics-run-7e8018338c40 Created
+[OK] KPI01 source-to-serving lineage
+[OK] KPI02 source-to-serving lineage
+[OK] KPI03 source-to-serving lineage
+[OK] KPI04 source-to-serving lineage
+[OK] KPI05 source-to-serving lineage
+[OK] KPI06 source-to-serving lineage
+[OK] KPI07 source-to-serving lineage
+[OK] KPI08 source-to-serving lineage
+[OK] KPI09 source-to-serving lineage
+[OK] Raw and Silver dictionary references verified
+[OK] All 36 serving KPI values reconciled

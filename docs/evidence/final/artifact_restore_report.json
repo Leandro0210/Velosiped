@@ -1,0 +1,1260 @@
+{
+  "status": "passed",
+  "source": "Git versioned historical evidence",
+  "source_revision": "26be07e0f850bf6c18be25abecbaddc6cbc7e37c",
+  "layers": 8,
+  "files_restored_or_verified": 208,
+  "raw_data_copied": false,
+  "delta_tables_rebuilt": false,
+  "models_retrained": false,
+  "files": [
+    {
+      "source": "docs/evidence/eda/01_eda.executed.ipynb",
+      "destination": "artifacts/eda/01_eda.executed.ipynb",
+      "bytes": 586540,
+      "sha256": "838e0779e3d0c76a669c08d1dd6adba086f8c790b60ea0a5e2b027328f28acc7"
+    },
+    {
+      "source": "docs/evidence/eda/eda_report.json",
+      "destination": "artifacts/eda/eda_report.json",
+      "bytes": 175332,
+      "sha256": "e55f6c02d9681346559cb4db506e5159beb0eb1505c5d0a06ca15886f23177ae"
+    },
+    {
+      "source": "docs/evidence/eda/figures/01_monthly_trips.png",
+      "destination": "artifacts/eda/figures/01_monthly_trips.png",
+      "bytes": 49548,
+      "sha256": "748ea197753c76d716017543c4e4d852f5a136130e083f37eabd2f411a4c3426"
+    },
+    {
+      "source": "docs/evidence/eda/figures/02_customer_types.png",
+      "destination": "artifacts/eda/figures/02_customer_types.png",
+      "bytes": 54546,
+      "sha256": "a2bc01523252659d265201be6275fa7cc6f9ede85f23dcfb562a0c1f13430dce"
+    },
+    {
+      "source": "docs/evidence/eda/figures/03_bicycle_types.png",
+      "destination": "artifacts/eda/figures/03_bicycle_types.png",
+      "bytes": 52188,
+      "sha256": "e494cca4dc01086b95cc8d4e81febf324b1e104c7bb6519bf8dd09f3faa19f31"
+    },
+    {
+      "source": "docs/evidence/eda/figures/04_hourly_demand.png",
+      "destination": "artifacts/eda/figures/04_hourly_demand.png",
+      "bytes": 94694,
+      "sha256": "0887807e77576f7849d6a98541cb92332e9d76fb1ac1c1deec5aa2e400290e87"
+    },
+    {
+      "source": "docs/evidence/eda/figures/05_missing_values.png",
+      "destination": "artifacts/eda/figures/05_missing_values.png",
+      "bytes": 70584,
+      "sha256": "340f4c70407ba56f2de542ce161df4bbccf3dc6999ad9892d760db3e771a2cac"
+    },
+    {
+      "source": "docs/evidence/eda/figures/06_duration_distribution.png",
+      "destination": "artifacts/eda/figures/06_duration_distribution.png",
+      "bytes": 77469,
+      "sha256": "c8f1efd979273b864426b3647708f3c087e86952b41587f622bb4db701f2e66f"
+    },
+    {
+      "source": "docs/evidence/eda/figures/07_top_stations.png",
+      "destination": "artifacts/eda/figures/07_top_stations.png",
+      "bytes": 124862,
+      "sha256": "da2dfa44d55023c601254bf291c8cb84dbcc45939dfe0f2f8189b98807cd65ab"
+    },
+    {
+      "source": "docs/evidence/eda/figures/08_spatial_density.png",
+      "destination": "artifacts/eda/figures/08_spatial_density.png",
+      "bytes": 146725,
+      "sha256": "d199a070280966dcf53250ae3c52e8c525bec7a13fa9730720099da755f82955"
+    },
+    {
+      "source": "docs/evidence/spatial/02_spatial_clustering.executed.ipynb",
+      "destination": "artifacts/spatial/02_spatial_clustering.executed.ipynb",
+      "bytes": 1687217,
+      "sha256": "c07e135eebcb49ffbf0d510fe02f2bc7a955379d680d8961da26d3dbe1f4aac3"
+    },
+    {
+      "source": "docs/evidence/spatial/business_spatial_profiles.csv",
+      "destination": "artifacts/spatial/business_spatial_profiles.csv",
+      "bytes": 1062,
+      "sha256": "8d3dbf4bc56ecb59e790b281ee2876b9ed9eca3b1159b7c853b431871443b7db"
+    },
+    {
+      "source": "docs/evidence/spatial/cluster_geometry.csv",
+      "destination": "artifacts/spatial/cluster_geometry.csv",
+      "bytes": 3340,
+      "sha256": "b10163cfa92e7c66e5f3da563428375f9b3b6c9151d064815fb9bc3554c982c4"
+    },
+    {
+      "source": "docs/evidence/spatial/cluster_profiles.csv",
+      "destination": "artifacts/spatial/cluster_profiles.csv",
+      "bytes": 1195,
+      "sha256": "469005429e829a3a5a2a8709c94d46c103ddde52de5c1d81ac4e091515301eb8"
+    },
+    {
+      "source": "docs/evidence/spatial/common_subset_metrics.csv",
+      "destination": "artifacts/spatial/common_subset_metrics.csv",
+      "bytes": 241,
+      "sha256": "a3db2ef891b257367b36fb756d4e63f90076f2c77dc1752880f569c93420d89d"
+    },
+    {
+      "source": "docs/evidence/spatial/dbscan_extended_search.csv",
+      "destination": "artifacts/spatial/dbscan_extended_search.csv",
+      "bytes": 3530,
+      "sha256": "50fc0e924e40f112cced969a956bd654f5454c420e7a7c48e6d5b11d34a7b50c"
+    },
+    {
+      "source": "docs/evidence/spatial/dbscan_sensitivity.csv",
+      "destination": "artifacts/spatial/dbscan_sensitivity.csv",
+      "bytes": 1610,
+      "sha256": "1ffa2fe0ee01d7224f1b8ce7626ed5fc21f4e59ca29e271ff730a468ccd8f431"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/01_kmeans_selection.png",
+      "destination": "artifacts/spatial/figures/01_kmeans_selection.png",
+      "bytes": 111847,
+      "sha256": "ab3180954361f329d8f1a349a5e7221f25997ba609b36a4c506590af89cbd3a3"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/02_dbscan_k_distance.png",
+      "destination": "artifacts/spatial/figures/02_dbscan_k_distance.png",
+      "bytes": 69871,
+      "sha256": "1f9f747905028675ac61f16a6b24d98566542faf478e3cdfd7dc7919ddbfce6c"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/03_optics_reachability.png",
+      "destination": "artifacts/spatial/figures/03_optics_reachability.png",
+      "bytes": 70465,
+      "sha256": "68e52d63dffe91ec2eece2df0c15250772893f657b0012397c90013b4ea66634"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/04_spatial_comparison.png",
+      "destination": "artifacts/spatial/figures/04_spatial_comparison.png",
+      "bytes": 284063,
+      "sha256": "32539bbf6de643a4dcc24173ed5e22ce4c07bbb3f1a12f38a2af8faffd0cd294"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/05_parameter_sensitivity.png",
+      "destination": "artifacts/spatial/figures/05_parameter_sensitivity.png",
+      "bytes": 222617,
+      "sha256": "42e317f58cda15c1bbea87f1a7e45ff6628bc9ca5088b65ba42d120297828439"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/06_cluster_demand.png",
+      "destination": "artifacts/spatial/figures/06_cluster_demand.png",
+      "bytes": 66368,
+      "sha256": "c5bc682dfc875a6a26f2d2aa0d46871bf4af156d8b683c093355caa1934e2aa2"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/07_dbscan_candidate.png",
+      "destination": "artifacts/spatial/figures/07_dbscan_candidate.png",
+      "bytes": 129122,
+      "sha256": "9e4886cda9f02e599adf946f14fc7beda35f94c666696dd3d81b46371c9b472b"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/08_dbscan_extended_sensitivity.png",
+      "destination": "artifacts/spatial/figures/08_dbscan_extended_sensitivity.png",
+      "bytes": 161496,
+      "sha256": "b3dbb09dad15e8e69cc2a49243c5325df0bf7e469cb068212de8f2a340ac2f0f"
+    },
+    {
+      "source": "docs/evidence/spatial/figures/09_optics_density_profiles.png",
+      "destination": "artifacts/spatial/figures/09_optics_density_profiles.png",
+      "bytes": 55341,
+      "sha256": "dab06b3f02f0004c08e276f4b4124feaa1967b189c4b1ed771ae64645676112e"
+    },
+    {
+      "source": "docs/evidence/spatial/kmeans_experiments.csv",
+      "destination": "artifacts/spatial/kmeans_experiments.csv",
+      "bytes": 1194,
+      "sha256": "b74b62de40de3e5912d4616de37e27e0a33a9938c269323c90a7a616b10b0572"
+    },
+    {
+      "source": "docs/evidence/spatial/optics_density_profiles.csv",
+      "destination": "artifacts/spatial/optics_density_profiles.csv",
+      "bytes": 674,
+      "sha256": "b1a10dc194f5ee10993c2795bd27cf93d13caf1108611dc90535988a75226bfe"
+    },
+    {
+      "source": "docs/evidence/spatial/optics_kmeans_overlap.csv",
+      "destination": "artifacts/spatial/optics_kmeans_overlap.csv",
+      "bytes": 88,
+      "sha256": "f2d0e4fe2c450d67ee55e2a14defd58a367d8d94ae69d04cf73aa8946a3b637c"
+    },
+    {
+      "source": "docs/evidence/spatial/optics_reachability.csv",
+      "destination": "artifacts/spatial/optics_reachability.csv",
+      "bytes": 43682,
+      "sha256": "4a2f1224508a373b67c95025f5cb12326de6b7a4b4601d41dc0bcf705076aeee"
+    },
+    {
+      "source": "docs/evidence/spatial/optics_sensitivity.csv",
+      "destination": "artifacts/spatial/optics_sensitivity.csv",
+      "bytes": 1247,
+      "sha256": "845bd3f66bb2929d23363a0ce918bea24db04f824f8e30b5365bef00f1ab5e93"
+    },
+    {
+      "source": "docs/evidence/spatial/spatial_candidate_clusters.csv",
+      "destination": "artifacts/spatial/spatial_candidate_clusters.csv",
+      "bytes": 131410,
+      "sha256": "2c872c71b4dfc548e900c262d6775ad4d1cc4fda6642e12aaeba497249a8318c"
+    },
+    {
+      "source": "docs/evidence/spatial/spatial_clusters.csv",
+      "destination": "artifacts/spatial/spatial_clusters.csv",
+      "bytes": 132498,
+      "sha256": "01bcce3ede38c5bab5f157ba9eb9a3102dca6e06f90778492f00ebc9a975635c"
+    },
+    {
+      "source": "docs/evidence/spatial/spatial_diagnostics.json",
+      "destination": "artifacts/spatial/spatial_diagnostics.json",
+      "bytes": 7645,
+      "sha256": "d48fbdf88a0344ba8b1dacafe912f35644704fdfe7d41882b361f1e03009e62a"
+    },
+    {
+      "source": "docs/evidence/spatial/spatial_report.json",
+      "destination": "artifacts/spatial/spatial_report.json",
+      "bytes": 24167,
+      "sha256": "d12ae778931af2718cb53d0841154fc5ab69cb6fe44208c033ec8f87022b720f"
+    },
+    {
+      "source": "docs/evidence/scalable/03_scalable_clustering.executed.html",
+      "destination": "artifacts/scalable/03_scalable_clustering.executed.html",
+      "bytes": 975457,
+      "sha256": "3d43cf7b1f042873a226d4e3c93590701b4740f6aebf68f69d9e47b927f1b79d"
+    },
+    {
+      "source": "docs/evidence/scalable/03_scalable_clustering.executed.ipynb",
+      "destination": "artifacts/scalable/03_scalable_clustering.executed.ipynb",
+      "bytes": 680549,
+      "sha256": "479cf370a3a1ddd7a2f3ef113f67a9b74a0c05e63450d4c0ce301b7e30437eff"
+    },
+    {
+      "source": "docs/evidence/scalable/behavior_hourly.csv",
+      "destination": "artifacts/scalable/behavior_hourly.csv",
+      "bytes": 3551,
+      "sha256": "7d57b0f553526667f679f7e7d7d49a420dd97e04584e515e587334d7107514c4"
+    },
+    {
+      "source": "docs/evidence/scalable/behavior_monthly.csv",
+      "destination": "artifacts/scalable/behavior_monthly.csv",
+      "bytes": 711,
+      "sha256": "f27901ddbad5228ed5271da9e0b2b7be72c55a341f7033f2f83b3a0262f1ca98"
+    },
+    {
+      "source": "docs/evidence/scalable/behavior_profiles.csv",
+      "destination": "artifacts/scalable/behavior_profiles.csv",
+      "bytes": 4556,
+      "sha256": "983483e6b596380a69436d260867cc16b4161a098e7591c1fa0fdfe40fea5353"
+    },
+    {
+      "source": "docs/evidence/scalable/benchmark_report.json",
+      "destination": "artifacts/scalable/benchmark_report.json",
+      "bytes": 3869,
+      "sha256": "8a4d0584d176f5085723e77ef369db53ba28b2b25a33037b395ec0deffafc5cc"
+    },
+    {
+      "source": "docs/evidence/scalable/benchmark_runs.csv",
+      "destination": "artifacts/scalable/benchmark_runs.csv",
+      "bytes": 954,
+      "sha256": "225e1e89419b2adf4c35e1b7c1014dc85a253f6ac5cabc03eaf5ea33a53bf7db"
+    },
+    {
+      "source": "docs/evidence/scalable/business_behavior_profiles.csv",
+      "destination": "artifacts/scalable/business_behavior_profiles.csv",
+      "bytes": 1676,
+      "sha256": "d2131120d16176e6b179556348cb78be9ac4897938b488bdfa74e2c4cc33c665"
+    },
+    {
+      "source": "docs/evidence/scalable/clustering_report.json",
+      "destination": "artifacts/scalable/clustering_report.json",
+      "bytes": 7598,
+      "sha256": "fd6b53357ec31f21aaddfe1a210147a412ab1e57e7578c60b911d9c878d3c47a"
+    },
+    {
+      "source": "docs/evidence/scalable/feature_report.json",
+      "destination": "artifacts/scalable/feature_report.json",
+      "bytes": 5372,
+      "sha256": "908866df0cdece94a13b0003c890256c3b1acc40a7029ca79cc891083393cda3"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/01_model_metrics.png",
+      "destination": "artifacts/scalable/figures/01_model_metrics.png",
+      "bytes": 121126,
+      "sha256": "d8a3afb23fde4e9feb199375040e1642d3fe15e5a39343da758f663e52d53178"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/02_wcss.png",
+      "destination": "artifacts/scalable/figures/02_wcss.png",
+      "bytes": 78351,
+      "sha256": "642a7d9634ed23e08a13210e898cdade41b7dc9ab08f4af8d2c8a56ef6f7fa72"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/03_model_training_time.png",
+      "destination": "artifacts/scalable/figures/03_model_training_time.png",
+      "bytes": 59764,
+      "sha256": "aafc001bf50fb8c924cf63a653c0d0562399fca76dbb17700f5393dbf7675ecd"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/04_behavior_profiles.png",
+      "destination": "artifacts/scalable/figures/04_behavior_profiles.png",
+      "bytes": 151084,
+      "sha256": "cddcd11b421107ab95335780fca7b73f231dafff983141d62a8f46917348f4bd"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/05_hourly_profiles.png",
+      "destination": "artifacts/scalable/figures/05_hourly_profiles.png",
+      "bytes": 162627,
+      "sha256": "36c511606bc695070ebe2bd93772cf4787a0b782e03985179bc5bc2277da8621"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/06_scalability.png",
+      "destination": "artifacts/scalable/figures/06_scalability.png",
+      "bytes": 125960,
+      "sha256": "13e708946a7ec265df6d7d39729ba7101c47a14a7d9eab01d245958f77214158"
+    },
+    {
+      "source": "docs/evidence/scalable/figures/07_throughput.png",
+      "destination": "artifacts/scalable/figures/07_throughput.png",
+      "bytes": 62420,
+      "sha256": "defbebe8d65398b30f8196b4eb8e2bf01c945b25e765f6bcf953b6c3f549f7c3"
+    },
+    {
+      "source": "docs/evidence/scalable/model_comparison.csv",
+      "destination": "artifacts/scalable/model_comparison.csv",
+      "bytes": 1119,
+      "sha256": "3b6c67d078927296821d1e96a092fb454120771c6958af121afe1273ab18c9d3"
+    },
+    {
+      "source": "docs/evidence/scalable/scalability_summary.csv",
+      "destination": "artifacts/scalable/scalability_summary.csv",
+      "bytes": 1169,
+      "sha256": "ca57402c35671e3bc4b130065b318b330e58383465905f6dcd35f979dee88188"
+    },
+    {
+      "source": "docs/evidence/scalable/scalable_validation.json",
+      "destination": "artifacts/scalable/scalable_validation.json",
+      "bytes": 681,
+      "sha256": "6403b79a6c084d7396b039876f1c813fd928a2bae6313d906cf8cd3358d40966"
+    },
+    {
+      "source": "docs/evidence/scalable/selection_report.json",
+      "destination": "artifacts/scalable/selection_report.json",
+      "bytes": 17872,
+      "sha256": "b069d86b9b93c41a5a338744b3fe0f1049cee7fc5b94b2504ef7a83ed10968e9"
+    },
+    {
+      "source": "docs/evidence/scalable/training_progress.json",
+      "destination": "artifacts/scalable/training_progress.json",
+      "bytes": 6322,
+      "sha256": "eabb7b9ea700cf67157501d5272ed8d759071fcbc9b28c0014144203dd79ec9b"
+    },
+    {
+      "source": "docs/evidence/factorial/04_factorial_analysis.executed.html",
+      "destination": "artifacts/factorial/04_factorial_analysis.executed.html",
+      "bytes": 1452200,
+      "sha256": "af40bb3666cec7fce11087e196c32cda1703ca00ff70ef74b263852a3e9cb591"
+    },
+    {
+      "source": "docs/evidence/factorial/04_factorial_analysis.executed.ipynb",
+      "destination": "artifacts/factorial/04_factorial_analysis.executed.ipynb",
+      "bytes": 1195863,
+      "sha256": "9338f750fedaae27ad91c9e98c552356f8fa75f689e19d4f4402d241d6427f5d"
+    },
+    {
+      "source": "docs/evidence/factorial/category_associations.csv",
+      "destination": "artifacts/factorial/category_associations.csv",
+      "bytes": 57250,
+      "sha256": "fea8a1ced145d4a1dde53b9d34b90b173f538687806f4c5774fa44e37802e5c8"
+    },
+    {
+      "source": "docs/evidence/factorial/category_frequencies.csv",
+      "destination": "artifacts/factorial/category_frequencies.csv",
+      "bytes": 2132,
+      "sha256": "30177515f672b9ba4d440621cac91a935a35f4392c81490e8bb38b33b9bfb356"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_axis_interpretations.csv",
+      "destination": "artifacts/factorial/factorial_axis_interpretations.csv",
+      "bytes": 429,
+      "sha256": "44784504c90f2597b5b260d95f2ccd2758efeab656e9a59b3b96bfbf2a1b3694"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_axis_poles.csv",
+      "destination": "artifacts/factorial/factorial_axis_poles.csv",
+      "bytes": 4545,
+      "sha256": "acb5b87ed54f2046a8076c11d3f9e8bb3c80c35956790b9a77cd14f11dd060a8"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_business_profiles.csv",
+      "destination": "artifacts/factorial/factorial_business_profiles.csv",
+      "bytes": 13680,
+      "sha256": "d2d532430247c0ba3348b4e3b2100f74eaa8541ae41cd15b50a127028f5dafa0"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_data_report.json",
+      "destination": "artifacts/factorial/factorial_data_report.json",
+      "bytes": 2089,
+      "sha256": "5ddbad2dfc1f28f7fad991d29d7e2c710f727ed69a2f91bf52b6f4dc32652a5e"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_profiles.csv",
+      "destination": "artifacts/factorial/factorial_profiles.csv",
+      "bytes": 2509905,
+      "sha256": "0ff908dddfe2210b0fb0a14730887a0baf2c15c1d5f9354111a9621e37870f49"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_report.json",
+      "destination": "artifacts/factorial/factorial_report.json",
+      "bytes": 15588,
+      "sha256": "4014f4b0f1b0ccb5d0fd571c6ef9bed5be99673f013d112d6232cdbe272fb8fd"
+    },
+    {
+      "source": "docs/evidence/factorial/factorial_validation.json",
+      "destination": "artifacts/factorial/factorial_validation.json",
+      "bytes": 2564,
+      "sha256": "b1c33601fb4e67c14815f3b93efba034e563b00d2d673fba8bae5f0d9ea219ee"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/01_mca_inertia.png",
+      "destination": "artifacts/factorial/figures/01_mca_inertia.png",
+      "bytes": 45212,
+      "sha256": "f66eb4116fbfeab24dad35742d1f38789f4c99f4198db06fdb7ebfbe2db1d6ad"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/02_mca_category_map.png",
+      "destination": "artifacts/factorial/figures/02_mca_category_map.png",
+      "bytes": 151465,
+      "sha256": "9e14fcf931c17e6e9d6bc96cdf1164a069f5946fda42d4656e9e19598d243af6"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/03_mca_contributions.png",
+      "destination": "artifacts/factorial/figures/03_mca_contributions.png",
+      "bytes": 163296,
+      "sha256": "952e95540281ac204ec001eda62106764d353d94df2910f777486149ccdfae79"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/04_mca_supplementary_profiles.png",
+      "destination": "artifacts/factorial/figures/04_mca_supplementary_profiles.png",
+      "bytes": 168403,
+      "sha256": "9c3e9a5948233486e064a8803f4959d0feda7de18730b7083bce88a0b87c17ec"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/05_rare_category_contributions.png",
+      "destination": "artifacts/factorial/figures/05_rare_category_contributions.png",
+      "bytes": 55011,
+      "sha256": "66aa0be30e4258559cadb13d915babdb206dff940a24d04fc419f960fba51b07"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/06_mfa_inertia.png",
+      "destination": "artifacts/factorial/figures/06_mfa_inertia.png",
+      "bytes": 39351,
+      "sha256": "b8548ded156d278dff31253862ba214967daa8780ccc8a9d3827d319553fa73d"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/07_mfa_factorial_map.png",
+      "destination": "artifacts/factorial/figures/07_mfa_factorial_map.png",
+      "bytes": 158835,
+      "sha256": "50ce1de6871ca678e51e1183b3528ff8e7b6ea8d1ec683b63d5fb794c07327f0"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/08_mfa_group_contributions.png",
+      "destination": "artifacts/factorial/figures/08_mfa_group_contributions.png",
+      "bytes": 54519,
+      "sha256": "21df6e18aba0a4f8496708d1a15fe25638f6758c7f71c7053b1e5f531d570a24"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/09_mfa_rv_matrix.png",
+      "destination": "artifacts/factorial/figures/09_mfa_rv_matrix.png",
+      "bytes": 86402,
+      "sha256": "7c734bd98d6335e83262ea6214ac8722139c60aee65ad4e1a0308d90758e0a04"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/10_mca_mfa_correlations.png",
+      "destination": "artifacts/factorial/figures/10_mca_mfa_correlations.png",
+      "bytes": 103327,
+      "sha256": "035ab2f2717a0a4f2784226ed490e7832877eab29ace0f2faf47ea7909fc88d6"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/11_validated_associations.png",
+      "destination": "artifacts/factorial/figures/11_validated_associations.png",
+      "bytes": 115316,
+      "sha256": "e0ffaa48d973975a9be1cc803fe0392174ba170119af037819aed6cecbbf26d3"
+    },
+    {
+      "source": "docs/evidence/factorial/figures/12_rare_sensitivity.png",
+      "destination": "artifacts/factorial/figures/12_rare_sensitivity.png",
+      "bytes": 69948,
+      "sha256": "48cec5303a0b2075e53eaff7eb59632d8ade8515f4d58f6ae2bcc8e51f3ea985"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_barycentric_coordinates.csv",
+      "destination": "artifacts/factorial/mca_barycentric_coordinates.csv",
+      "bytes": 4933,
+      "sha256": "2cbae24e27278d16c95b347d8e653cfda7ebc21f7cf8d363bbb145ed3ea836d1"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_categories.csv",
+      "destination": "artifacts/factorial/mca_categories.csv",
+      "bytes": 11710,
+      "sha256": "2935d61ebdc8fd5d9e2b6691d06dfba4fdef4d1213419f44619c6e1ae9958bcd"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_eigenvalues.csv",
+      "destination": "artifacts/factorial/mca_eigenvalues.csv",
+      "bytes": 1624,
+      "sha256": "888357386d41c1e712c18673b9b973818e10469879623a8f9bbab0056f04afb0"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_mfa_axis_correlations.csv",
+      "destination": "artifacts/factorial/mca_mfa_axis_correlations.csv",
+      "bytes": 559,
+      "sha256": "957938790ccfb4fa66f97416950cacbda7400a930336ea8197fc9021960aef17"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_rare_axis_correlations.csv",
+      "destination": "artifacts/factorial/mca_rare_axis_correlations.csv",
+      "bytes": 646,
+      "sha256": "f863636ecc96c4ea002aa922ae8fdae4aa721fad051d792faa047f44c654a244"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_rare_eigenvalues.csv",
+      "destination": "artifacts/factorial/mca_rare_eigenvalues.csv",
+      "bytes": 485,
+      "sha256": "d68c28bb74f1ef059bd37e6900fb08e538441ba75d56a9e9ffd5b130696078ca"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_supplementary_principal.csv",
+      "destination": "artifacts/factorial/mca_supplementary_principal.csv",
+      "bytes": 508,
+      "sha256": "c072e8867274d1196880d64604ead3dd4c5b23a4ad69ce2facb1d87098f9275e"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_supplementary_profiles.csv",
+      "destination": "artifacts/factorial/mca_supplementary_profiles.csv",
+      "bytes": 467,
+      "sha256": "c0bbd58ef42abeb3eeea5740abba74e65574b986e91b862e1e7cfd4a0a37be94"
+    },
+    {
+      "source": "docs/evidence/factorial/mca_variable_contributions.csv",
+      "destination": "artifacts/factorial/mca_variable_contributions.csv",
+      "bytes": 990,
+      "sha256": "20af1439da8c388279a043495b5381cb47f8dc7e68348e56ec87f29af8d61b74"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_barycentric_coordinates.csv",
+      "destination": "artifacts/factorial/mfa_barycentric_coordinates.csv",
+      "bytes": 4876,
+      "sha256": "21bd263e8b8a63a757cc05ecb7f1096561348303e4cf1dc2108fc0f43d714ceb"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_categories.csv",
+      "destination": "artifacts/factorial/mfa_categories.csv",
+      "bytes": 7882,
+      "sha256": "b8467534b2dc78342a7b4dbae6d06d165b412643c3726dcc6afc6e57c7d95d26"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_eigenvalues.csv",
+      "destination": "artifacts/factorial/mfa_eigenvalues.csv",
+      "bytes": 1427,
+      "sha256": "75e59012fcf6e1d054caa6178d4eb1269b1f065b05ab987e5d28cc34bc41caf2"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_group_contributions.csv",
+      "destination": "artifacts/factorial/mfa_group_contributions.csv",
+      "bytes": 396,
+      "sha256": "033c209eb9db12cee164fea4a6ee7b956bd06326e144807ffc4d9672e591ae27"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_group_weights.csv",
+      "destination": "artifacts/factorial/mfa_group_weights.csv",
+      "bytes": 524,
+      "sha256": "e649653aac4f2e0b8340e1e6bbf813733713a637047913e40d13fee1f5f81708"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_rare_axis_correlations.csv",
+      "destination": "artifacts/factorial/mfa_rare_axis_correlations.csv",
+      "bytes": 641,
+      "sha256": "b6de303f9eb329daf429834a9dd59697c48f72bc2b15a6db3abca31d4487cb5a"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_rare_eigenvalues.csv",
+      "destination": "artifacts/factorial/mfa_rare_eigenvalues.csv",
+      "bytes": 474,
+      "sha256": "2ac2a9b28399f82a754b186ce9c6c6f8324c3517d57fe1ed3ef7a51a829e4fd2"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_rv_matrix.csv",
+      "destination": "artifacts/factorial/mfa_rv_matrix.csv",
+      "bytes": 234,
+      "sha256": "3f9d39f0b7bab6ed9d0cf02eab7b905e008dd6402b00a916e0dc381fe551f210"
+    },
+    {
+      "source": "docs/evidence/factorial/mfa_supplementary_profiles.csv",
+      "destination": "artifacts/factorial/mfa_supplementary_profiles.csv",
+      "bytes": 460,
+      "sha256": "46475f5e80c7263e4d38db7774b5ecbc5f58a32a5841ee32a1f06a96ace62ba2"
+    },
+    {
+      "source": "docs/evidence/factorial/original_association_validation.csv",
+      "destination": "artifacts/factorial/original_association_validation.csv",
+      "bytes": 1061,
+      "sha256": "7842a0b30e8d676ab15b74b413a1acf02a38a343a3659c98a2fdf9a10e233a63"
+    },
+    {
+      "source": "docs/evidence/factorial/original_association_validation.json",
+      "destination": "artifacts/factorial/original_association_validation.json",
+      "bytes": 4042,
+      "sha256": "dd695676b5a804b8873caa2071e94404bfd360e65a37c76f8dd0406ccfdf1d10"
+    },
+    {
+      "source": "docs/evidence/factorial/rare_category_contributions.csv",
+      "destination": "artifacts/factorial/rare_category_contributions.csv",
+      "bytes": 1484,
+      "sha256": "6d608b46744fcd2be6df5bd471f958f7a33efaf014ff2e59e15ba3582941f86e"
+    },
+    {
+      "source": "docs/evidence/business/05_business_intelligence.executed.html",
+      "destination": "artifacts/business/05_business_intelligence.executed.html",
+      "bytes": 921536,
+      "sha256": "f3c537d709be8eddd45526ea43521ed373a6b6507bcc4602e12890ffdb9c01a0"
+    },
+    {
+      "source": "docs/evidence/business/05_business_intelligence.executed.ipynb",
+      "destination": "artifacts/business/05_business_intelligence.executed.ipynb",
+      "bytes": 647768,
+      "sha256": "a658a018fd7eb5261810b5344b98b63fb2258dc78e124c7233d1604b783fa603"
+    },
+    {
+      "source": "docs/evidence/business/behavior_zone_pct.csv",
+      "destination": "artifacts/business/behavior_zone_pct.csv",
+      "bytes": 364,
+      "sha256": "cedd77f07df8ed6594d6051dee139b1df5cb4cef9eee01873929d5c57df5fa98"
+    },
+    {
+      "source": "docs/evidence/business/business_action_plan.csv",
+      "destination": "artifacts/business/business_action_plan.csv",
+      "bytes": 4549,
+      "sha256": "af56b7a6647aa0ee4899cc591e2424b8570deb5446d58baabe368165460510ec"
+    },
+    {
+      "source": "docs/evidence/business/business_kpis.csv",
+      "destination": "artifacts/business/business_kpis.csv",
+      "bytes": 2084,
+      "sha256": "50b8058759b7a54f015280d9c6bd5ff2fb07b6cec305d385a0cb37ff5ead54d1"
+    },
+    {
+      "source": "docs/evidence/business/business_report.json",
+      "destination": "artifacts/business/business_report.json",
+      "bytes": 1126,
+      "sha256": "7d5a97c521f597864001208a5016afc0a217e68af227eac80efb8bd912c01efa"
+    },
+    {
+      "source": "docs/evidence/business/figures/01_zone_behavior_matrix.png",
+      "destination": "artifacts/business/figures/01_zone_behavior_matrix.png",
+      "bytes": 78469,
+      "sha256": "8105d5d4639ba65df7df613a77e3fa6bcf6b0b1c52fc305ef1f3afe1cf94752e"
+    },
+    {
+      "source": "docs/evidence/business/figures/02_zone_behavior_distribution.png",
+      "destination": "artifacts/business/figures/02_zone_behavior_distribution.png",
+      "bytes": 52696,
+      "sha256": "c4772c5a736d29a3401fba0181ea953ade7ee111c84a96fd96542360cb6defa3"
+    },
+    {
+      "source": "docs/evidence/business/figures/03_temporal_demand.png",
+      "destination": "artifacts/business/figures/03_temporal_demand.png",
+      "bytes": 64197,
+      "sha256": "a6069eca5c01f5c617a013564cce28b4cfb8390869a4cf1f0a55111e386233d3"
+    },
+    {
+      "source": "docs/evidence/business/figures/04_operational_priorities.png",
+      "destination": "artifacts/business/figures/04_operational_priorities.png",
+      "bytes": 42138,
+      "sha256": "110d1a38f627d313e7812414153960f751051daa3d9af374a45e38e79437f9e4"
+    },
+    {
+      "source": "docs/evidence/business/figures/05_priority_sensitivity.png",
+      "destination": "artifacts/business/figures/05_priority_sensitivity.png",
+      "bytes": 120397,
+      "sha256": "b798edc9c0a26e3ae81eac56148464dca5b84f8d59a5445c0ec53d919676ba26"
+    },
+    {
+      "source": "docs/evidence/business/figures/06_impact_scenarios.png",
+      "destination": "artifacts/business/figures/06_impact_scenarios.png",
+      "bytes": 77450,
+      "sha256": "0291cfed7b081b4af4fef31194b5ab337332595260387ab04c20697cca9db08c"
+    },
+    {
+      "source": "docs/evidence/business/figures/07_recommendation_overlap.png",
+      "destination": "artifacts/business/figures/07_recommendation_overlap.png",
+      "bytes": 87193,
+      "sha256": "0fe672e0395f757bc62fb9c125e729d2c6c42891078564ddd36145fc9de0c4be"
+    },
+    {
+      "source": "docs/evidence/business/figures/08_business_kpis.png",
+      "destination": "artifacts/business/figures/08_business_kpis.png",
+      "bytes": 110047,
+      "sha256": "041a464c47a6ac23b06464feb8f740bd9b50a4d3f3b5d939f15b46cf04990fce"
+    },
+    {
+      "source": "docs/evidence/business/impact_scenarios.csv",
+      "destination": "artifacts/business/impact_scenarios.csv",
+      "bytes": 1820,
+      "sha256": "0b7c8321bf871756414647ae5abd8718757d5327c619c480227caf6412cdbae5"
+    },
+    {
+      "source": "docs/evidence/business/integrated_demand.csv",
+      "destination": "artifacts/business/integrated_demand.csv",
+      "bytes": 17648,
+      "sha256": "5e5305b991a4f1efceda0c9fb68e98b18a9cbcd68f8823772a8c49ce4793fc51"
+    },
+    {
+      "source": "docs/evidence/business/priority_sensitivity.csv",
+      "destination": "artifacts/business/priority_sensitivity.csv",
+      "bytes": 1046,
+      "sha256": "b740ef6729fd0717228cdd7b2e4bad255c70c40067ba50344f8feaae6849eb9c"
+    },
+    {
+      "source": "docs/evidence/business/recommendation_breakdowns.csv",
+      "destination": "artifacts/business/recommendation_breakdowns.csv",
+      "bytes": 3485,
+      "sha256": "d437e66b8e74ac065eeb560fc515f71f0494d7dadc62b8e9ebc9a45c7272ad53"
+    },
+    {
+      "source": "docs/evidence/business/recommendation_overlap.csv",
+      "destination": "artifacts/business/recommendation_overlap.csv",
+      "bytes": 181,
+      "sha256": "7f3cdc22bcfb1cca875221a8f796a09de0c7420bfb0d195040a8453b45293727"
+    },
+    {
+      "source": "docs/evidence/business/recommendation_priorities.csv",
+      "destination": "artifacts/business/recommendation_priorities.csv",
+      "bytes": 3606,
+      "sha256": "70ee7a4126c54377cd50c75fbfd70c89dad6d7d64357707a295ff84bf9df8ed3"
+    },
+    {
+      "source": "docs/evidence/business/zone_behavior_matrix.csv",
+      "destination": "artifacts/business/zone_behavior_matrix.csv",
+      "bytes": 138,
+      "sha256": "7818d4e08197ba760e9914395593e0f2733c8fa103c42eed9f6a80ff392d1873"
+    },
+    {
+      "source": "docs/evidence/business/zone_behavior_pct.csv",
+      "destination": "artifacts/business/zone_behavior_pct.csv",
+      "bytes": 346,
+      "sha256": "9ae012885784ad8f6b1bbf457fe709afd52a5762a641f511bbfaa3ad0ce5e653"
+    },
+    {
+      "source": "docs/evidence/lakehouse/06_lakehouse_medallion.executed.html",
+      "destination": "artifacts/lakehouse/06_lakehouse_medallion.executed.html",
+      "bytes": 849069,
+      "sha256": "229d980e8e82ee2c3cf82ed3738189a0fa115e819da2d6a88b9b9e69cdfa283b"
+    },
+    {
+      "source": "docs/evidence/lakehouse/06_lakehouse_medallion.executed.ipynb",
+      "destination": "artifacts/lakehouse/06_lakehouse_medallion.executed.ipynb",
+      "bytes": 573809,
+      "sha256": "9b5e7a7632cb5ebb40f50273776f8edab5eb633e7383449b55de9810a7cd34f5"
+    },
+    {
+      "source": "docs/evidence/lakehouse/bronze_report.json",
+      "destination": "artifacts/lakehouse/bronze_report.json",
+      "bytes": 2793,
+      "sha256": "79135afa483964b198f0e66659ca04ac7cdf838ea9078ea93eb623f7925193db"
+    },
+    {
+      "source": "docs/evidence/lakehouse/compaction_report.json",
+      "destination": "artifacts/lakehouse/compaction_report.json",
+      "bytes": 4027,
+      "sha256": "5bee78b329dc6b23a4996c6bb20a03f1cc1d0cf7278efd2b5937f6e0ea56d8bd"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/01_medallion_architecture.png",
+      "destination": "artifacts/lakehouse/figures/01_medallion_architecture.png",
+      "bytes": 64906,
+      "sha256": "4e606cc13bd464e5aca75c25e280f1c5db0570608d15db452ec24173e3fd4c25"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/02_bronze_storage.png",
+      "destination": "artifacts/lakehouse/figures/02_bronze_storage.png",
+      "bytes": 53302,
+      "sha256": "e48da9b013b2674ca786877bfe11fd56f967a782c01ac41cde9d2f5403122e91"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/03_silver_quality_rules.png",
+      "destination": "artifacts/lakehouse/figures/03_silver_quality_rules.png",
+      "bytes": 75437,
+      "sha256": "cd2bc79ccb6254f4574b9c415c0f4140a984596a7600fc03960e4f89e104e5e7"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/04_monthly_data_quality.png",
+      "destination": "artifacts/lakehouse/figures/04_monthly_data_quality.png",
+      "bytes": 96341,
+      "sha256": "7d9555eee8b34633caf9229f54f52f016cd270a56f9f18c2de3fddb560ccd4a7"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/05_gold_tables.png",
+      "destination": "artifacts/lakehouse/figures/05_gold_tables.png",
+      "bytes": 46732,
+      "sha256": "597c3d6c77b440e689e0e1c320c65831741d700c7653e6f76b667cecd97cd7ce"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/06_monthly_business_kpis.png",
+      "destination": "artifacts/lakehouse/figures/06_monthly_business_kpis.png",
+      "bytes": 120986,
+      "sha256": "23b6dc17f517f0d835d74e6470ce198abc76297ef192182e699e4e6b42f33de7"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/07_delta_compaction.png",
+      "destination": "artifacts/lakehouse/figures/07_delta_compaction.png",
+      "bytes": 57985,
+      "sha256": "eeac7186410f9fd4b70c67d9fd7e96b3a7120635f3724be3d8c5d5ff1244b70b"
+    },
+    {
+      "source": "docs/evidence/lakehouse/figures/08_time_travel.png",
+      "destination": "artifacts/lakehouse/figures/08_time_travel.png",
+      "bytes": 49367,
+      "sha256": "d3829ff40deacc94ea21d312f1848a15ec4c5009c03c26365b751f9aa4babcf6"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_business_kpis.csv",
+      "destination": "artifacts/lakehouse/gold_business_kpis.csv",
+      "bytes": 4061,
+      "sha256": "13f5bf7e05df0f1db2ff5be45cb30c75b55e11fe8e0ddf0dedbd6fce7a38569d"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_data_quality.csv",
+      "destination": "artifacts/lakehouse/gold_data_quality.csv",
+      "bytes": 3123,
+      "sha256": "87dd9cf50aec9893fe86023da511eb0fe86e4a2e6914b704dd97f9faf36dcf81"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_integrated_demand.csv",
+      "destination": "artifacts/lakehouse/gold_integrated_demand.csv",
+      "bytes": 17648,
+      "sha256": "a247869b16ddd879882e37a98e396641dd4aec13b820b5ad4dcd460e60e48352"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_report.json",
+      "destination": "artifacts/lakehouse/gold_report.json",
+      "bytes": 3902,
+      "sha256": "4b560cfd041828a996f6626f26243b26292f44b63d88a16e02396bd8e445f625"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_station_monthly.csv",
+      "destination": "artifacts/lakehouse/gold_station_monthly.csv",
+      "bytes": 274,
+      "sha256": "4af2e42b6bb96277d8b0e83b5c1725791b0cdb27752ef56d98534690500fa41a"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_top_stations.csv",
+      "destination": "artifacts/lakehouse/gold_top_stations.csv",
+      "bytes": 1075,
+      "sha256": "a89f3f6386e50e8cd3e108668ad4351f6cecce38237ef464910f8b02320845d8"
+    },
+    {
+      "source": "docs/evidence/lakehouse/gold_zone_behavior_matrix.csv",
+      "destination": "artifacts/lakehouse/gold_zone_behavior_matrix.csv",
+      "bytes": 138,
+      "sha256": "7818d4e08197ba760e9914395593e0f2733c8fa103c42eed9f6a80ff392d1873"
+    },
+    {
+      "source": "docs/evidence/lakehouse/lakehouse_inventory.csv",
+      "destination": "artifacts/lakehouse/lakehouse_inventory.csv",
+      "bytes": 395,
+      "sha256": "f36d7c046285a5502a742450ff0bf9d65d0ce384004eb42f95b258af3cc82084"
+    },
+    {
+      "source": "docs/evidence/lakehouse/silver_monthly_quality.csv",
+      "destination": "artifacts/lakehouse/silver_monthly_quality.csv",
+      "bytes": 328,
+      "sha256": "cc5f3d3009517de13e35db9f30b3c9206e830f34ce42aada209a7b295922dac3"
+    },
+    {
+      "source": "docs/evidence/lakehouse/silver_quality_rules.csv",
+      "destination": "artifacts/lakehouse/silver_quality_rules.csv",
+      "bytes": 873,
+      "sha256": "47a0aba6d8c399bde196853803e0847b84bb532dd7b2e419c4556ea8a9eb8093"
+    },
+    {
+      "source": "docs/evidence/lakehouse/silver_report.json",
+      "destination": "artifacts/lakehouse/silver_report.json",
+      "bytes": 15960,
+      "sha256": "23c83748a25d359d6e075f4ef53107d03ae67c21b0aa33942e51931363bbb8b1"
+    },
+    {
+      "source": "docs/evidence/lakehouse/time_travel_kpi_comparison.csv",
+      "destination": "artifacts/lakehouse/time_travel_kpi_comparison.csv",
+      "bytes": 1323,
+      "sha256": "21db00e8e1243cc12d93006fdec6fac7e7ffa5332ab1c8bcff5d34f276c358b3"
+    },
+    {
+      "source": "docs/evidence/lakehouse/time_travel_report.json",
+      "destination": "artifacts/lakehouse/time_travel_report.json",
+      "bytes": 1681,
+      "sha256": "7afe9bb10a53308b22a13103ccd35d3ddd40f937f6c1b618bbcd09c8f0764eb7"
+    },
+    {
+      "source": "docs/evidence/warehouse/07_dimensional_model.executed.html",
+      "destination": "artifacts/warehouse/07_dimensional_model.executed.html",
+      "bytes": 755227,
+      "sha256": "7e09fcc921952e41eaab1f47e3f71ece309da2e0826cade4132d6452d7677b1e"
+    },
+    {
+      "source": "docs/evidence/warehouse/07_dimensional_model.executed.ipynb",
+      "destination": "artifacts/warehouse/07_dimensional_model.executed.ipynb",
+      "bytes": 460557,
+      "sha256": "adceaf30632e56ace584bdb1779cf7a4cbcd2509c9bde6acd5eae5987c1d9c19"
+    },
+    {
+      "source": "docs/evidence/warehouse/dim_estacion.csv",
+      "destination": "artifacts/warehouse/dim_estacion.csv",
+      "bytes": 141558,
+      "sha256": "90281ac6903b0d2821797a1e139d4b7eef31e5572137c713cd6b9382829f94d0"
+    },
+    {
+      "source": "docs/evidence/warehouse/dim_segmento.csv",
+      "destination": "artifacts/warehouse/dim_segmento.csv",
+      "bytes": 835,
+      "sha256": "8922a0a9a46a4666d48fe369c502a10f874cadf587fa182c90cbac6836810d75"
+    },
+    {
+      "source": "docs/evidence/warehouse/dim_segmento_scd.csv",
+      "destination": "artifacts/warehouse/dim_segmento_scd.csv",
+      "bytes": 939,
+      "sha256": "2d23056e8ebceb4af16c17397d7aef2c2edb6ffa1fac7283e2737f5c7a5fdf69"
+    },
+    {
+      "source": "docs/evidence/warehouse/dim_tiempo.csv",
+      "destination": "artifacts/warehouse/dim_tiempo.csv",
+      "bytes": 153943,
+      "sha256": "b5fe6aef3761c52d91821f1f130a4fa9f9f62e0249e9b50d026d897391256617"
+    },
+    {
+      "source": "docs/evidence/warehouse/dim_usuario.csv",
+      "destination": "artifacts/warehouse/dim_usuario.csv",
+      "bytes": 69,
+      "sha256": "272d952c459628ae5b12a23196ccb1b8749ae120758821802f6a9f3d69090f54"
+    },
+    {
+      "source": "docs/evidence/warehouse/dimensions_report.json",
+      "destination": "artifacts/warehouse/dimensions_report.json",
+      "bytes": 3667,
+      "sha256": "c1f09999cb707210117b0faca2b52b9826033530a438be8acc84cbb829c8f10d"
+    },
+    {
+      "source": "docs/evidence/warehouse/duplicate_station_names.csv",
+      "destination": "artifacts/warehouse/duplicate_station_names.csv",
+      "bytes": 38094,
+      "sha256": "50b38e94a8d99759432e4fcb82f39ebfdfa49bf5d306b85cbe5c7f8e94f88488"
+    },
+    {
+      "source": "docs/evidence/warehouse/fact_calendar_months.csv",
+      "destination": "artifacts/warehouse/fact_calendar_months.csv",
+      "bytes": 67,
+      "sha256": "15c1e89697a022a0081b4ea8713ac8f172d94649d8625e17aa865b51eae7c61b"
+    },
+    {
+      "source": "docs/evidence/warehouse/fact_customer_distribution.csv",
+      "destination": "artifacts/warehouse/fact_customer_distribution.csv",
+      "bytes": 46,
+      "sha256": "d044cd921069d67bd5ebae82bbc374e2d86963ce357068506496e76c8d78fc4f"
+    },
+    {
+      "source": "docs/evidence/warehouse/fact_monthly_trips.csv",
+      "destination": "artifacts/warehouse/fact_monthly_trips.csv",
+      "bytes": 61,
+      "sha256": "c2fed60ea8f2fba0dbdf61f6b1a529eaf5bb7bbfb96bc658e04419a3bceb08e9"
+    },
+    {
+      "source": "docs/evidence/warehouse/fact_segment_distribution.csv",
+      "destination": "artifacts/warehouse/fact_segment_distribution.csv",
+      "bytes": 265,
+      "sha256": "3f7739eb2cb9bfb0b056acef92ec1b4aca8a850660023a27438e62dee3a1c539"
+    },
+    {
+      "source": "docs/evidence/warehouse/fact_source_calendar_comparison.csv",
+      "destination": "artifacts/warehouse/fact_source_calendar_comparison.csv",
+      "bytes": 143,
+      "sha256": "a26d097be62032e1e8db0c5c4b3653e8b9af4c04684f47e3cc1eef238a271fbb"
+    },
+    {
+      "source": "docs/evidence/warehouse/fact_station_roles.csv",
+      "destination": "artifacts/warehouse/fact_station_roles.csv",
+      "bytes": 76,
+      "sha256": "3a39e3f02e8fd6281dadc9dd7b07732ce0f8d8ca4fd46b1b9be287eb21c16338"
+    },
+    {
+      "source": "docs/evidence/warehouse/facts_report.json",
+      "destination": "artifacts/warehouse/facts_report.json",
+      "bytes": 6300,
+      "sha256": "c908e6b9ccf5ef9ba2cbe5cbec59d2bc1e3afd73f1d139f97ddb21ec7f8d3e35"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/01_star_schema.png",
+      "destination": "artifacts/warehouse/figures/01_star_schema.png",
+      "bytes": 107974,
+      "sha256": "e776a917ce3cfa5a82ed070f3b0163dc147a77a22d98330bac2bc80e93e7d756"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/02_dimension_inventory.png",
+      "destination": "artifacts/warehouse/figures/02_dimension_inventory.png",
+      "bytes": 40705,
+      "sha256": "61c0d84f1e124a74e4e6eeb86ac32f9f69616bf51803594b60ee97b9550c291e"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/03_station_roles.png",
+      "destination": "artifacts/warehouse/figures/03_station_roles.png",
+      "bytes": 58268,
+      "sha256": "df87885ccc40195aa40f7d9ecc0a09c385531fa2dd0051de4a8ef39e23d84764"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/04_calendar_comparison.png",
+      "destination": "artifacts/warehouse/figures/04_calendar_comparison.png",
+      "bytes": 49238,
+      "sha256": "080b7d6e3ca6ee42ca0419b54500eb74342a5bdd171bcc49a94ec311be9df268"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/05_segment_matrix.png",
+      "destination": "artifacts/warehouse/figures/05_segment_matrix.png",
+      "bytes": 71134,
+      "sha256": "7349aeafdda692dddadf8b8a40f32d0b3077acac2446b360fc9a927faab425bf"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/06_scd_history.png",
+      "destination": "artifacts/warehouse/figures/06_scd_history.png",
+      "bytes": 48390,
+      "sha256": "816e6a4f15fa02ac6f1ae296016eb027435a12322fa8761924f02fe9c0cfa018"
+    },
+    {
+      "source": "docs/evidence/warehouse/figures/07_gold_reconciliation.png",
+      "destination": "artifacts/warehouse/figures/07_gold_reconciliation.png",
+      "bytes": 47995,
+      "sha256": "cd463dd3611b7ce7d83da55763145324e0b874c27eb1a5a01b623465e2e03f5d"
+    },
+    {
+      "source": "docs/evidence/warehouse/gold_reconciliation_report.json",
+      "destination": "artifacts/warehouse/gold_reconciliation_report.json",
+      "bytes": 1996,
+      "sha256": "b9cc784553cee5981f27d840ad097a445feef24d2763c68fcf76149237147f3e"
+    },
+    {
+      "source": "docs/evidence/warehouse/gold_reconciliation_summary.csv",
+      "destination": "artifacts/warehouse/gold_reconciliation_summary.csv",
+      "bytes": 187,
+      "sha256": "2f2694f33f7a002396db6cf1d08fc5592dcc4f9859cfc76ded4e958ffa515dbe"
+    },
+    {
+      "source": "docs/evidence/warehouse/scd_boundary_test.csv",
+      "destination": "artifacts/warehouse/scd_boundary_test.csv",
+      "bytes": 188,
+      "sha256": "6932185ba8ad540d2e25a80f81e56cac6d4211736321bd67ccbd9734cf26944a"
+    },
+    {
+      "source": "docs/evidence/warehouse/scd_history_after.csv",
+      "destination": "artifacts/warehouse/scd_history_after.csv",
+      "bytes": 4884,
+      "sha256": "cc541532c345c094b95f0b2ddc6c7a51942db48217020ed1b2a70c790ed5c4b7"
+    },
+    {
+      "source": "docs/evidence/warehouse/scd_history_before.csv",
+      "destination": "artifacts/warehouse/scd_history_before.csv",
+      "bytes": 4884,
+      "sha256": "cc541532c345c094b95f0b2ddc6c7a51942db48217020ed1b2a70c790ed5c4b7"
+    },
+    {
+      "source": "docs/evidence/warehouse/scd_report.json",
+      "destination": "artifacts/warehouse/scd_report.json",
+      "bytes": 3760,
+      "sha256": "cb99fdbfe04eaee14ca8c348090e0b572d164356d57ca40ccc8fd55d3026e438"
+    },
+    {
+      "source": "docs/evidence/warehouse/warehouse_business_kpis.csv",
+      "destination": "artifacts/warehouse/warehouse_business_kpis.csv",
+      "bytes": 3967,
+      "sha256": "432919b723b75be02538dd14a4986011d625f1842cb0cb742de1c86613a18d68"
+    },
+    {
+      "source": "docs/evidence/warehouse/warehouse_data_quality.csv",
+      "destination": "artifacts/warehouse/warehouse_data_quality.csv",
+      "bytes": 3035,
+      "sha256": "3414cfe8332b97b8364cb8e4f724f4e5edc6c680d3671e76b04070f9a8c5fc81"
+    },
+    {
+      "source": "docs/evidence/warehouse/warehouse_dimension_inventory.csv",
+      "destination": "artifacts/warehouse/warehouse_dimension_inventory.csv",
+      "bytes": 191,
+      "sha256": "883dc935b9b3054ac87772035c43380d119092e0bc1672b4c62e0a7c75a758db"
+    },
+    {
+      "source": "docs/evidence/olap/01_rollup.csv",
+      "destination": "artifacts/olap/01_rollup.csv",
+      "bytes": 783,
+      "sha256": "2c158257cfc08e1b36e97c9dea2afffe3bfe4aea0ad9c8aae4d0fab26f04b76d"
+    },
+    {
+      "source": "docs/evidence/olap/02_drilldown.csv",
+      "destination": "artifacts/olap/02_drilldown.csv",
+      "bytes": 35766,
+      "sha256": "697a1431cfafbebe5cf5023fdc6d93ccd9af3d1295b1f82770fa95a982b7bb37"
+    },
+    {
+      "source": "docs/evidence/olap/03_hourly_demand.csv",
+      "destination": "artifacts/olap/03_hourly_demand.csv",
+      "bytes": 706,
+      "sha256": "eaf8b792ab7c8953bd058bea01db8b951d980576bb9048aa4273a0a09cb7367e"
+    },
+    {
+      "source": "docs/evidence/olap/04_slice.csv",
+      "destination": "artifacts/olap/04_slice.csv",
+      "bytes": 2448,
+      "sha256": "faa24e46458cd483800926d1b30dce04fee8ac9f37dab6c9d455e0cc87ab6dcf"
+    },
+    {
+      "source": "docs/evidence/olap/05_dice.csv",
+      "destination": "artifacts/olap/05_dice.csv",
+      "bytes": 2175,
+      "sha256": "1d4af79b6e2cdf7cc6b07b373f65eb6f7ae52db175077bfe426dd2f2e8c248d5"
+    },
+    {
+      "source": "docs/evidence/olap/06_dice_stations.csv",
+      "destination": "artifacts/olap/06_dice_stations.csv",
+      "bytes": 37393,
+      "sha256": "1faa7cd98f15d565bf2a4cbf780a1b780102c760e0efe2a32b9e50df05bfe66d"
+    },
+    {
+      "source": "docs/evidence/olap/07_station_temporal_balance.csv",
+      "destination": "artifacts/olap/07_station_temporal_balance.csv",
+      "bytes": 79798,
+      "sha256": "ec4ad5f258d7ed04859531a7808b4df2bf77a34edaecbb662032476ef81aa2e2"
+    },
+    {
+      "source": "docs/evidence/olap/08_olap_analysis.executed.html",
+      "destination": "artifacts/olap/08_olap_analysis.executed.html",
+      "bytes": 1201677,
+      "sha256": "5fae71fa993a2f9093a166aac1bc27dcbec5fe2a84a1b33329b34fc0a5bc46e8"
+    },
+    {
+      "source": "docs/evidence/olap/08_olap_analysis.executed.ipynb",
+      "destination": "artifacts/olap/08_olap_analysis.executed.ipynb",
+      "bytes": 909931,
+      "sha256": "5f64451a44af8de664af3cf24c94729a648c76eb3e21873fe1a5b0af032fdb95"
+    },
+    {
+      "source": "docs/evidence/olap/all_olap_query_executions.csv",
+      "destination": "artifacts/olap/all_olap_query_executions.csv",
+      "bytes": 911,
+      "sha256": "73281ad95ff0a2809fbb60e99fffe61760410764151db04190a80f4fbbcdf552"
+    },
+    {
+      "source": "docs/evidence/olap/figures/01_rollup_monthly.png",
+      "destination": "artifacts/olap/figures/01_rollup_monthly.png",
+      "bytes": 51455,
+      "sha256": "ba079dbdd6291e1826e4363a34148a6be24714702c152634474b8fc160f2fe6a"
+    },
+    {
+      "source": "docs/evidence/olap/figures/02_drilldown_daily.png",
+      "destination": "artifacts/olap/figures/02_drilldown_daily.png",
+      "bytes": 45203,
+      "sha256": "afe03ab70d021c78c0a670f38c49862dc17f8c9908b5dcd767c9e071d38c8400"
+    },
+    {
+      "source": "docs/evidence/olap/figures/03_hourly_demand.png",
+      "destination": "artifacts/olap/figures/03_hourly_demand.png",
+      "bytes": 117893,
+      "sha256": "24cbdbc12e4e2388a2db0fe7db301e71035ba68f108368a72966e9ea494d4b69"
+    },
+    {
+      "source": "docs/evidence/olap/figures/04_drilldown_heatmap.png",
+      "destination": "artifacts/olap/figures/04_drilldown_heatmap.png",
+      "bytes": 80374,
+      "sha256": "ab1681240cb06d61f043fe26224fc97f21d337594d7029bbec821b654ebde438"
+    },
+    {
+      "source": "docs/evidence/olap/figures/05_slice_profiles.png",
+      "destination": "artifacts/olap/figures/05_slice_profiles.png",
+      "bytes": 60037,
+      "sha256": "1f8742e09e4d1157fded2ea25c441196c3096695253f03aa8ff3040df4abb164"
+    },
+    {
+      "source": "docs/evidence/olap/figures/06_dice_combinations.png",
+      "destination": "artifacts/olap/figures/06_dice_combinations.png",
+      "bytes": 109144,
+      "sha256": "594fec9e8cb21423e2938d29f4ccd4e78f28ad58f5ac71dab04579a3171599f4"
+    },
+    {
+      "source": "docs/evidence/olap/figures/07_station_candidates.png",
+      "destination": "artifacts/olap/figures/07_station_candidates.png",
+      "bytes": 137516,
+      "sha256": "0977b56250f924ea76e34e6d0775ae99b162aa5dbd0f9d7e01d156fa36be0fd3"
+    },
+    {
+      "source": "docs/evidence/olap/figures/08_station_net_flow.png",
+      "destination": "artifacts/olap/figures/08_station_net_flow.png",
+      "bytes": 232732,
+      "sha256": "067f784ea820cb8f8737bf745e593d23f299432c0ce2e5c8cc9ca9c4a5ae6f1e"
+    },
+    {
+      "source": "docs/evidence/olap/olap_business_summary.csv",
+      "destination": "artifacts/olap/olap_business_summary.csv",
+      "bytes": 327,
+      "sha256": "891a4090346a19a67da9c27f1a6f4554044f76cc9efb0026939f342d70190306"
+    },
+    {
+      "source": "docs/evidence/olap/olap_independent_validation.csv",
+      "destination": "artifacts/olap/olap_independent_validation.csv",
+      "bytes": 252,
+      "sha256": "85e20f5c61caf0fa57cce913c093f9ceb60f646501ba243ff99006dba5399df7"
+    },
+    {
+      "source": "docs/evidence/olap/olap_independent_validation.json",
+      "destination": "artifacts/olap/olap_independent_validation.json",
+      "bytes": 1305,
+      "sha256": "ef140e86b8a6894557abcb9067974b8bf2a8f090b0ae08d9233bda2618e9a902"
+    },
+    {
+      "source": "docs/evidence/olap/olap_query_executions.csv",
+      "destination": "artifacts/olap/olap_query_executions.csv",
+      "bytes": 630,
+      "sha256": "97fdbc15dd9c0782b43388bad64fdbf0b04257bb466b985d4553c348628204fc"
+    },
+    {
+      "source": "docs/evidence/olap/olap_report.json",
+      "destination": "artifacts/olap/olap_report.json",
+      "bytes": 3228,
+      "sha256": "acc1ebb12c05561dc753aa44c3a4c3a7efcee960580cd4986e9dcbe0ea0aeeae"
+    },
+    {
+      "source": "docs/evidence/olap/station_analysis_report.json",
+      "destination": "artifacts/olap/station_analysis_report.json",
+      "bytes": 2071,
+      "sha256": "708b4de0e5723de79120e4e08ed7f62116279f60df936c66382f047669147dac"
+    },
+    {
+      "source": "docs/evidence/olap/station_priority_candidates.csv",
+      "destination": "artifacts/olap/station_priority_candidates.csv",
+      "bytes": 1363,
+      "sha256": "08882802f5bf9f313dc5da483a730842de19a517c2bb4d07e72f2df8a0eb5e6e"
+    },
+    {
+      "source": "docs/evidence/olap/station_query_executions.csv",
+      "destination": "artifacts/olap/station_query_executions.csv",
+      "bytes": 327,
+      "sha256": "d4fd7cb2361aafdb24383970020c459080cf8c533c7d360cfbd223668cc68272"
+    },
+    {
+      "source": "docs/evidence/olap/station_top_net_inflow.csv",
+      "destination": "artifacts/olap/station_top_net_inflow.csv",
+      "bytes": 811,
+      "sha256": "3ad6a576adf9cc2ef873af8087cad4a606dd6482360f3d7a347485720d86c0ed"
+    },
+    {
+      "source": "docs/evidence/olap/station_top_net_outflow.csv",
+      "destination": "artifacts/olap/station_top_net_outflow.csv",
+      "bytes": 852,
+      "sha256": "a201a866cebb10b1a662ce00e4837f33d0d48d73acdb459edfdf07c5080a85b8"
+    }
+  ]
+}

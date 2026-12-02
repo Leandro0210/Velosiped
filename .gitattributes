@@ -21,3 +21,10 @@ docs/governance/*.csv text eol=lf
 docs/evidence/governance/*.json text eol=lf
 docs/evidence/governance/*.csv text eol=lf
 docs/evidence/governance/*.txt text eol=lf
+docs/final/*.md text eol=lf
+docs/evidence/final/*.md text eol=lf
+docs/evidence/final/*.txt text eol=lf
+docs/evidence/final/*.json text eol=lf
+docs/evidence/final/screenshots/** -text
+src/validation/*.py text eol=lf
+src/validation/*.sh text eol=lf

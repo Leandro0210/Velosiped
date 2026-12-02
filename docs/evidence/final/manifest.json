@@ -1,0 +1,122 @@
+[
+  {
+    "path": "docs/evidence/final/README.md",
+    "bytes": 1612,
+    "sha256": "2fb5fee3a3d86fa57bbae9253bbfb3df2adccaa16ed957271fafe5e1283a8a10"
+  },
+  {
+    "path": "docs/evidence/final/artifact_restore_report.json",
+    "bytes": 53888,
+    "sha256": "9a58280c3d6aacef7f021a3fc714877bf265688f815075512c505340bb6012a7"
+  },
+  {
+    "path": "docs/evidence/final/artifact_restore_results.txt",
+    "bytes": 410,
+    "sha256": "878096c923b2cf2aefaaa792053c8c439ad311dcb538d394b32d530c45c72869"
+  },
+  {
+    "path": "docs/evidence/final/clean_analytics_after_html.txt",
+    "bytes": 13967,
+    "sha256": "bcba3f0fd6851873c52363d733a10d4ed8fa53cf59a11e4eb8bffec3c3629bee"
+  },
+  {
+    "path": "docs/evidence/final/clean_analytics_after_restore.txt",
+    "bytes": 14793,
+    "sha256": "52dc96dbdff609ab65e526685fc9f271f35b8ee8134f57c8992ead38ed51a310"
+  },
+  {
+    "path": "docs/evidence/final/clean_analytics_initial_failure.txt",
+    "bytes": 434642,
+    "sha256": "a0b38c48af74a53781dbb4e2329de57b3f9628fe1e238078e5a0a7de43fb2f08"
+  },
+  {
+    "path": "docs/evidence/final/clean_analytics_tests.txt",
+    "bytes": 13967,
+    "sha256": "bcba3f0fd6851873c52363d733a10d4ed8fa53cf59a11e4eb8bffec3c3629bee"
+  },
+  {
+    "path": "docs/evidence/final/clean_dashboard_tests.txt",
+    "bytes": 22367,
+    "sha256": "8c96ebb9b5b342cad52ae5599a97223743632259608b412bd32ecec2fd334426"
+  },
+  {
+    "path": "docs/evidence/final/clean_lineage_tests.txt",
+    "bytes": 565,
+    "sha256": "f54735e3478e441eb168836dbc6d2037d041a0c1cae4b00a0d56dde9d8f78ec2"
+  },
+  {
+    "path": "docs/evidence/final/clean_release_validation.txt",
+    "bytes": 931,
+    "sha256": "53ea6165f677391c016eaa41d123b868305e203a28612ab30826a6fc1adb2eee"
+  },
+  {
+    "path": "docs/evidence/final/full_environment_tests.txt",
+    "bytes": 9543,
+    "sha256": "ed8823e2b66529764fe1ac94d4d0236cea55ba156b7bd32caafb67d35e7cc073"
+  },
+  {
+    "path": "docs/evidence/final/historical_validation.txt",
+    "bytes": 10335,
+    "sha256": "b244873bd37a294e806326dd08f516c7b32c4b234c79234321dd306a08379d7e"
+  },
+  {
+    "path": "docs/evidence/final/release_validation.txt",
+    "bytes": 931,
+    "sha256": "53ea6165f677391c016eaa41d123b868305e203a28612ab30826a6fc1adb2eee"
+  },
+  {
+    "path": "docs/evidence/final/screenshots/Captura de pantalla 2026-12-01 213840.png",
+    "bytes": 94378,
+    "sha256": "0b36b742f79e0a048f1d2add77f6c31574cd66dbe3fe96b16004a70252ffc91d"
+  },
+  {
+    "path": "docs/evidence/final/screenshots/Captura de pantalla 2026-12-01 214129.png",
+    "bytes": 303860,
+    "sha256": "b3665d11dfcb78e387c9f1017c96110432e7d456861b350e2f2710d33334e802"
+  },
+  {
+    "path": "docs/evidence/final/screenshots/Captura de pantalla 2026-12-01 214137.png",
+    "bytes": 66908,
+    "sha256": "b8e435d401a7ca4ff3a6cabe8589136c3de14f773e55b20936d12902aead24c7"
+  },
+  {
+    "path": "docs/evidence/final/screenshots/Captura de pantalla 2026-12-01 214149.png",
+    "bytes": 67055,
+    "sha256": "996fc27656361f7e42ca00b9ec9b1e2d399bb187ab4ae18ef378b82c54622af9"
+  },
+  {
+    "path": "docs/evidence/final/screenshots/Captura de pantalla 2026-12-01 214159.png",
+    "bytes": 51654,
+    "sha256": "629c407b71d7577966351f92244f78e1498156b5aee4a024720dbe4da8e1a32a"
+  },
+  {
+    "path": "docs/final/reproducibility.md",
+    "bytes": 3037,
+    "sha256": "afda701f0b215290100f773efbb2415b75104fa504efcc8bce84436fd2ccd8eb"
+  },
+  {
+    "path": "docs/final/rubric_traceability.md",
+    "bytes": 3476,
+    "sha256": "2b07a5efbb19e774deef33f98ee03eb585e2fc7289cc36b4e0158b69f6bd3e0b"
+  },
+  {
+    "path": "src/validation/restore_artifacts.py",
+    "bytes": 2530,
+    "sha256": "28b2eaaeafc4f03a869da4336d0b1a2a3ee18b7bb2de9bc8ca3e5f933de4a5d8"
+  },
+  {
+    "path": "src/validation/verify_final_manifest.py",
+    "bytes": 3091,
+    "sha256": "3a5d848be94444dd81402607cbf7fd59eac4fb1c6215d8167f0fb6fca78a7f7c"
+  },
+  {
+    "path": "src/validation/verify_historical.sh",
+    "bytes": 1911,
+    "sha256": "14793e34e3b373117d44f4eb14cbf41730dc9cb1ff8bd1ebbe751fbdaa36bc3e"
+  },
+  {
+    "path": "src/validation/verify_release.py",
+    "bytes": 4454,
+    "sha256": "8005fc5609fe471c66ecf0b258cf887f6a9effd676be1120a153d2e5ca9063a0"
+  }
+]
