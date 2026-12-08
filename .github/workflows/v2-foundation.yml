@@ -1,0 +1,23 @@
+name: V2 foundation checks
+on:
+  push:
+    branches: [feat/v2-foundation]
+  pull_request:
+    paths:
+      - 'src/v2/**'
+      - 'config/v2/**'
+      - 'tests_v2/**'
+      - '.github/workflows/v2-foundation.yml'
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests_v2 -v
+      - run: python -m src.v2.preflight --local-only
