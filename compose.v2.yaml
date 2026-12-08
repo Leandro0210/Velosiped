@@ -1,0 +1,15 @@
+name: velosiped-v2
+services:
+  analytics:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - spark-cache:/root/.ivy2
+    environment:
+      SPARK_LOCAL_IP: "127.0.0.1"
+    restart: "no"
+volumes:
+  spark-cache:
