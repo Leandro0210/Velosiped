@@ -142,7 +142,8 @@ def atomic_json(path, report):
         Path(name).unlink(missing_ok=True)
 
 
-def run(spark, config, root, pilot=None):
+def run(spark, config, root, pilot=None, prepare=None):
+    from src.v2.bronze_resume import load_receipt, save_receipt, table_state
     from delta.tables import DeltaTable
     from pyspark import StorageLevel
     from pyspark.sql import functions as F
@@ -159,6 +160,11 @@ def run(spark, config, root, pilot=None):
         records = [r for r in records if r["month"] == pilot]
         if not records:
             raise ValueError("Pilot month outside scope")
+    if prepare is not None:
+        if not prepare or len(set(prepare)) != len(prepare) or not set(prepare).issubset(
+                {r["month"] for r in records}):
+            raise ValueError("Invalid preparation scope")
+        records = [r for r in records if r["month"] in prepare]
     columns = config["expected_columns"]
     compare_columns = columns + ["source_month", "source_file", "source_sha256"]
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -169,6 +175,13 @@ def run(spark, config, root, pilot=None):
         started = time.monotonic()
         month = record["month"]
         path = verify_source(raw, record)
+        if prepare is not None and DeltaTable.isDeltaTable(spark, str(destination)):
+            state = table_state(spark, destination)
+            receipt = load_receipt(out, record, state)
+            if receipt is not None:
+                reports.append(receipt["stats"])
+                print(f"[RESUME] {month}: verified receipt at version {receipt['version']}", flush=True)
+                continue
         require_space(destination.parent, record["csv_bytes"] * 3)
         source = read_source(spark, path, record, columns).persist(StorageLevel.DISK_ONLY)
         try:
@@ -194,9 +207,15 @@ def run(spark, config, root, pilot=None):
             reports.append({"month": month, **observed, "source_sha256": record["csv_sha256"],
                             "action": "verified_existing" if already else "appended",
                             "elapsed_seconds": round(time.monotonic() - started, 3)})
+            if prepare is not None:
+                save_receipt(out, record, reports[-1], table_state(spark, destination))
             print(f"[OK] {month}: {observed['rows']} rows; {reports[-1]['elapsed_seconds']}s", flush=True)
         finally:
             source.unpersist(blocking=True)
+    if prepare is not None:
+        print(json.dumps({"status": "prepared", "months": [r["month"] for r in records],
+                          "rows": sum(r["rows"] for r in reports)}, indent=2), flush=True)
+        return
     bronze = spark.read.format("delta").load(str(destination))
     scope = [r["month"] for r in records]
     if pilot:
@@ -233,11 +252,18 @@ def main():
     scope = parser.add_mutually_exclusive_group(required=True)
     scope.add_argument("--pilot", metavar="YYYYMM")
     scope.add_argument("--full", action="store_true")
+    scope.add_argument("--prepare", nargs="+", metavar="YYYYMM")
+    scope.add_argument("--finalize", action="store_true")
     args = parser.parse_args()
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     spark = create_spark()
     try:
-        run(spark, config, ROOT, args.pilot)
+        if args.finalize:
+            from src.v2.bronze_resume import finalize
+            spark.conf.set("spark.sql.shuffle.partitions", "128")
+            finalize(spark, config, ROOT)
+        else:
+            run(spark, config, ROOT, args.pilot, args.prepare)
     finally:
         spark.stop()
 
