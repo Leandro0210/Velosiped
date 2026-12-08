@@ -11,6 +11,7 @@ from pathlib import Path
 from src.v2.preflight import CONFIG, ROOT, months_for
 from src.v2.ingest_batch import validate_month
 from src.v2.ingest_month import sha256, require_space
+from src.v2.calendar_audit import audit_calendar
 
 
 def load_manifest(config, raw):
@@ -210,10 +211,14 @@ def run(spark, config, root, pilot=None):
     detail = DeltaTable.forPath(spark, str(destination)).detail().first().asDict()
     if detail["partitionColumns"] != ["source_month"]:
         raise ValueError("Unexpected Bronze partition contract")
+    calendar_report = audit_calendar(bronze, scope)
+    if calendar_report["rows"] != ids["rows"]:
+        raise ValueError("Calendar audit reconciliation failed")
     report = {"status": "passed", "scope": "pilot" if pilot else "target",
               "months": scope, **ids, "duplicate_ids_verified": True,
               "timestamp_coverage_verified": all(coverage_complete(r) for r in reports),
               "invalid_end_total": sum(r["invalid_end"] for r in reports),
+              "calendar_audit": calendar_report,
               "customer_counts": category_counts(bronze, "member_casual"),
               "bike_counts": category_counts(bronze, "rideable_type"),
               "monthly": reports, "table_active_bytes": detail["sizeInBytes"],

@@ -1,0 +1,9 @@
+# Política temporal y evidencia piloto Bronze
+
+Ejecución local comunicada por el estudiante el 8 de diciembre de 2026: 28 pruebas unitarias aprobadas, Spark 3.5.5, Delta 3.3.2, julio 2025 con 763.432 filas e IDs únicos, sin fechas inválidas, 31 días observados, 102 inicios fuera del mes fuente. Delta: 38.650.578 bytes activos, dos archivos; CSV: 152.333.181 bytes. Procesamiento mensual 121,66 s; ejecución total 158,139 s. No se midió pico de memoria. El reporte del piloto no prueba unicidad entre meses.
+
+El campo histórico timestamp_coverage_verified permanece estricto: exige que todos los viajes de cada archivo inicien en el mes fuente y que haya inicios en todos sus días. No se redefine para ocultar discrepancias. Se añade calendar_audit para distinguir cobertura de días observados, meses reales de inicio, cruces de mes, finalización en mes fuente e inicios fuera del periodo. No se afirma que el archivo esté agrupado por fecha de fin hasta verificar evidencia. No se excluyen filas de Bronze.
+
+Para Silver: conservar source_month y derivar start_month de fecha civil local de Chicago. Los KPI temporales usan start_month; viajes con inicio fuera del intervalo se informan por separado, como fechas inválidas. Para límites del intervalo, puede haber viajes publicados en archivos fuera de los 24 meses: no certificar exhaustividad externa sin revisar meses adyacentes. Los 24 archivos fuente completos no garantizan por sí mismos cobertura exhaustiva por inicio. El conteo de días con viajes no prueba ausencia de interrupciones o demanda no atendida.
+
+Siguiente ejecución: cargar 24 particiones de Bronze, reutilizar julio y comprobar unicidad global y auditoría calendario. La nueva auditoría se ejecuta en Spark local; las pruebas unitarias cubren su agregación sobre grupos sintéticos.
