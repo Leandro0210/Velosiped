@@ -5,6 +5,8 @@ import json
 import os
 from collections import Counter, defaultdict
 from datetime import date, timedelta
+from decimal import Decimal
+from math import isfinite
 
 from src.v2.bronze import atomic_json, create_spark
 from src.v2.preflight import CONFIG, ROOT
@@ -156,6 +158,21 @@ def snapshot_ref(report):
                                     "storage_backend", "rule_version", "bronze_table_id", "bronze_version")}
 
 
+def json_profile_values(value):
+    """Convert Spark decimal metrics at the export boundary, preserving exact counts."""
+    if isinstance(value, Decimal):
+        if not value.is_finite():
+            raise ValueError("Non-finite decimal metric")
+        value = float(value)
+    if isinstance(value, float) and not isfinite(value):
+        raise ValueError("Non-finite numeric metric")
+    if isinstance(value, dict):
+        return {k: json_profile_values(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_profile_values(v) for v in value]
+    return value
+
+
 def annual_profile(df):
     from pyspark.sql import functions as F
     duration = F.when(F.col("duration_regular"), F.col("duration_minutes"))
@@ -181,7 +198,7 @@ def annual_profile(df):
         r["duration_over_45_share"] = ratio(r["duration_over_45_n"], r["duration_valid_n"])
         r["duration_coverage"] = ratio(r["duration_valid_n"], r["trips"])
         r["distance_coverage"] = ratio(r["distance_valid_n"], r["trips"])
-        result.append(r)
+        result.append(json_profile_values(r))
     return sorted(result, key=lambda r: r["group"])
 
 

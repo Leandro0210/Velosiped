@@ -1,6 +1,8 @@
 import unittest
+import json
+from decimal import Decimal
 from datetime import date
-from src.v2.business_baseline import summarize_activity, compare_years, snapshot_ref, season_key, ratio
+from src.v2.business_baseline import summarize_activity, compare_years, snapshot_ref, season_key, ratio, json_profile_values
 
 
 def row(d, c="member", v="electric_bike", n=1, hour=8):
@@ -15,6 +17,21 @@ def report():
 
 
 class BusinessTests(unittest.TestCase):
+    def test_decimal_profile_json_export(self):
+        raw = {"trips": 9007199254740993,
+               "duration_mean_minutes": Decimal("13.125"),
+               "duration_p25_p50_p75_p90": [Decimal("5.5"), Decimal("9.75"), None, Decimal("33")],
+               "distance_valid_n": 10}
+        exported = json.loads(json.dumps(json_profile_values(raw), allow_nan=False))
+        self.assertEqual(exported["trips"], raw["trips"])
+        self.assertEqual(exported["duration_mean_minutes"], 13.125)
+        self.assertEqual(exported["duration_p25_p50_p75_p90"], [5.5, 9.75, None, 33.0])
+
+    def test_nonfinite_profile_rejected(self):
+        for value in (Decimal("NaN"), Decimal("Infinity"), float("inf"), float("nan")):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                json_profile_values({"metric": [value]})
+
     def test_leap_and_zero_days(self):
         r = summarize_activity([row("2024-02-29", n=2)], 2024)
         feb = next(x for x in r["monthly"] if x["month"] == "202402" and x["group"] == "all")
