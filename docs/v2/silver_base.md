@@ -1,0 +1,11 @@
+# Silver base V2
+
+Bronze real informado por estudiante: 43 pruebas aprobadas; 11.413.562 filas, 24 recibos, versión Delta 23, 48 archivos activos y 579.230.272 bytes; 211 IDs conflictivos mayo/junio 2024, 422 filas en cuarentena, 11.413.140 candidatos; 731 días con inicios observados, cero timestamps inválidos; 2.340 inicios fuera del mes fuente y todos finalizan en el mes fuente. No certifica exhaustividad externa. Finalización 208,187 s. No reconstruir Bronze.
+
+Silver base independiente de clusters: conserva campos originales, excluye todos los IDs en cuarentena, conserva scooters separados, deriva fechas civiles, día, hora, estación meteorológica y año de estación (diciembre asignado al invierno siguiente), duración civil, distancia Haversine entre extremos, flags de calidad. DQ01 unicidad global; DQ02–08 y DQ10 flags; DQ09 pendiente de enriquecimiento de segmentación. Duración regular positiva y hasta 1440 minutos, sin eliminar outliers. Timestamps sin offset: duración civil no corrige ambigüedad DST. Coordenadas válidas por rango global; no se certifica pertenencia geográfica a Chicago. Los KPIs de volumen de bicicletas usan inicio válido dentro de alcance y cliente conocido; duración y distancia tienen denominadores propios. Los scooters no son categoría desconocida. No se infiere motivo, recorrido ni usuario individual.
+
+Ejecutar dos procesos independientes (2024 y 2025 por mes fuente), luego finalización fresca. Cada año escribe solo particiones pendientes en una transacción Delta. No sobrescribir. La finalización valida conteos, procedencia, cuarentena, unicidad exacta y reglas. No prueba equivalencia campo a campo de Silver contra Bronze; la transformación conserva las columnas originales por diseño. No mezclar informes previos con ejecuciones fallidas. Ejecutar una sola instancia, sin otros escritores. Pruebas unitarias de contratos sintéticos; pendiente integración local.
+
+    docker compose -f compose.v2.yaml run --rm -T analytics python -m src.v2.silver --year 2024
+    docker compose -f compose.v2.yaml run --rm -T analytics python -m src.v2.silver --year 2025
+    docker compose -f compose.v2.yaml run --rm -T analytics python -m src.v2.silver --finalize
