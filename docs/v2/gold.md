@@ -1,0 +1,11 @@
+# Gold dimensional V2
+
+Evidencia 9 de diciembre: 96 pruebas acumuladas verificadas (95 en host, una matemática previa en Docker); enriquecimiento passed; 11.268.803 bicicletas, 11.254.745 predicciones y 14.058 exclusiones explícitas; DQ09=0, pertenencia exacta y unicidad por año. 144.337 scooters/no elegibles en Silver base, no en la fact bicicleta. En 2025 Z1 tiene 194.623 B0 y 52.179 B1 (78,86% B0 entre clasificados). Z0 1.008.136 B0 y 943.729 B1; Z2 1.873.602 B0 y 1.471.853 B1. 3.052 viajes en celdas nuevas; no inventar zona ni motivo.
+
+Gold materializa una estrella agregada con grano fecha real de inicio, hora, tipo cliente, tipo bicicleta, zona espacial, perfil conductual. Dos tablas fact_mobility por año, seis dimensiones conformadas (fecha 731 días, hora 24, cliente 2, vehículo 2, zona 6 incluidos códigos especiales, conducta 3 incluido excluido). Claves naturales estables y fecha YYYYMMDD; no identidad de cliente. Las medidas incluyen conteo, suma duración regular, denominador duración, suma separación entre extremos, denominador distancia, conteo incidencias, ambas estaciones, asignaciones inválidas. Tasas y promedios se derivan de sumas y denominadores. No sumar promedios. El grano es agregado deliberadamente; Silver/sidecars conservan nivel viaje. No se inventa SCD2 de estación; análisis de estación y OLAP siguen pendientes.
+
+Nuevo volumen persistente independiente velosiped-v2_gold-native en el override nativo. No afecta Bronze ni Silver. Cada escritura crea ruta única; no sobrescribe ni elimina. Verificar cardinalidad de grano, dominios FK, controles de medida, márgenes fecha/cliente y zona/conducta contra reportes anteriores, conteos por cliente, eléctricas y media duración. Finalización valida ambos snapshots y dimensiones. gold_report.json certifica rutas, versiones y procedencia para consumo. Pruebas sintéticas, falta ejecución real. No eliminar volúmenes.
+
+    docker compose -f compose.v2.yaml -f compose.v2.native.yaml run --rm -T analytics python -m src.v2.gold --year 2024
+    docker compose -f compose.v2.yaml -f compose.v2.native.yaml run --rm -T analytics python -m src.v2.gold --year 2025
+    docker compose -f compose.v2.yaml -f compose.v2.native.yaml run --rm -T analytics python -m src.v2.gold --finalize

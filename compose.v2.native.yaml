@@ -11,8 +11,16 @@ services:
         target: /workspace/data/v2/lakehouse/silver
         volume:
           nocopy: true
+      - type: volume
+        source: gold-native
+        target: /workspace/data/v2/lakehouse/gold
+        volume:
+          nocopy: true
     environment:
       VELOSIPED_NATIVE_SILVER: "1"
+      VELOSIPED_NATIVE_GOLD: "1"
 volumes:
   silver-native:
     name: velosiped-v2_silver-native
+  gold-native:
+    name: velosiped-v2_gold-native
