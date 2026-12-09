@@ -67,6 +67,7 @@ def finalize(spark, config, root):
     from src.v2.bronze import (load_manifest, verify_source, atomic_json,
                                category_counts, coverage_complete)
     from src.v2.calendar_audit import audit_calendar
+    from src.v2.id_conflicts import audit_and_quarantine
     raw = root / "data/v2/raw"
     out = root / "artifacts/v2"
     destination = root / "data/v2/lakehouse/bronze/trips_raw"
@@ -98,9 +99,13 @@ def finalize(spark, config, root):
                      F.countDistinct(F.trim("ride_id")).alias("unique_ids"),
                      F.count(F.when(F.col("ride_id").isNull() | (F.trim("ride_id") == ""), 1))
                      .alias("missing_ids")).first().asDict()
-    if ids["rows"] != sum(expected.values()) or ids["rows"] != ids["unique_ids"] or ids["missing_ids"]:
+    if ids["rows"] != sum(expected.values()) or ids["missing_ids"] or ids["unique_ids"] > ids["rows"]:
         raise ValueError(f"Global identifier reconciliation failed: {ids}")
-    print(f"[OK] Global uniqueness: {ids['unique_ids']}", flush=True)
+    conflicts = audit_and_quarantine(spark, bronze, config["expected_columns"], ids,
+                                     root / "data/v2/lakehouse/silver/quarantine_ride_id_conflicts",
+                                     state)
+    print(f"[OK] Global ID audit: {ids['unique_ids']} distinct; "
+          f"{conflicts['quarantine_rows']} rows quarantined", flush=True)
     customers, bikes = Counter(), Counter()
     for record in records:
         customers.update(record["customer_counts"])
@@ -115,7 +120,10 @@ def finalize(spark, config, root):
         raise ValueError("Calendar reconciliation failed")
     if table_state(spark, destination)["version"] != state["version"]:
         raise ValueError("Concurrent Delta modification detected")
-    report = {"status": "passed", "scope": "target", "months": months, **ids,
+    report = {"status": "passed_with_quarantine" if conflicts["quarantine_rows"] else "passed",
+              "scope": "target", "months": months, **ids,
+              "bronze_global_ids_unique": ids["rows"] == ids["unique_ids"],
+              "id_conflicts": conflicts,
               "duplicate_ids_verified": True, "monthly_receipts_verified": len(reports),
               "delta_table_id": state["table_id"], "delta_version": state["version"],
               "timestamp_coverage_verified": all(coverage_complete(r) for r in reports),
