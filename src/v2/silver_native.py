@@ -4,7 +4,8 @@ import os
 import shutil
 import tempfile
 from pathlib import Path
-from urllib.parse import unquote, urlparse
+from urllib.parse import urlparse
+from urllib.request import url2pathname
 
 from src.v2.bronze import create_spark, atomic_json
 from src.v2.ingest_month import sha256
@@ -19,7 +20,8 @@ def relative_active_file(uri, source):
     parsed = urlparse(uri)
     if parsed.scheme != "file" or parsed.netloc not in ("", "localhost"):
         raise ValueError(f"Unexpected Delta file URI: {uri}")
-    path = Path(unquote(parsed.path))
+    # url2pathname handles Windows drive letters and POSIX paths, decoding once.
+    path = Path(url2pathname(parsed.path))
     relative = path.relative_to(source)
     if ".." in relative.parts or path.is_symlink() or not path.is_file():
         raise ValueError(f"Unsafe or missing active file: {uri}")

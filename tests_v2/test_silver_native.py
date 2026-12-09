@@ -10,7 +10,7 @@ class NativeStorageTests(unittest.TestCase):
             root = Path(temp)
             source = root / "source"
             source.mkdir()
-            f = source / "part 1.parquet"
+            f = source / "part 1 %20 café.parquet"
             f.write_bytes(b"sample")
             self.assertEqual(relative_active_file(f.as_uri(), source), Path(f.name))
             target = root / "destination" / f.name
@@ -26,6 +26,14 @@ class NativeStorageTests(unittest.TestCase):
             f.write_bytes(b"sample")
             with self.assertRaises(ValueError):
                 relative_active_file(f.as_uri(), source)
+
+    def test_localhost_file_uri(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            f = root / "part.parquet"
+            f.write_bytes(b"sample")
+            uri = f.as_uri().replace("file:///", "file://localhost/", 1)
+            self.assertEqual(relative_active_file(uri, root), Path(f.name))
 
     def test_reject_nonlocal_uri(self):
         with self.assertRaises(ValueError):
