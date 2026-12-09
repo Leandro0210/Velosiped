@@ -122,24 +122,53 @@ def load_inputs(spark, config, root):
     return bronze, keys, expected, state
 
 
-def run(spark, config, root, year=None):
+def select_months(expected, year=None, months=None):
+    if months is not None:
+        if not months or len(months) > 3 or len(set(months)) != len(months):
+            raise ValueError("Choose one to three distinct source months")
+        if not set(months).issubset(expected):
+            raise ValueError("Month outside certified scope")
+        return {m: expected[m] for m in sorted(months)}
+    selected = {m: n for m, n in expected.items() if m.startswith(str(year))}
+    if not selected:
+        raise ValueError("Year outside configured scope")
+    return selected
+
+
+def choose_output(primary_exists, primary_delta, recovery_exists, recovery_delta):
+    """Never overwrite or remove files left by an uncommitted initial write."""
+    if primary_delta and recovery_delta:
+        raise ValueError("Two valid Silver tables exist; review before continuing")
+    if recovery_delta:
+        return "trips_base_recovery"
+    if primary_delta or not primary_exists:
+        if recovery_exists:
+            raise ValueError("Incomplete recovery path exists; inspect before continuing")
+        return "trips_base"
+    if recovery_exists:
+        raise ValueError("Both Silver paths are incomplete; inspect before continuing")
+    return "trips_base_recovery"
+
+
+def run(spark, config, root, year=None, months=None):
     from delta.tables import DeltaTable
     from pyspark.sql import functions as F
     bronze, keys, expected, state = load_inputs(spark, config, root)
-    path = root / "data/v2/lakehouse/silver/trips_base"
+    base = root / "data/v2/lakehouse/silver"
+    primary, recovery = base / "trips_base", base / "trips_base_recovery"
+    path = base / choose_output(primary.exists(), DeltaTable.isDeltaTable(spark, str(primary)),
+                                recovery.exists(), DeltaTable.isDeltaTable(spark, str(recovery)))
     path.parent.mkdir(parents=True, exist_ok=True)
     exists = DeltaTable.isDeltaTable(spark, str(path))
-    if path.exists() and not exists:
-        raise ValueError("Silver path exists but is not Delta")
-    if year is not None:
-        selected = {m: n for m, n in expected.items() if m.startswith(str(year))}
-        if not selected:
-            raise ValueError("Year outside configured scope")
+    print(f"[INFO] Silver output: {path}; committed={exists}", flush=True)
+    if year is not None or months is not None:
+        selected = select_months(expected, year, months)
         existing = month_counts(spark.read.format("delta").load(str(path))) if exists else {}
         if set(existing) - set(expected) or any(existing[m] != expected[m] for m in existing):
             raise ValueError("Existing Silver partition counts differ")
         pending = sorted(set(selected) - set(existing))
         if pending:
+            print(f"[INFO] Pending source months: {pending}", flush=True)
             clean = (bronze.filter(F.col("source_month").isin(*pending))
                      .withColumn("id_normalized", F.trim("ride_id"))
                      .join(F.broadcast(keys), "id_normalized", "left_anti"))
@@ -148,10 +177,13 @@ def run(spark, config, root, year=None):
                     .withColumn("bronze_version", F.lit(state["version"]).cast("long")))
             data.write.format("delta").partitionBy("source_month").mode(
                 "append" if exists else "errorifexists").save(str(path))
+        else:
+            print("[RESUME] All requested partitions already committed", flush=True)
         actual = month_counts(spark.read.format("delta").load(str(path)).filter(F.col("source_month").isin(*selected)))
         validate_counts(actual, selected)
-        print(json.dumps({"status": "year_prepared", "source_year": year,
-                          "rows": sum(actual.values()), "months": actual}, indent=2), flush=True)
+        print(json.dumps({"status": "batch_prepared", "source_year": year,
+                          "rows": sum(actual.values()), "months": actual,
+                          "silver_path": str(path.relative_to(root))}, indent=2), flush=True)
         return
     if not exists:
         raise ValueError("Prepare both years first")
@@ -178,6 +210,7 @@ def run(spark, config, root, year=None):
     summary = {"status": "passed", "rule_version": VERSION, **ids,
                "bronze_version": state["version"], "bronze_table_id": state["table_id"],
                "silver_version": version, "silver_table_id": table.detail().first()["id"],
+               "silver_path": str(path.relative_to(root)),
                "monthly": expected, "quality": quality, "quarantine_rows": bronze_count_excluded(root),
                "segmentation_rule_dq09": "pending_enrichment",
                "duration_basis": "local civil time; DST ambiguity not resolved",
@@ -196,13 +229,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     scope = parser.add_mutually_exclusive_group(required=True)
     scope.add_argument("--year", type=int)
+    scope.add_argument("--months", nargs="+", metavar="YYYYMM")
     scope.add_argument("--finalize", action="store_true")
     args = parser.parse_args()
     config = json.loads(CONFIG.read_text())
     spark = create_spark()
     try:
         spark.conf.set("spark.sql.shuffle.partitions", "128" if args.finalize else "32")
-        run(spark, config, ROOT, args.year)
+        spark.conf.set("spark.sql.files.maxPartitionBytes", str(32 * 1024 * 1024))
+        run(spark, config, ROOT, args.year, args.months)
     finally:
         spark.stop()
 
