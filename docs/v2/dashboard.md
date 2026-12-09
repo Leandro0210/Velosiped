@@ -11,3 +11,6 @@ Validar visualmente 7 pestañas, filtros, ausencia de resultados, restablecer, s
 
 ## Refinamiento ejecutivo
 Comparación de tasas con filtros constantes, picos horarios, heatmap tipo de día × hora (no día individual), lectura territorial, etiquetas de estación, arquitectura, comparación espacial y criterios de éxito de pilotos. Exportación CSV de cubo filtrado y pantalla completa; no se exportan IDs individuales. Los plazos y responsables son propuestas, no compromisos de Divvy. Revisar de nuevo en navegador. El mapa sigue siendo una representación de celdas sin cartografía base para mantener la portabilidad.
+
+## Enfoque principal: comportamiento de usuarios
+Dashboard v3 inicia en Comportamiento. Cruces cliente/perfil/zona/vehículo, actividad mensual y temporal, duración y separación. Referencia anual de percentiles y viajes prolongados desde business_report; perfiles B0/B1, estabilidad y validación desde behavior_report. Mapa real de siete días por hora y cliente derivado de fact_mobility y dim_date, reconciliado contra cubo por año/tipo de día/hora/cliente; selector independiente. Medias con denominadores válidos. No reconstruir Gold ni reentrenar. Cliente no fue predictor del BKM. Viajes no personas, propósito no observado. Pruebas sintéticas nuevas y revisión en navegador pendientes.

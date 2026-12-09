@@ -14,7 +14,7 @@ from src.v2.gold import MEASURES, load_reports, read_certified
 from src.v2.preflight import ROOT
 from src.v2.spatial import GRID, check_cells, cell_key, frozen_profile
 
-VERSION = "dashboard_v2_v2"
+VERSION = "dashboard_v2_v3"
 KEYS = ("year","month","is_weekend","hour_key","customer_key","vehicle_key","zone_key","behavior_key")
 MAX_ROWS = 100000
 
@@ -46,6 +46,42 @@ def validate_cube(rows, gold, business):
     if dict(months)!=expected or sum(months.values())!=gold["represented_trips"]:
         raise ValueError("Dashboard monthly totals do not reconcile")
     return sum(months.values())
+
+
+def validate_weekly(weekly, rows):
+    expected, actual = Counter(), Counter()
+    keys = set()
+    for r in rows:
+        expected[r["year"], r["is_weekend"], r["hour_key"], r["customer_key"]] += r["trips"]
+    for r in weekly:
+        key = (r["year"], r["weekday_iso"], r["hour_key"], r["customer_key"])
+        if key in keys or r["weekday_iso"] not in range(1,8) or r["trips"] <= 0:
+            raise ValueError("Invalid weekly behavior reference")
+        keys.add(key)
+        actual[r["year"], r["weekday_iso"] >= 6, r["hour_key"], r["customer_key"]] += r["trips"]
+    if actual != expected:
+        raise ValueError("Weekly behavior margins do not reconcile")
+
+
+def validate_behavior_reference(behavior, enrichment, rows, source):
+    if behavior["status"] != "passed" or behavior["source"] != source:
+        raise ValueError("Behavior source mismatch")
+    counts = Counter()
+    for r in rows:
+        counts[r["year"],r["behavior_key"]] += r["trips"]
+    expected = {}
+    for year in (2024,2025):
+        a = next(x for x in behavior["years"] if x["year"] == year)
+        b = next(x for x in enrichment["years"] if x["year"] == year)
+        if a["source"] != source or a["status"] != "passed":
+            raise ValueError("Annual behavior certificate mismatch")
+        profiles = {str(p["cluster"]):p["trips"] for p in a["profiles"]}
+        if profiles != b["behavior_counts"] or a["excluded_trips"] != b["behavior_excluded"]:
+            raise ValueError("Behavior profile counts mismatch")
+        expected.update({(year,int(k)):n for k,n in profiles.items()})
+        expected[year,-1] = a["excluded_trips"]
+    if dict(counts) != {k:v for k,v in expected.items() if v}:
+        raise ValueError("Behavior reference differs from cube")
 
 
 def atomic_text(path, value):
@@ -86,6 +122,12 @@ def run(spark,root):
           .groupBy(*KEYS).agg(*[F.sum(k).alias(k) for k in MEASURES]))
     rows=[json_profile_values(r.asDict()) for r in cube.limit(MAX_ROWS+1).collect()]
     total=validate_cube(rows,gold,business)
+    weekly=[r.asDict() for r in fact.join(F.broadcast(date.select("date_key","year","weekday_iso")),"date_key","inner")
+            .groupBy("year","weekday_iso","hour_key","customer_key").agg(F.sum("trips").alias("trips"))
+            .orderBy("year","weekday_iso","hour_key","customer_key").collect()]
+    validate_weekly(weekly,rows)
+    behavior,bh=read_artifact(out/"behavior_report.json")
+    validate_behavior_reference(behavior,enrichment,rows,source)
     mapping={cell_key(r):r["cluster"] for r in spatial["assignments_2024"]}
     cells={}
     for year in (2024,2025):
@@ -108,7 +150,7 @@ def run(spark,root):
         comparison.append({"label":name,"silhouette":item["silhouette_nonnoise"],"dominance":item["largest_cluster_trip_share"]})
     item=spatial["selected"]
     comparison.append({"label":"KMeans K=3","silhouette":item["silhouette_nonnoise"],"dominance":item["largest_cluster_trip_share"]})
-    data={"spatial":{"reference":comparison},"columns":list(KEYS+MEASURES),"rows":[[r[k] for k in KEYS+MEASURES] for r in sorted(rows,key=lambda r:tuple(r[k] for k in KEYS))],
+    data={"weekly_behavior":weekly,"behavior_reference":{"years":behavior["years"],"training":{k:behavior["training"][k] for k in ("algorithm","features","train_rows","validation_rows","candidates","selected")}},"spatial":{"reference":comparison},"columns":list(KEYS+MEASURES),"rows":[[r[k] for k in KEYS+MEASURES] for r in sorted(rows,key=lambda r:tuple(r[k] for k in KEYS))],
           "cells":cells,"stations":[{k:a[k] for k in ("year","known_station_ids","represented_trips","months","top")} for a in stations["years"]],
           "annual":[{"year":a["year"],"annual":a["annual"],"day_type":a["day_type"],"profiles":a["profiles"]} for a in business["years"]],
           "seasons":business["seasons"],"yoy":business["yoy"],
@@ -125,10 +167,10 @@ def run(spark,root):
     atomic_text(dest,html)
     digest=sha256(dest.read_bytes()).hexdigest()
     report={"status":"passed","version":VERSION,"source":source,"represented_trips":total,"cube_rows":len(rows),
-            "gold_rows":gold["fact_rows"],"html_path":str(dest.relative_to(root).as_posix()),"html_bytes":dest.stat().st_size,
-            "html_sha256":digest,"input_sha256":{"gold":gh,"olap":oh,"stations":sh,"spatial":sp,"spatial_experiments":refh,"factorial":fh,"silver":silh,"bronze":brh},
+            "gold_rows":gold["fact_rows"],"weekly_behavior_rows":len(weekly),"behavior_reference_verified":True,"html_path":str(dest.relative_to(root).as_posix()),"html_bytes":dest.stat().st_size,
+            "html_sha256":digest,"input_sha256":{"gold":gh,"olap":oh,"stations":sh,"spatial":sp,"spatial_experiments":refh,"behavior":bh,"factorial":fh,"silver":silh,"bronze":brh},
             "limitations":["Dashboard monthly/hour/day type cube; no individual trips or station-level cross filters.",
-                           "Station and map panels are annual, independent of global filters.",
+                           "Station, map, weekly behavior and percentile/profile reference panels are annual, independent of global filters.",
                            "Recommendations are proposed pilots, not proven outcomes.",
                            "Browser interaction requires manual smoke test."]}
     atomic_json(out/"dashboard_report.json",report)
