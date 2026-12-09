@@ -1,0 +1,9 @@
+# OLAP y estaciones V2
+
+Gold real 9/12: 102 tests descubiertos (101 pasan en host, 1 prueba matemática ya verificada en Docker), 361.196 granos únicos (182.646 y 178.550), 11.268.803 viajes, seis dimensiones, 0 granos inválidos, 0 asignaciones inválidas. Parquet activo hechos 8.350.128 bytes, reducción de filas 96,79%; no confundir con aceleración medida. Incidencias bicicleta 1.555.942/5.715.862 (2024) y 1.859.863/5.552.941 (2025); ambas estaciones 4.160.281 y 3.693.213.
+
+OLAP: ocho consultas SQL sobre unión de hechos anuales y seis dimensiones certificadas: ROLLUP, CUBE, slice eléctrico, dice ocasionales fin de semana, drilldown horario, GROUPING SETS conducta/vehículo, estaciones del año, PIVOT clientes. Validación por márgenes independientes de business y enrichment. Ratios usan sumas/denominadores, no promedios de promedios. Subtotales no aditivos entre niveles. Tiempo medido sobre estrella cacheada local, no benchmark distribuido. Resultados y SQL en olap_report.json.
+
+Estaciones: fact_station_cohort anual por mes real de inicio y ID estación. Ambos eventos se atribuyen al mes de inicio del viaje; no es flujo por reloj real de llegada. ID desconocido explícito, nombres observados representativos lexicográficamente (no catálogo oficial, no SCD2 inventado). Una salida y llegada por viaje, reconciliación mensual con business y cobertura con Silver. Top por salidas y balance neto, excluir desconocidos del ranking, no inferir falta de bicicletas, capacidad o ingresos. Se materializa en volumen Gold; no alterar tablas existentes. Se requieren datos de inventario, capacidad y reubicación para decisiones operativas. No repetir Gold base. Pruebas sintéticas y ejecución real pendiente.
+
+Ejecutar con ambos Compose: python -m src.v2.olap; python -m src.v2.stations --year 2024; --year 2025; --finalize.
