@@ -8,3 +8,6 @@ Dashboard HTML autocontenido (Plotly JS embebido), cubo Gold por año, mes, tipo
     explorer.exe "$(cygpath -w "$PWD/artifacts/v2/velosiped_v2_dashboard.html")"
 
 Validar visualmente 7 pestañas, filtros, ausencia de resultados, restablecer, selector independiente, hover, ventana pequeña. Revisar mapa antes de nombrar zonas. Respaldo de volúmenes nativos, auditoría final, evidencia de gobernanza y entregables académicos pendientes. 
+
+## Refinamiento ejecutivo
+Comparación de tasas con filtros constantes, picos horarios, heatmap tipo de día × hora (no día individual), lectura territorial, etiquetas de estación, arquitectura, comparación espacial y criterios de éxito de pilotos. Exportación CSV de cubo filtrado y pantalla completa; no se exportan IDs individuales. Los plazos y responsables son propuestas, no compromisos de Divvy. Revisar de nuevo en navegador. El mapa sigue siendo una representación de celdas sin cartografía base para mantener la portabilidad.

@@ -14,7 +14,7 @@ from src.v2.gold import MEASURES, load_reports, read_certified
 from src.v2.preflight import ROOT
 from src.v2.spatial import GRID, check_cells, cell_key, frozen_profile
 
-VERSION = "dashboard_v2_v1"
+VERSION = "dashboard_v2_v2"
 KEYS = ("year","month","is_weekend","hour_key","customer_key","vehicle_key","zone_key","behavior_key")
 MAX_ROWS = 100000
 
@@ -99,7 +99,16 @@ def run(spark,root):
                           for r in obj["cells"]]
     for receipt in gold["fact_tables"]+list(gold["dimensions"].values())+stations["years"]:
         read_certified(spark,root,receipt)
-    data={"columns":list(KEYS+MEASURES),"rows":[[r[k] for k in KEYS+MEASURES] for r in sorted(rows,key=lambda r:tuple(r[k] for k in KEYS))],
+    reference,refh=read_artifact(out/"spatial_report.json")
+    if reference["status"]!="passed" or reference["source"]!=source:
+        raise ValueError("Spatial experiment report mismatch")
+    comparison=[]
+    for name in ("KMeans","DBSCAN","OPTICS"):
+        item=reference["reference_models"][name]["metrics"]
+        comparison.append({"label":name,"silhouette":item["silhouette_nonnoise"],"dominance":item["largest_cluster_trip_share"]})
+    item=spatial["selected"]
+    comparison.append({"label":"KMeans K=3","silhouette":item["silhouette_nonnoise"],"dominance":item["largest_cluster_trip_share"]})
+    data={"spatial":{"reference":comparison},"columns":list(KEYS+MEASURES),"rows":[[r[k] for k in KEYS+MEASURES] for r in sorted(rows,key=lambda r:tuple(r[k] for k in KEYS))],
           "cells":cells,"stations":[{k:a[k] for k in ("year","known_station_ids","represented_trips","months","top")} for a in stations["years"]],
           "annual":[{"year":a["year"],"annual":a["annual"],"day_type":a["day_type"],"profiles":a["profiles"]} for a in business["years"]],
           "seasons":business["seasons"],"yoy":business["yoy"],
@@ -117,7 +126,7 @@ def run(spark,root):
     digest=sha256(dest.read_bytes()).hexdigest()
     report={"status":"passed","version":VERSION,"source":source,"represented_trips":total,"cube_rows":len(rows),
             "gold_rows":gold["fact_rows"],"html_path":str(dest.relative_to(root).as_posix()),"html_bytes":dest.stat().st_size,
-            "html_sha256":digest,"input_sha256":{"gold":gh,"olap":oh,"stations":sh,"spatial":sp,"factorial":fh,"silver":silh,"bronze":brh},
+            "html_sha256":digest,"input_sha256":{"gold":gh,"olap":oh,"stations":sh,"spatial":sp,"spatial_experiments":refh,"factorial":fh,"silver":silh,"bronze":brh},
             "limitations":["Dashboard monthly/hour/day type cube; no individual trips or station-level cross filters.",
                            "Station and map panels are annual, independent of global filters.",
                            "Recommendations are proposed pilots, not proven outcomes.",
