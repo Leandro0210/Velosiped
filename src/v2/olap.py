@@ -25,7 +25,7 @@ QUERIES = {
     "01_rollup_time": f"""SELECT year, month, GROUPING_ID(year,month) AS level, {SUMS}
         FROM mobility GROUP BY ROLLUP(year,month) ORDER BY year,month""",
     "02_cube_customer_zone": f"""SELECT year,customer_key,zone_key,
-        GROUPING_ID(customer_key,zone_key) AS level, {SUMS}
+        GROUPING_ID(year,customer_key,zone_key) AS level, {SUMS}
         FROM mobility GROUP BY year,CUBE(customer_key,zone_key)
         ORDER BY year,level,customer_key,zone_key""",
     "03_slice_electric": f"""SELECT year,customer_key,{SUMS} FROM mobility
@@ -37,7 +37,7 @@ QUERIES = {
         FROM mobility GROUP BY year,is_weekend,customer_key,hour_key
         ORDER BY year,is_weekend,customer_key,hour_key""",
     "06_grouping_sets_behavior": f"""SELECT year,behavior_key,vehicle_key,
-        GROUPING_ID(behavior_key,vehicle_key) AS level,{SUMS}
+        GROUPING_ID(year,behavior_key,vehicle_key) AS level,{SUMS}
         FROM mobility GROUP BY year,GROUPING SETS ((behavior_key,vehicle_key),(behavior_key),())
         ORDER BY year,level,behavior_key,vehicle_key""",
     "07_seasonality": f"""SELECT season_year,season,customer_key,{SUMS}
