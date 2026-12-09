@@ -1,0 +1,10 @@
+# Dashboard ejecutivo portable
+
+Evidencia local 9/12: 108 tests unitarios descubiertos, 107 aprobados en Windows y uno previamente aprobado en Docker; una prueba real de integración Spark SQL aprobada. Ocho consultas OLAP verificadas (6,334 s acumulados sobre estrella cacheada; 40,632 s proceso completo). Estaciones passed: 22.537.606 eventos de 11.268.803 viajes, 15.305 granos en 2024 y 16.246 en 2025; 1.773 y 3.404 IDs observados, no estaciones físicas distintas. IDs 13022/CHI01747 (Streeter Dr & Grand Ave), 13008/CHI01742 (Millennium Park) son candidatos a equivalencia, no fusiones verificadas. En 2025 1.184.670 salidas y 1.243.293 llegadas sin ID. Balance por cohorte de inicio, no inventario.
+
+Dashboard HTML autocontenido (Plotly JS embebido), cubo Gold por año, mes, tipo día, hora, cliente, vehículo, zona y perfil. Máximo 100.000 filas, sumar medidas aditivas y verificar totales por año, mes y cliente. Filtros del cubo no afectan paneles de mapa anual, estaciones, estrategias ni gráficos de referencia global claramente rotulados. Tasas por días calendario (incluye días cero, 2024 bisiesto); no inferir ingresos o causalidad. Mapa de centros de celdas, no mapa base. Secciones: panorama, clientes, estacionalidad, territorio, estaciones, estrategias y calidad/evidencia técnica. Estrategias son pilotos propuestos, no beneficios comprobados. Sin servidor, sin conexión externa ni Spark al abrir. Solo agregados, nunca ID de viaje. Exportación HTML y certificado SHA-256 en artifacts/v2. Los datos locales siguen fuera de Git. Pruebas unitarias sintéticas y smoke test manual de navegador pendientes.
+
+    docker compose -f compose.v2.yaml -f compose.v2.native.yaml run --rm -T analytics python -m src.v2.dashboard
+    explorer.exe "$(cygpath -w "$PWD/artifacts/v2/velosiped_v2_dashboard.html")"
+
+Validar visualmente 7 pestañas, filtros, ausencia de resultados, restablecer, selector independiente, hover, ventana pequeña. Revisar mapa antes de nombrar zonas. Respaldo de volúmenes nativos, auditoría final, evidencia de gobernanza y entregables académicos pendientes. 
