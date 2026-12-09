@@ -1,6 +1,7 @@
 """Silver base: preserve non-conflicting trips, derive typed features and quality flags."""
 import argparse
 import json
+import os
 from collections import Counter
 
 from src.v2.bronze import create_spark, atomic_json
@@ -153,8 +154,11 @@ def choose_output(primary_exists, primary_delta, recovery_exists, recovery_delta
 def run(spark, config, root, year=None, months=None):
     from delta.tables import DeltaTable
     from pyspark.sql import functions as F
-    bronze, keys, expected, state = load_inputs(spark, config, root)
     base = root / "data/v2/lakehouse/silver"
+    native = os.environ.get("VELOSIPED_NATIVE_SILVER") == "1"
+    if native and not (base / ".native_migration.json").is_file():
+        raise ValueError("Native Silver volume not initialized; run silver_native first")
+    bronze, keys, expected, state = load_inputs(spark, config, root)
     primary, recovery = base / "trips_base", base / "trips_base_recovery"
     path = base / choose_output(primary.exists(), DeltaTable.isDeltaTable(spark, str(primary)),
                                 recovery.exists(), DeltaTable.isDeltaTable(spark, str(recovery)))
@@ -211,6 +215,7 @@ def run(spark, config, root, year=None, months=None):
                "bronze_version": state["version"], "bronze_table_id": state["table_id"],
                "silver_version": version, "silver_table_id": table.detail().first()["id"],
                "silver_path": str(path.relative_to(root)),
+               "storage_backend": "docker_named_volume" if native else "host_bind_mount",
                "monthly": expected, "quality": quality, "quarantine_rows": bronze_count_excluded(root),
                "segmentation_rule_dq09": "pending_enrichment",
                "duration_basis": "local civil time; DST ambiguity not resolved",
