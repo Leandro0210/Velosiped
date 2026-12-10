@@ -1,0 +1,40 @@
+{
+  "provider": "Divvy",
+  "source": "https://divvybikes.com/system-data",
+  "base_url": "https://divvy-tripdata.s3.amazonaws.com",
+  "minimum_years": [
+    2025
+  ],
+  "target_years": [
+    2024,
+    2025
+  ],
+  "timezone": "America/Chicago",
+  "raw_directory": "data/v2/raw",
+  "artifacts_directory": "artifacts/v2",
+  "lakehouse_directory": "data/v2/lakehouse",
+  "bike_types": [
+    "classic_bike",
+    "electric_bike"
+  ],
+  "customer_types": [
+    "member",
+    "casual"
+  ],
+  "expected_columns": [
+    "ride_id",
+    "rideable_type",
+    "started_at",
+    "ended_at",
+    "start_station_name",
+    "start_station_id",
+    "end_station_name",
+    "end_station_id",
+    "start_lat",
+    "start_lng",
+    "end_lat",
+    "end_lng",
+    "member_casual"
+  ],
+  "random_seed": 42
+}

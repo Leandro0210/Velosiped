@@ -1,0 +1,10 @@
+# Segmentación espacial V2
+
+Evidencia del 9 de diciembre: business_report passed, 68 tests locales; 5.715.862 viajes de bicicleta 2024, 5.552.941 en 2025. Tasa diaria -2,584%; participación eléctrica 52,14% a 64,92%; miembros 2025 10.425 viajes/día lunes-viernes y 8.005 fines de semana, ocasionales 4.803 y 7.173. Verano 2025 24.267/día, invierno completo DJF 2025 5.211/día. Duración regular media 2025 casual 19,13 min vs member 11,95. No afirmar causalidad, número de personas, inventario ni ingresos.
+
+## Diseño espacial
+Extracción Spark por año real de inicio de Silver certificada, solo bicicletas elegibles, origen en ventana analítica amplia 41,5 a 42,2 latitud, -88,1 a -87,3 longitud (no límite municipal). Celdas de 0,005 grados y proyección local aproximada a km. Reportar todos los excluidos por ventana o coordenadas, reconciliar con business_report. Una fila por celda, conteos de viajes, miembros y eléctricas. Máximo 10.000 celdas recolectadas, nunca viajes individuales.
+
+KMeans k=2–12 seleccionado por silhouette; DBSCAN min_samples 5/8/12, epsilon por rodilla k-distancia y factores 0,75/1/1,25; OPTICS min_samples 5/8/12, xi 0,03/0,05/0,10, min_cluster_size 0,02. Referencias DBSCAN/OPTICS predefinidas como V1 (8, factor 1; 8, xi 0,05); revisar sensibilidad antes de decidir modelo productivo. Geometría no ponderada; ponderar perfiles por viajes. Silhouette y Davies-Bouldin excluyen ruido; no elegir comparando solo esos valores. Registrar ruido y mayor concentración. ARI solo compara etiquetas de métodos sobre celdas 2024. Aplicar lookup congelado a 2025: -1 ruido, -2 celda nueva no asignada; fuera de ventana aparte. No es validación predictiva ni evidencia de estabilidad de un modelo reentrenado. No asignar automáticamente por proximidad. Pendiente selección final, mapas detallados y enriquecimiento DQ09.
+
+Ejecutar --year 2024, --year 2025 con ambos Compose y --fit en otro contenedor (scikit-learn instalado). JSON y figura pequeña en artifacts/v2. Sin escritura Delta. Pruebas de contratos sintéticos, falta ejecutar con datos reales.

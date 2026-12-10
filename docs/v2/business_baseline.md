@@ -1,0 +1,10 @@
+# Silver certificado y primera lectura empresarial
+
+Evidencia local 9 de diciembre 2026: 59 tests aprobados en Windows; migración nativa passed, cuarentena 422 filas y primer trimestre 669.724 filas copiados con 15 archivos verificados. Siete trimestres restantes y finalización sumaron 505,669 segundos (sin migración). Silver passed: 11.413.140 filas e IDs únicos; versión 7, tabla e76d5b8f-44f6-4013-bfbd-99cc175349d8; ruta data/v2/lakehouse/silver/trips_base_recovery; almacenamiento docker_named_volume. 11.268.803 bicicletas elegibles, 144.337 scooters; 3.512.315 registros con alguna bandera, 752 duraciones no positivas, 13.095 >24h, 2.258.578 estaciones origen ausentes, 2.347.798 destino ausentes, 12.687 coordenadas destino inválidas, cero coordenadas origen inválidas por rango, categorías desconocidas o timestamps inválidos. DQ09 pendiente. Cuarentena conservada. No se ha confirmado restauración de un respaldo nativo; no eliminar volumen.
+
+## Análisis
+Leer únicamente Silver certificada mediante ambos Compose. Dos sesiones independientes por año real de inicio y finalización Python sin Spark. Agregar por fecha/tipo cliente/vehículo/hora, nunca traer viajes individuales al driver. Resultados JSON anuales y consolidado con tasas diarias, shares eléctricos, índices estacionales, distribución horaria, días laborales/fines de semana, cambios interanuales normalizados, perfiles de duración y separación con percentiles aproximados y denominadores explícitos. Invierno DJF se asigna al año de enero; los extremos 2024 y 2026 son parciales. Días calendario incluyen ceros observados; no se certifica exhaustividad externa. No interpretar member/casual como personas únicas, ni inferir ingresos, motivo o causalidad. Las pruebas son sintéticas; falta ejecución Spark real y revisión de resultados. No hay escrituras Delta en esta fase.
+
+    docker compose -f compose.v2.yaml -f compose.v2.native.yaml run --rm -T analytics python -m src.v2.business_baseline --year 2024
+    docker compose -f compose.v2.yaml -f compose.v2.native.yaml run --rm -T analytics python -m src.v2.business_baseline --year 2025
+    python -m src.v2.business_baseline --finalize
